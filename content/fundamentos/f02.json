@@ -1,0 +1,414 @@
+{
+  "id": "f02",
+  "num": 2,
+  "titulo": "Naglasak",
+  "resumen": "casa, hotel, café – kad se piše naglasni znak",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "U svakoj riječi jedan se slog izgovara jače od ostalih – to je **naglasak**. U hrvatskom ga ne pišemo, a Španjolci ga pišu samo onda kad riječ **krši pravilo**. Zato prvo treba znati pravilo, a ono je kratko."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Dva pravila",
+      "cabecera": [
+        "riječ završava na",
+        "naglasak je na",
+        "primjeri"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "samoglasnik, -n ili -s",
+          "predzadnjem slogu",
+          "[ca]sa, [ha]blan, [lu]nes"
+        ],
+        [
+          "drugi suglasnik",
+          "zadnjem slogu",
+          "ha[blar], ciu[dad], ho[tel]"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Riječ koja se **ne drži** tih pravila dobiva **naglasni znak** (*tilde*): kosu crticu iznad naglašenog samoglasnika – á, é, í, ó, ú. Znak ti točno pokazuje koji slog treba izgovoriti jače."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Riječi koje krše pravilo",
+      "cabecera": [
+        "riječ",
+        "završava na",
+        "a naglasak je na"
+      ],
+      "voz": 0,
+      "filas": [
+        [
+          "ca[fé]",
+          "samoglasnik",
+          "zadnjem slogu"
+        ],
+        [
+          "a[diós]",
+          "-s",
+          "zadnjem slogu"
+        ],
+        [
+          "tam[bién]",
+          "-n",
+          "zadnjem slogu"
+        ],
+        [
+          "[lá]piz",
+          "suglasnik z",
+          "predzadnjem slogu"
+        ],
+        [
+          "[ár]bol",
+          "suglasnik l",
+          "predzadnjem slogu"
+        ]
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Treći slog od kraja: uvijek sa znakom",
+      "voz": 0,
+      "filas": [
+        [
+          "[mú]sica",
+          "glazba"
+        ],
+        [
+          "[sá]bado",
+          "subota"
+        ],
+        [
+          "[nú]mero",
+          "broj"
+        ],
+        [
+          "te[lé]fono",
+          "telefon"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Kad nisi sigurna treba li znak, idi redom: **1.** izgovori riječ i čuj koji je slog najjači; **2.** pogledaj zadnje slovo; **3.** ako se naglasak slaže s pravilom, znaka nema, a ako se ne slaže, napiši ga. Primjer: *lápiz* završava na z, pa bi po pravilu bilo «la-PIZ». Kaže se «LA-piz», dakle treba znak."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "❓",
+      "titulo": "Upitne riječi",
+      "texto": "Upitne riječi uvijek imaju naglasni znak: *qué* (što), *cómo* (kako), *dónde* (gdje), *cuándo* (kada), *quién* (tko). Na primjer: *¿Qué tal?*, *¿Cómo te llamas?*"
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔎",
+      "titulo": "Kratke riječi",
+      "texto": "Riječi od jednog sloga pišu se **bez znaka**: *sol, pan, tres, yo*. Iznimka su upitne riječi (*qué*, *quién*) i nekoliko parova u kojima znak razlikuje značenje: *tú* (ti) i *tu* (tvoj), *él* (on) i *el* (član), *sí* (da) i *si* (ako). Te ćeš parove vježbati u lekciji 19."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "U hrvatskom naglasak gotovo nikad nije na zadnjem slogu, pa nas vuče reći «HO-tel», «PRO-fe-sor», «MA-drid». U španjolskom su riječi na suglasnik (osim -n i -s) naglašene na kraju: **ho-TEL, pro-fe-SOR, Ma-DRID**. I još nešto: naglasni znak nije ukras. *Cafe* bez znaka je pravopisna greška, kao kad u hrvatskom napišeš c umjesto č."
+    },
+    {
+      "tipo": "p",
+      "texto": "Na ovim se pravilima temelji rubrika «Suena bien» u tvom udžbeniku, pa će ti se trud ovdje brzo isplatiti."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f02-01",
+      "tipo": "opcion",
+      "tema": "f02.predzadnji",
+      "enunciado": "Na kojem je slogu naglasak u riječi *amigo*?",
+      "opciones": [
+        "A-mi-go",
+        "a-MI-go",
+        "a-mi-GO"
+      ],
+      "correcta": 1,
+      "explicacion": "*Amigo* završava na samoglasnik, pa je naglasak na predzadnjem slogu: a-MI-go. Znak se ne piše jer riječ poštuje pravilo."
+    },
+    {
+      "id": "f02-02",
+      "tipo": "opcion",
+      "tema": "f02.zadnji",
+      "enunciado": "Na kojem je slogu naglasak u riječi *profesor*?",
+      "opciones": [
+        "PRO-fe-sor",
+        "pro-FE-sor",
+        "pro-fe-SOR"
+      ],
+      "correcta": 2,
+      "explicacion": "*Profesor* završava na suglasnik r (nije ni -n ni -s), pa je naglasak na zadnjem slogu: pro-fe-SOR. U hrvatskom kažemo PRO-fe-sor, pa nas ovdje materinski jezik vara."
+    },
+    {
+      "id": "f02-03",
+      "tipo": "vf",
+      "tema": "f02.zadnji",
+      "enunciado": "Riječ *hotel* u španjolskom se naglašava na zadnjem slogu: ho-TEL.",
+      "correcta": true,
+      "explicacion": "Točno. *Hotel* završava na suglasnik l, a takve riječi imaju naglasak na zadnjem slogu. Znak ne treba jer je sve po pravilu."
+    },
+    {
+      "id": "f02-04",
+      "tipo": "clasificar",
+      "tema": "f02.pravila",
+      "enunciado": "Gdje je naglasak? Nijedna od ovih riječi nema naglasni znak, dakle sve poštuju pravilo.",
+      "columnas": [
+        "predzadnji slog",
+        "zadnji slog"
+      ],
+      "items": [
+        {
+          "t": "mesa",
+          "c": 0
+        },
+        {
+          "t": "hablar",
+          "c": 1
+        },
+        {
+          "t": "lunes",
+          "c": 0
+        },
+        {
+          "t": "ciudad",
+          "c": 1
+        },
+        {
+          "t": "hablan",
+          "c": 0
+        },
+        {
+          "t": "hotel",
+          "c": 1
+        },
+        {
+          "t": "zapato",
+          "c": 0
+        },
+        {
+          "t": "español",
+          "c": 1
+        },
+        {
+          "t": "libro",
+          "c": 0
+        },
+        {
+          "t": "Madrid",
+          "c": 1
+        }
+      ],
+      "explicacion": "Kraj na samoglasnik, -n ili -s → predzadnji slog: mesa, lunes, hablan, zapato, libro. Kraj na drugi suglasnik → zadnji slog: hablar, ciudad, hotel, español, Madrid."
+    },
+    {
+      "id": "f02-05",
+      "tipo": "opcion",
+      "tema": "f02.znak",
+      "enunciado": "Koja je riječ ispravno napisana?",
+      "opciones": [
+        "cafe",
+        "cáfe",
+        "café"
+      ],
+      "correcta": 2,
+      "explicacion": "Kaže se ca-FE. Riječ završava na samoglasnik, pa bi po pravilu naglasak bio na predzadnjem slogu. Budući da krši pravilo, piše se znak, i to na naglašenom slogu: café."
+    },
+    {
+      "id": "f02-06",
+      "tipo": "hueco",
+      "tema": "f02.treci-slog",
+      "estricto": true,
+      "enunciado": "Napiši ispravno: musica → ___",
+      "respuestas": [
+        "música"
+      ],
+      "explicacion": "Kaže se MU-si-ca: naglasak je na trećem slogu od kraja. Takve riječi uvijek imaju naglasni znak: música, sábado, número, teléfono."
+    },
+    {
+      "id": "f02-07",
+      "tipo": "opcion",
+      "tema": "f02.sluh",
+      "enunciado": "Poslušaj. Koji je slog naglašen?",
+      "audio": "número",
+      "opciones": [
+        "NU-me-ro",
+        "nu-ME-ro",
+        "nu-me-RO"
+      ],
+      "correcta": 0,
+      "explicacion": "Čuje se NU-me-ro. Naglasak je na trećem slogu od kraja, zato se riječ piše sa znakom: número."
+    },
+    {
+      "id": "f02-08",
+      "tipo": "clasificar",
+      "tema": "f02.znak",
+      "enunciado": "Naglašeni slog napisan je velikim slovima. Kojim riječima treba naglasni znak?",
+      "columnas": [
+        "treba znak",
+        "ne treba znak"
+      ],
+      "items": [
+        {
+          "t": "ca-FE",
+          "c": 0
+        },
+        {
+          "t": "CA-sa",
+          "c": 1
+        },
+        {
+          "t": "LA-piz",
+          "c": 0
+        },
+        {
+          "t": "ho-TEL",
+          "c": 1
+        },
+        {
+          "t": "MU-si-ca",
+          "c": 0
+        },
+        {
+          "t": "a-MI-go",
+          "c": 1
+        },
+        {
+          "t": "AR-bol",
+          "c": 0
+        },
+        {
+          "t": "ha-BLAR",
+          "c": 1
+        },
+        {
+          "t": "a-DIOS",
+          "c": 0
+        },
+        {
+          "t": "LU-nes",
+          "c": 1
+        }
+      ],
+      "explicacion": "Znak trebaju riječi koje krše pravilo: café i adiós (kraj na samoglasnik ili -s, a naglasak na zadnjem slogu), lápiz i árbol (kraj na suglasnik, a naglasak na predzadnjem) te música (treći slog od kraja). Casa, amigo, lunes, hotel i hablar poštuju pravilo."
+    },
+    {
+      "id": "f02-09",
+      "tipo": "vf",
+      "tema": "f02.pravila",
+      "enunciado": "Riječ *lunes* treba naglasni znak jer završava na -s.",
+      "correcta": false,
+      "explicacion": "Ne treba. Riječi na -s imaju naglasak na predzadnjem slogu, a *lunes* se tako i izgovara: LU-nes. Znak se piše samo kad riječ odstupa od pravila."
+    },
+    {
+      "id": "f02-10",
+      "tipo": "hueco",
+      "tema": "f02.znak",
+      "estricto": true,
+      "enunciado": "Napiši ispravno: lapiz → ___",
+      "respuestas": [
+        "lápiz"
+      ],
+      "explicacion": "Kaže se LA-piz. Riječ završava na suglasnik z, pa bi po pravilu naglasak bio na zadnjem slogu. Kako je na predzadnjem, piše se znak: lápiz."
+    },
+    {
+      "id": "f02-11",
+      "tipo": "opcion",
+      "tema": "f02.upitne",
+      "enunciado": "¿___ te llamas?",
+      "opciones": [
+        "Como",
+        "Cómo",
+        "Comó"
+      ],
+      "correcta": 1,
+      "explicacion": "Upitne riječi uvijek imaju naglasni znak: cómo, qué, dónde, cuándo, quién. Znak stoji na slogu koji se i izgovara jače: CÓ-mo."
+    },
+    {
+      "id": "f02-12",
+      "tipo": "emparejar",
+      "tema": "f02.pravila",
+      "enunciado": "Spoji riječ s njezinim naglašenim slogom.",
+      "pares": [
+        {
+          "a": "amigo",
+          "b": "MI"
+        },
+        {
+          "a": "profesor",
+          "b": "SOR"
+        },
+        {
+          "a": "zapato",
+          "b": "PA"
+        },
+        {
+          "a": "ciudad",
+          "b": "DAD"
+        },
+        {
+          "a": "lunes",
+          "b": "LU"
+        },
+        {
+          "a": "español",
+          "b": "ÑOL"
+        }
+      ],
+      "explicacion": "Amigo, zapato i lunes završavaju na samoglasnik ili -s: naglasak je na predzadnjem slogu (MI, PA, LU). Profesor, ciudad i español završavaju na drugi suglasnik: naglasak je na zadnjem (SOR, DAD, ÑOL)."
+    },
+    {
+      "id": "f02-13",
+      "tipo": "dictado",
+      "tema": "f02.sluh",
+      "estricto": true,
+      "enunciado": "Poslušaj i zapiši riječ. Pazi na naglasni znak.",
+      "audio": "sábado",
+      "explicacion": "Čuje se SA-ba-do: naglasak je na trećem slogu od kraja, a takve riječi uvijek imaju znak – sábado."
+    },
+    {
+      "id": "f02-14",
+      "tipo": "error",
+      "tema": "f02.znak",
+      "estricto": true,
+      "enunciado": "Jednoj riječi nedostaje naglasni znak. Dodirni je i napiši ispravno.",
+      "frase": "Un cafe con leche, por favor.",
+      "mal": "cafe",
+      "respuestas": [
+        "café"
+      ],
+      "hr": "Kavu s mlijekom, molim.",
+      "explicacion": "Ca-FE: riječ završava na samoglasnik, a naglasak je na zadnjem slogu, pa mora imati znak. Ostale riječi poštuju pravilo: LE-che, fa-VOR."
+    },
+    {
+      "id": "f02-15",
+      "tipo": "opcion",
+      "tema": "f02.znak",
+      "enunciado": "Zašto riječ *árbol* (stablo) ima naglasni znak?",
+      "opciones": [
+        "Jer završava na suglasnik l, a naglasak je na predzadnjem slogu.",
+        "Jer sve riječi na -l imaju znak.",
+        "Jer je naglasak na zadnjem slogu."
+      ],
+      "correcta": 0,
+      "explicacion": "Riječi na suglasnik (osim -n i -s) po pravilu imaju naglasak na zadnjem slogu, kao *hotel*. *Árbol* se izgovara AR-bol, s naglaskom na predzadnjem, pa znak pokazuje to odstupanje."
+    },
+    {
+      "id": "f02-16",
+      "tipo": "vf",
+      "tema": "f02.jednosloznice",
+      "enunciado": "Riječi od jednog sloga, kao *pan* i *sol*, pišu se bez naglasnog znaka.",
+      "correcta": true,
+      "explicacion": "Točno. U riječi od jednog sloga nema se što birati, pa znak ne treba. Iznimka su parovi poput tú/tu, él/el i sí/si, gdje znak razlikuje značenje – o njima je lekcija 19."
+    }
+  ]
+}

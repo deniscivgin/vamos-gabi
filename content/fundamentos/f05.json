@@ -1,0 +1,449 @@
+{
+  "id": "f05",
+  "num": 5,
+  "titulo": "Osobne zamjenice",
+  "resumen": "yo, tú, él, ella… i kada ih uopće treba reći",
+  "minutos": 5,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Osobne zamjenice kažu **tko** nešto radi: ja, ti, on… Španjolski ih ima nekoliko više nego hrvatski, jer «mi» i «vi» imaju muški i ženski oblik, a za «Vi» iz poštovanja postoji posebna riječ."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Osobne zamjenice",
+      "cabecera": [
+        "broj",
+        "španjolski",
+        "hrvatski"
+      ],
+      "filas": [
+        [
+          "jd.",
+          "yo",
+          "ja"
+        ],
+        [
+          "jd.",
+          "tú",
+          "ti"
+        ],
+        [
+          "jd.",
+          "él",
+          "on"
+        ],
+        [
+          "jd.",
+          "ella",
+          "ona"
+        ],
+        [
+          "jd.",
+          "usted",
+          "Vi (jednoj osobi)"
+        ],
+        [
+          "mn.",
+          "nosotros, nosotras",
+          "mi"
+        ],
+        [
+          "mn.",
+          "vosotros, vosotras",
+          "vi"
+        ],
+        [
+          "mn.",
+          "ellos, ellas",
+          "oni, one"
+        ],
+        [
+          "mn.",
+          "ustedes",
+          "Vi (više osoba)"
+        ]
+      ],
+      "voz": 1
+    },
+    {
+      "tipo": "p",
+      "texto": "Ženski oblici *nosotras, vosotras, ellas* koriste se samo kad su u skupini **same žene ili djevojke**. Čim je u skupini barem jedan muškarac, ide muški oblik: *nosotros, vosotros, ellos*. Kad u skupinu ubrajaš i sebe (*yo*), to je «mi»; kad je u skupini *tú*, ali ne i *yo*, to je «vi»."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Tko je to?",
+      "cabecera": [
+        "umjesto…",
+        "kaže se"
+      ],
+      "filas": [
+        [
+          "Carlos y yo",
+          "nosotros"
+        ],
+        [
+          "tú y Javi",
+          "vosotros"
+        ],
+        [
+          "Pedro y Ángela",
+          "ellos"
+        ],
+        [
+          "Ángela e Isabel",
+          "ellas"
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Zamjenica se obično ispušta",
+      "texto": "Kao u hrvatskom, lice se vidi iz nastavka glagola, pa se zamjenica najčešće ne govori: *Hablo español.* = Govorim španjolski. Zamjenicu stavi kad nekoga **ističeš** ili **uspoređuješ**: *Yo soy de Zagreb, ella es de Madrid.*"
+    },
+    {
+      "tipo": "p",
+      "texto": "U ovoj lekciji zamjenice vježbaš uz glagol *ser* (biti). Njega ćeš detaljno učiti kasnije; zasad samo pogledaj koji oblik ide uz koju zamjenicu."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Zamjenice uz glagol ser (biti)",
+      "cabecera": [
+        "španjolski",
+        "hrvatski"
+      ],
+      "filas": [
+        [
+          "yo soy",
+          "ja sam"
+        ],
+        [
+          "tú eres",
+          "ti si"
+        ],
+        [
+          "él / ella es",
+          "on / ona je"
+        ],
+        [
+          "usted es",
+          "Vi ste (jedna osoba)"
+        ],
+        [
+          "nosotros somos",
+          "mi smo"
+        ],
+        [
+          "vosotros sois",
+          "vi ste"
+        ],
+        [
+          "ellos / ellas son",
+          "oni / one su"
+        ],
+        [
+          "ustedes son",
+          "Vi ste (više osoba)"
+        ]
+      ]
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Soy Javi.",
+          "hr": "Ja sam Javi."
+        },
+        {
+          "es": "¿Eres de Madrid?",
+          "hr": "Jesi li iz Madrida?"
+        },
+        {
+          "es": "Somos amigos.",
+          "hr": "Prijatelji smo."
+        },
+        {
+          "es": "Yo soy de Zagreb y ella es de Madrid.",
+          "hr": "Ja sam iz Zagreba, a ona je iz Madrida."
+        },
+        {
+          "es": "Me llamo Isabel. ¿Y tú?",
+          "hr": "Zovem se Isabel. A ti?"
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Tú** i **usted** odnose se kao naše «ti» i «Vi»: *tú* govoriš prijateljima, obitelji i vršnjacima, a *usted* nepoznatim odraslim osobama, starijima i u službenim situacijama. U množini je isto: *vosotros* je «vi» za prijatelje, a *ustedes* za osobe kojima govoriš «Vi». U Španjolskoj se prijateljima u množini kaže *vosotros*; taj oblik uči i tvoj udžbenik."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "*Usted* i *ustedes* znače «Vi», ali glagol uz njih ide u **3. lice**, isto kao uz *él/ella* i *ellos/ellas*: *¿Usted es de Madrid?*, *¿Usted habla español?* U hrvatskom kažemo «Vi **ste**», pa se lako pogriješi i kaže *usted sois* ili *usted eres*."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "✏️",
+      "titulo": "Mali znak, drugo značenje",
+      "texto": "*tú* s naglasnim znakom znači «ti», a *tu* bez njega «tvoj»: *Tú eres Javi.* ↔ *tu libro* (tvoja knjiga). Isto vrijedi za *él* («on») i *el* (član): *Él es el profesor.* = On je profesor."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f05-01",
+      "tipo": "emparejar",
+      "tema": "f05.znacenje",
+      "enunciado": "Spoji zamjenicu s hrvatskim prijevodom.",
+      "pares": [
+        {
+          "a": "yo",
+          "b": "ja"
+        },
+        {
+          "a": "tú",
+          "b": "ti"
+        },
+        {
+          "a": "ella",
+          "b": "ona"
+        },
+        {
+          "a": "nosotros",
+          "b": "mi"
+        },
+        {
+          "a": "vosotros",
+          "b": "vi"
+        },
+        {
+          "a": "ellos",
+          "b": "oni"
+        }
+      ],
+      "explicacion": "Jednina: yo (ja), tú (ti), él/ella (on/ona). Množina: nosotros (mi), vosotros (vi), ellos (oni). Ženski oblici završavaju na -a ili -as: ella, nosotras, vosotras, ellas."
+    },
+    {
+      "id": "f05-02",
+      "tipo": "opcion",
+      "tema": "f05.zamjena",
+      "enunciado": "Koja zamjenica zamjenjuje «Javi y yo»?",
+      "opciones": [
+        "ellos",
+        "nosotros",
+        "vosotros"
+      ],
+      "correcta": 1,
+      "explicacion": "Kad je u skupini i «yo» (ja), cijela skupina je «mi»: nosotros. Javi i ja = mi."
+    },
+    {
+      "id": "f05-03",
+      "tipo": "clasificar",
+      "tema": "f05.broj",
+      "enunciado": "Razvrstaj zamjenice: jednina ili množina?",
+      "columnas": [
+        "jednina",
+        "množina"
+      ],
+      "items": [
+        {
+          "t": "yo",
+          "c": 0
+        },
+        {
+          "t": "nosotros",
+          "c": 1
+        },
+        {
+          "t": "tú",
+          "c": 0
+        },
+        {
+          "t": "ellas",
+          "c": 1
+        },
+        {
+          "t": "usted",
+          "c": 0
+        },
+        {
+          "t": "vosotras",
+          "c": 1
+        },
+        {
+          "t": "él",
+          "c": 0
+        },
+        {
+          "t": "ustedes",
+          "c": 1
+        },
+        {
+          "t": "ella",
+          "c": 0
+        },
+        {
+          "t": "ellos",
+          "c": 1
+        }
+      ],
+      "explicacion": "Jednina (jedna osoba): yo, tú, él, ella, usted. Množina (više osoba): nosotros, vosotras, ellos, ellas, ustedes. Usted je «Vi» jednoj osobi, a ustedes «Vi» za više njih."
+    },
+    {
+      "id": "f05-04",
+      "tipo": "opcion",
+      "tema": "f05.tu-usted",
+      "enunciado": "Javi razgovara s prijateljem Carlosom. Kojom mu se zamjenicom obraća?",
+      "opciones": [
+        "usted",
+        "tú",
+        "vosotros"
+      ],
+      "correcta": 1,
+      "explicacion": "Prijateljima, obitelji i vršnjacima govori se «tú», kao naše «ti». «Usted» je za osobe kojima govoriš «Vi», a «vosotros» za više prijatelja odjednom."
+    },
+    {
+      "id": "f05-05",
+      "tipo": "hueco",
+      "tema": "f05.zamjena",
+      "enunciado": "Umjesto «Tú y Carlos» napiši jednu zamjenicu. «Tú y Carlos sois de Madrid.» → ___ sois de Madrid.",
+      "respuestas": [
+        "Vosotros"
+      ],
+      "hr": "Ti i Carlos ste iz Madrida.",
+      "explicacion": "Tú + još netko (bez «yo») = «vi»: vosotros. Carlos je muško, pa ide muški oblik, a ne vosotras."
+    },
+    {
+      "id": "f05-06",
+      "tipo": "opcion",
+      "tema": "f05.tu-usted",
+      "enunciado": "Na ulici pitaš nepoznatu stariju gospođu gdje je kolodvor. Kojom joj se zamjenicom obraćaš?",
+      "opciones": [
+        "tú",
+        "ella",
+        "usted"
+      ],
+      "correcta": 2,
+      "explicacion": "Nepoznatim odraslim i starijim osobama obraćaš se s «usted», kao s našim «Vi». «Ella» znači «ona»: tako govoriš o njoj, a ne njoj."
+    },
+    {
+      "id": "f05-07",
+      "tipo": "hueco",
+      "tema": "f05.zamjena",
+      "enunciado": "Umjesto imena napiši jednu zamjenicu. «María e Isabel son de Madrid.» → ___ son de Madrid.",
+      "respuestas": [
+        "Ellas"
+      ],
+      "hr": "María i Isabel su iz Madrida.",
+      "explicacion": "Obje su ženskog roda, pa je zamjenica ellas (one). Ellos bi bilo da je u skupini barem jedan muškarac. Usput: veznik «y» ispred riječi koja počinje glasom i postaje «e» (María e Isabel)."
+    },
+    {
+      "id": "f05-08",
+      "tipo": "vf",
+      "tema": "f05.ispustanje",
+      "enunciado": "Rečenica *Soy de Zagreb.* ispravna je i bez zamjenice «yo».",
+      "correcta": true,
+      "explicacion": "Tvrdnja stoji. Oblik «soy» već znači «ja sam», pa «yo» nije potreban, isto kao što u hrvatskom kažemo «Iz Zagreba sam». «Yo» se dodaje samo za isticanje ili usporedbu."
+    },
+    {
+      "id": "f05-09",
+      "tipo": "opcion",
+      "tema": "f05.usted-3lice",
+      "enunciado": "Javi se profesorici obraća s «Vi»: «¿Usted ___ de Madrid?»",
+      "opciones": [
+        "eres",
+        "sois",
+        "es"
+      ],
+      "correcta": 2,
+      "hr": "Jeste li Vi iz Madrida?",
+      "explicacion": "Uz «usted» glagol ide u 3. lice jednine, isto kao uz él i ella: usted es. «Eres» ide uz tú, a «sois» uz vosotros. (U Španjolskoj učenici profesorima često govore i «tú».)"
+    },
+    {
+      "id": "f05-10",
+      "tipo": "hueco",
+      "tema": "f05.zamjena",
+      "estricto": true,
+      "enunciado": "Umjesto «El profesor» napiši jednu zamjenicu (pazi na naglasni znak). «El profesor es de Sevilla.» → ___ es de Sevilla.",
+      "respuestas": [
+        "Él"
+      ],
+      "hr": "Profesor je iz Seville.",
+      "explicacion": "El profesor je jedna muška osoba, pa je zamjenica él (on). Piše se s naglasnim znakom: él = on, el = član."
+    },
+    {
+      "id": "f05-11",
+      "tipo": "opcion",
+      "tema": "f05.naglasni",
+      "enunciado": "U kojoj je rečenici sve točno napisano?",
+      "opciones": [
+        "Tu eres mi amigo.",
+        "Tú eres mi amigo.",
+        "Tú éres mi amigo."
+      ],
+      "correcta": 1,
+      "hr": "Ti si moj prijatelj.",
+      "explicacion": "Tú (ti) piše se s naglasnim znakom; tu bez znaka znači «tvoj» (tu libro). Glagol eres nema naglasni znak."
+    },
+    {
+      "id": "f05-12",
+      "tipo": "dictado",
+      "tema": "f05.isticanje",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Yo soy de Zagreb, ¿y tú?",
+      "explicacion": "Yo = ja, tú = ti. Tú se piše s naglasnim znakom, a pitanje u španjolskom počinje obrnutim upitnikom: ¿y tú?"
+    },
+    {
+      "id": "f05-13",
+      "tipo": "opcion",
+      "tema": "f05.rod",
+      "enunciado": "Javi, Carlos i Isabel su prijatelji. Kojom zamjenicom govoriš o njima?",
+      "opciones": [
+        "ellas",
+        "ellos",
+        "vosotros"
+      ],
+      "correcta": 1,
+      "explicacion": "Skupina je mješovita (dva dečka i jedna djevojka), pa ide muški oblik: ellos. Ellas se koristi samo kad su sve osobe ženskog roda. Vosotros bi značilo da se njima obraćaš («vi»)."
+    },
+    {
+      "id": "f05-14",
+      "tipo": "error",
+      "tema": "f05.rod",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "María es mi amiga. Él es de Madrid.",
+      "mal": "Él",
+      "respuestas": [
+        "Ella"
+      ],
+      "explicacion": "María je ženska osoba (mi amiga), pa je zamjenica ella (ona). Él znači «on»."
+    },
+    {
+      "id": "f05-15",
+      "tipo": "ordenar",
+      "tema": "f05.isticanje",
+      "enunciado": "Složi rečenicu: «Ja sam iz Zagreba, a ona je iz Madrida.»",
+      "respuestas": [
+        "Yo soy de Zagreb y ella es de Madrid.",
+        "Ella es de Madrid y yo soy de Zagreb."
+      ],
+      "explicacion": "Kad uspoređuješ dvije osobe, zamjenice se ne ispuštaju: yo… y ella… Uz «yo» ide soy, a uz «ella» es."
+    },
+    {
+      "id": "f05-16",
+      "tipo": "transformar",
+      "tema": "f05.usted-3lice",
+      "enunciado": "Isto pitanje postavi osobi kojoj govoriš «Vi» (usted).",
+      "frase": "¿Tú eres de Madrid?",
+      "respuestas": [
+        "¿Usted es de Madrid?",
+        "¿Es usted de Madrid?",
+        "¿Es de Madrid?"
+      ],
+      "hr": "Jesi li iz Madrida?",
+      "explicacion": "Tú eres → usted es. Uz «usted» glagol je u 3. licu jednine (es), a ne u obliku za tú (eres) ni za vosotros (sois)."
+    }
+  ]
+}

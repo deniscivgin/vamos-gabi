@@ -1,0 +1,430 @@
+{
+  "id": "f04",
+  "num": 4,
+  "titulo": "Pridjev",
+  "resumen": "un coche rojo, una casa roja: pridjev ide iza imenice",
+  "minutos": 5,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Pridjev se, kao i u hrvatskom, **slaže s imenicom u rodu i broju**: visok dječak, visoka djevojka. Dvije su razlike: oblika je manje nego u hrvatskom, a pridjev najčešće stoji **iza** imenice."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Pridjevi na -o imaju četiri oblika",
+      "cabecera": [
+        "broj",
+        "muški rod",
+        "ženski rod"
+      ],
+      "filas": [
+        [
+          "jednina",
+          "alt[o]",
+          "alt[a]"
+        ],
+        [
+          "množina",
+          "alt[os]",
+          "alt[as]"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Pridjevi na **-e** i na **suglasnik** imaju **isti oblik za oba roda**: *un chico inteligente, una chica inteligente*; *un coche azul, una mochila azul*. Množina se tvori kao kod imenica: samoglasnik + **s** (*grande → grandes*), suglasnik + **es** (*azul → azules*)."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🌍",
+      "titulo": "Nacionalnosti i pridjevi na -or",
+      "texto": "Pridjevi nacionalnosti koji završavaju na suglasnik u ženskom rodu **dobivaju -a**: *español → española*, *inglés → inglesa*. Isto vrijedi za većinu pridjeva na **-or**: *trabajador → trabajadora* (vrijedan, vrijedna). Iznimke su *mayor* (stariji) i *mejor* (bolji), koji su isti za oba roda: *mi hermana mayor*. Množina: *españoles, españolas*. Pazi na naglasni znak: ima ga samo *inglés*, a *inglesa*, *ingleses* i *inglesas* pišu se bez njega."
+    },
+    {
+      "tipo": "p",
+      "texto": "Pridjev najčešće stoji **iza imenice** – obrnuto nego u hrvatskom: *un coche rojo* (crveni auto), *una chica simpática* (simpatična djevojka)."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Javi es alto y moreno.",
+          "hr": "Javi je visok i tamnokos."
+        },
+        {
+          "es": "Isabel es alta y rubia.",
+          "hr": "Isabel je visoka i plavokosa."
+        },
+        {
+          "es": "Tengo un perro pequeño.",
+          "hr": "Imam malog psa."
+        },
+        {
+          "es": "Es una casa bonita.",
+          "hr": "To je lijepa kuća."
+        },
+        {
+          "es": "Las mochilas son verdes.",
+          "hr": "Ruksaci su zeleni."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Kad su u skupini i muški i ženski rod, pridjev ide u **muški rod množine**: *Javi y María son altos.* Ženski rod množine vrijedi samo za žensko društvo: *Isabel y María son altas.*"
+    },
+    {
+      "tipo": "aviso",
+      "icono": "✂️",
+      "titulo": "buen i mal",
+      "texto": "*Bueno* (dobar) i *malo* (loš) često stoje i ispred imenice. Ispred imenice **muškog roda u jednini** tada gube -o: *un buen amigo* (dobar prijatelj), *hace mal tiempo* (loše je vrijeme). U ženskom rodu ništa se ne mijenja: *una buena amiga*."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Izgled i karakter",
+      "items": [
+        {
+          "es": "alto",
+          "hr": "visok"
+        },
+        {
+          "es": "bajo",
+          "hr": "nizak"
+        },
+        {
+          "es": "rubio",
+          "hr": "plavokos"
+        },
+        {
+          "es": "moreno",
+          "hr": "tamnokos"
+        },
+        {
+          "es": "joven",
+          "hr": "mlad"
+        },
+        {
+          "es": "simpático",
+          "hr": "simpatičan"
+        },
+        {
+          "es": "divertido",
+          "hr": "zabavan"
+        },
+        {
+          "es": "aburrido",
+          "hr": "dosadan"
+        },
+        {
+          "es": "inteligente",
+          "hr": "pametan"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Boje i stvari",
+      "items": [
+        {
+          "es": "rojo",
+          "hr": "crven"
+        },
+        {
+          "es": "azul",
+          "hr": "plav"
+        },
+        {
+          "es": "verde",
+          "hr": "zelen"
+        },
+        {
+          "es": "blanco",
+          "hr": "bijel"
+        },
+        {
+          "es": "negro",
+          "hr": "crn"
+        },
+        {
+          "es": "grande",
+          "hr": "velik"
+        },
+        {
+          "es": "pequeño",
+          "hr": "malen"
+        },
+        {
+          "es": "nuevo",
+          "hr": "nov"
+        },
+        {
+          "es": "viejo",
+          "hr": "star"
+        },
+        {
+          "es": "bonito",
+          "hr": "lijep"
+        },
+        {
+          "es": "feo",
+          "hr": "ružan"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Dvije su tipične greške. Prva je hrvatski red riječi: «un rojo coche» umjesto *un coche rojo*. Druga je zaboravljeno slaganje: pridjev se slaže s imenicom i kad stoji iza *es* ili *son*. *La casa es bonit[a].* *Los libros son nuev[os].*"
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f04-01",
+      "tipo": "opcion",
+      "tema": "f04.rod",
+      "enunciado": "Isabel es ___.",
+      "opciones": [
+        "alto",
+        "alta",
+        "altas"
+      ],
+      "correcta": 1,
+      "explicacion": "Isabel je djevojka, pa pridjev ide u ženski rod jednine: alta. Alto je muški rod, a altas ženski rod množine."
+    },
+    {
+      "id": "f04-02",
+      "tipo": "hueco",
+      "tema": "f04.broj",
+      "enunciado": "Javi y Carlos son ___ (alto).",
+      "respuestas": [
+        "altos"
+      ],
+      "explicacion": "Dvojica dječaka – muški rod množine: altos. Pridjev na -o u množini dobiva -s, baš kao imenica (libro → libros)."
+    },
+    {
+      "id": "f04-03",
+      "tipo": "clasificar",
+      "tema": "f04.oblici",
+      "enunciado": "Mijenja li pridjev oblik u ženskom rodu?",
+      "columnas": [
+        "-o → -a",
+        "isti oblik"
+      ],
+      "items": [
+        {
+          "t": "rojo",
+          "c": 0
+        },
+        {
+          "t": "grande",
+          "c": 1
+        },
+        {
+          "t": "simpático",
+          "c": 0
+        },
+        {
+          "t": "azul",
+          "c": 1
+        },
+        {
+          "t": "pequeño",
+          "c": 0
+        },
+        {
+          "t": "verde",
+          "c": 1
+        },
+        {
+          "t": "bonito",
+          "c": 0
+        },
+        {
+          "t": "inteligente",
+          "c": 1
+        },
+        {
+          "t": "negro",
+          "c": 0
+        },
+        {
+          "t": "joven",
+          "c": 1
+        }
+      ],
+      "explicacion": "Pridjevi na -o imaju ženski rod na -a: roja, simpática, pequeña, bonita, negra. Pridjevi na -e i na suglasnik (grande, verde, inteligente, azul, joven) isti su za oba roda: un chico joven, una chica joven."
+    },
+    {
+      "id": "f04-04",
+      "tipo": "hueco",
+      "tema": "f04.rod",
+      "enunciado": "La casa es ___ (pequeño).",
+      "hr": "Kuća je malena.",
+      "respuestas": [
+        "pequeña"
+      ],
+      "explicacion": "Casa je ženskog roda (la casa), pa pridjev dobiva -a: pequeña. Pridjev se slaže s imenicom i kad stoji iza «es»."
+    },
+    {
+      "id": "f04-05",
+      "tipo": "ordenar",
+      "tema": "f04.polozaj",
+      "enunciado": "Složi rečenicu: «Imam crveni auto.»",
+      "respuestas": [
+        "Tengo un coche rojo."
+      ],
+      "explicacion": "Pridjev stoji iza imenice: un coche rojo. Hrvatski red riječi («un rojo coche») u španjolskom je greška."
+    },
+    {
+      "id": "f04-06",
+      "tipo": "opcion",
+      "tema": "f04.broj",
+      "enunciado": "Las mochilas son ___.",
+      "hr": "Ruksaci su plavi.",
+      "opciones": [
+        "azul",
+        "azulas",
+        "azules"
+      ],
+      "correcta": 2,
+      "explicacion": "Azul završava na suglasnik: isti je za oba roda, a u množini dobiva -es: azules. Oblik «azulas» ne postoji."
+    },
+    {
+      "id": "f04-07",
+      "tipo": "hueco",
+      "tema": "f04.nacionalnost",
+      "enunciado": "María es ___ (español).",
+      "respuestas": [
+        "española"
+      ],
+      "explicacion": "Pridjevi nacionalnosti na suglasnik u ženskom rodu dobivaju -a: español → española. U španjolskom se nacionalnost piše malim početnim slovom, iako je u hrvatskom «Španjolka» velikim."
+    },
+    {
+      "id": "f04-08",
+      "tipo": "opcion",
+      "tema": "f04.nacionalnost",
+      "enunciado": "Los chicos son ___.",
+      "hr": "Dječaci su Englezi.",
+      "opciones": [
+        "ingléses",
+        "inglesos",
+        "ingleses"
+      ],
+      "correcta": 2,
+      "explicacion": "Inglés završava na suglasnik, pa množina dobiva -es: ingleses. Naglasni znak tada nestaje, jer naglasak ionako pada na predzadnji slog: in-GLE-ses."
+    },
+    {
+      "id": "f04-09",
+      "tipo": "error",
+      "tema": "f04.rod",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Tengo una mochila nuevo.",
+      "hr": "Imam novi ruksak.",
+      "mal": "nuevo",
+      "respuestas": [
+        "nueva"
+      ],
+      "explicacion": "Mochila je ženskog roda (una mochila), pa i pridjev mora biti u ženskom rodu: nueva. Ne ravnaj se po hrvatskom – «ruksak» je muškog roda, ali mochila nije."
+    },
+    {
+      "id": "f04-10",
+      "tipo": "opcion",
+      "tema": "f04.mjesovito",
+      "enunciado": "Javi y María son ___.",
+      "opciones": [
+        "altos",
+        "altas",
+        "alto"
+      ],
+      "correcta": 0,
+      "explicacion": "Kad su u skupini muški i ženski rod zajedno, pridjev ide u muški rod množine: altos. Altas bi vrijedilo samo za dvije djevojke ili žene."
+    },
+    {
+      "id": "f04-11",
+      "tipo": "dictado",
+      "tema": "f04.polozaj",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Es una chica muy simpática.",
+      "explicacion": "Pridjev simpática stoji iza imenice chica i slaže se s njom: ženski rod, jednina. Naglasni znak je na á: sim-PÁ-ti-ca."
+    },
+    {
+      "id": "f04-12",
+      "tipo": "opcion",
+      "tema": "f04.buen",
+      "enunciado": "Carlos es un ___ amigo.",
+      "hr": "Carlos je dobar prijatelj.",
+      "opciones": [
+        "bueno",
+        "buen",
+        "buena"
+      ],
+      "correcta": 1,
+      "explicacion": "Bueno ispred imenice muškog roda u jednini gubi -o: un buen amigo. Buena ide uz ženski rod: una buena amiga."
+    },
+    {
+      "id": "f04-13",
+      "tipo": "transformar",
+      "tema": "f04.broj",
+      "enunciado": "Prebaci rečenicu u množinu.",
+      "frase": "El coche es verde.",
+      "respuestas": [
+        "Los coches son verdes."
+      ],
+      "explicacion": "U množinu ide sve: član (el → los), imenica (coche → coches), glagol (es → son) i pridjev (verde → verdes). Verde završava na samoglasnik, pa dobiva samo -s."
+    },
+    {
+      "id": "f04-14",
+      "tipo": "emparejar",
+      "tema": "f04.rijeci",
+      "enunciado": "Spoji suprotnosti.",
+      "pares": [
+        {
+          "a": "alto",
+          "b": "bajo"
+        },
+        {
+          "a": "grande",
+          "b": "pequeño"
+        },
+        {
+          "a": "nuevo",
+          "b": "viejo"
+        },
+        {
+          "a": "bonito",
+          "b": "feo"
+        },
+        {
+          "a": "divertido",
+          "b": "aburrido"
+        },
+        {
+          "a": "blanco",
+          "b": "negro"
+        }
+      ],
+      "explicacion": "Alto (visok) – bajo (nizak), grande (velik) – pequeño (malen), nuevo (nov) – viejo (star), bonito (lijep) – feo (ružan), divertido (zabavan) – aburrido (dosadan), blanco (bijel) – negro (crn)."
+    },
+    {
+      "id": "f04-15",
+      "tipo": "vf",
+      "tema": "f04.or",
+      "enunciado": "Točno je reći *una chica trabajador*, jer pridjevi na suglasnik imaju isti oblik za oba roda.",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. Pridjevi na -or kao trabajador iznimka su: u ženskom rodu dobivaju -a, pa je ispravno una chica trabajadora. Isto vrijedi za nacionalnosti na suglasnik: española, inglesa."
+    },
+    {
+      "id": "f04-16",
+      "tipo": "hueco",
+      "tema": "f04.buen",
+      "enunciado": "Hoy hace ___ tiempo. (malo)",
+      "hr": "Danas je loše vrijeme.",
+      "respuestas": [
+        "mal"
+      ],
+      "explicacion": "Malo ispred imenice muškog roda u jednini gubi -o: mal tiempo. Jednako se ponaša bueno: hace buen tiempo (lijepo je vrijeme)."
+    }
+  ]
+}

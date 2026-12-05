@@ -1,0 +1,465 @@
+{
+  "id": "f07",
+  "num": 7,
+  "titulo": "Prezent: glagoli na -er i -ir",
+  "resumen": "como, vivo… gotovo isti nastavci, razlika na dva mjesta",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Glagoli na **-er** i **-ir** sprežu se po istom receptu kao oni na -ar: makni završetak (comer → com-, vivir → viv-) i na osnovu dodaj nastavak za lice. Dobra vijest: nastavci za -er i -ir gotovo su isti."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "-er",
+      "verbo": "comer",
+      "hr": "jesti",
+      "formas": [
+        "com[o]",
+        "com[es]",
+        "com[e]",
+        "com[emos]",
+        "com[éis]",
+        "com[en]"
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "-ir",
+      "verbo": "vivir",
+      "hr": "živjeti",
+      "formas": [
+        "viv[o]",
+        "viv[es]",
+        "viv[e]",
+        "viv[imos]",
+        "viv[ís]",
+        "viv[en]"
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔍",
+      "titulo": "Razlika je samo na dva mjesta",
+      "texto": "Glagoli na -er i -ir razlikuju se **samo u nosotros i vosotros**: com[emos], com[éis] ↔ viv[imos], viv[ís]. U ostala četiri oblika nastavci su jednaki: -o, -es, -e, -en."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Usporedba s -ar",
+      "cabecera": [
+        "hablar",
+        "comer",
+        "vivir"
+      ],
+      "filas": [
+        [
+          "habl[o]",
+          "com[o]",
+          "viv[o]"
+        ],
+        [
+          "habl[as]",
+          "com[es]",
+          "viv[es]"
+        ],
+        [
+          "habl[a]",
+          "com[e]",
+          "viv[e]"
+        ],
+        [
+          "habl[amos]",
+          "com[emos]",
+          "viv[imos]"
+        ],
+        [
+          "habl[áis]",
+          "com[éis]",
+          "viv[ís]"
+        ],
+        [
+          "habl[an]",
+          "com[en]",
+          "viv[en]"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Usporedi s glagolima na -ar: gdje *hablar* ima **a**, *comer* ima **e** (habl[a]s → com[e]s, habl[a]mos → com[e]mos, habl[a]n → com[e]n). Oblik za «yo» u sve tri skupine završava na **-o**."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Glagoli na -er",
+      "items": [
+        {
+          "es": "comer",
+          "hr": "jesti"
+        },
+        {
+          "es": "beber",
+          "hr": "piti"
+        },
+        {
+          "es": "leer",
+          "hr": "čitati"
+        },
+        {
+          "es": "aprender",
+          "hr": "učiti, naučiti"
+        },
+        {
+          "es": "comprender",
+          "hr": "razumjeti"
+        },
+        {
+          "es": "correr",
+          "hr": "trčati"
+        },
+        {
+          "es": "vender",
+          "hr": "prodavati"
+        },
+        {
+          "es": "responder",
+          "hr": "odgovoriti"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Glagoli na -ir",
+      "items": [
+        {
+          "es": "vivir",
+          "hr": "živjeti, stanovati"
+        },
+        {
+          "es": "escribir",
+          "hr": "pisati"
+        },
+        {
+          "es": "abrir",
+          "hr": "otvoriti"
+        },
+        {
+          "es": "subir",
+          "hr": "popeti se, ići gore"
+        },
+        {
+          "es": "recibir",
+          "hr": "primiti, dobiti"
+        },
+        {
+          "es": "decidir",
+          "hr": "odlučiti"
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Como en casa a las dos.",
+          "hr": "Jedem kod kuće u dva."
+        },
+        {
+          "es": "¿Bebes agua o zumo?",
+          "hr": "Piješ li vodu ili sok?"
+        },
+        {
+          "es": "Mi abuela lee mucho.",
+          "hr": "Moja baka puno čita."
+        },
+        {
+          "es": "Aprendemos español en clase.",
+          "hr": "Na satu učimo španjolski."
+        },
+        {
+          "es": "Vivimos en Zagreb.",
+          "hr": "Živimo u Zagrebu."
+        },
+        {
+          "es": "¿Escribís en español?",
+          "hr": "Pišete li na španjolskom?"
+        },
+        {
+          "es": "Mis padres abren la tienda a las nueve.",
+          "hr": "Moji roditelji otvaraju trgovinu u devet."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Najčešća greška je *vivemos* umjesto *viv[imos]*. Glagoli na **-ir** u nosotros i vosotros imaju **i** (vivimos, vivís), a glagoli na **-er** imaju **e** (comemos, coméis). Ne zaboravi naglasni znak: com[éis], viv[ís]."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "📖",
+      "titulo": "leer: dva e zaredom",
+      "texto": "Kod *leer* osnova je *le-*, pa se u nekim oblicima nađu dva **e** jedno do drugoga: lees, lee, leemos, leéis, leen. To je potpuno pravilno, ništa se ne izbacuje."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f07-01",
+      "tipo": "opcion",
+      "tema": "f07.yo",
+      "enunciado": "Yo ___ en Zagreb.",
+      "opciones": [
+        "vive",
+        "vives",
+        "vivo"
+      ],
+      "correcta": 2,
+      "explicacion": "Nastavak za «yo» je -o u sve tri skupine: hablo, como, vivo. Vive je oblik za él/ella, a vives za tú."
+    },
+    {
+      "id": "f07-02",
+      "tipo": "hueco",
+      "tema": "f07.tu",
+      "enunciado": "Tú ___ (comer) en casa.",
+      "respuestas": [
+        "comes"
+      ],
+      "hr": "Ti jedeš kod kuće.",
+      "explicacion": "Nastavak za «tú» kod glagola na -er je -es: comes. Kod glagola na -ar bilo bi -as: hablas."
+    },
+    {
+      "id": "f07-03",
+      "tipo": "hueco",
+      "tema": "f07.el",
+      "enunciado": "Mi abuela ___ (leer) mucho.",
+      "respuestas": [
+        "lee"
+      ],
+      "hr": "Moja baka puno čita.",
+      "explicacion": "«Mi abuela» je treće lice jednine (ella), nastavak je -e: le + e = lee. Dva e zaredom ovdje su pravilna."
+    },
+    {
+      "id": "f07-04",
+      "tipo": "opcion",
+      "tema": "f07.nosotros-ir",
+      "enunciado": "Nosotros ___ en Madrid.",
+      "opciones": [
+        "vivemos",
+        "vivimos",
+        "vivamos"
+      ],
+      "correcta": 1,
+      "explicacion": "Vivir je glagol na -ir, a oni u «nosotros» imaju -imos: vivimos. Nastavak -emos imaju glagoli na -er (comemos)."
+    },
+    {
+      "id": "f07-05",
+      "tipo": "clasificar",
+      "tema": "f07.er-ir",
+      "enunciado": "Razvrstaj oblike: je li glagol na -er ili na -ir?",
+      "columnas": [
+        "-er",
+        "-ir"
+      ],
+      "items": [
+        {
+          "t": "bebemos",
+          "c": 0
+        },
+        {
+          "t": "escribimos",
+          "c": 1
+        },
+        {
+          "t": "leéis",
+          "c": 0
+        },
+        {
+          "t": "vivís",
+          "c": 1
+        },
+        {
+          "t": "aprendemos",
+          "c": 0
+        },
+        {
+          "t": "abrimos",
+          "c": 1
+        },
+        {
+          "t": "vendéis",
+          "c": 0
+        },
+        {
+          "t": "subís",
+          "c": 1
+        },
+        {
+          "t": "corremos",
+          "c": 0
+        },
+        {
+          "t": "recibimos",
+          "c": 1
+        }
+      ],
+      "explicacion": "U «nosotros» i «vosotros» skupina se vidi iz nastavka: -emos i -éis imaju glagoli na -er (bebemos, vendéis), a -imos i -ís glagoli na -ir (escribimos, vivís)."
+    },
+    {
+      "id": "f07-06",
+      "tipo": "hueco",
+      "tema": "f07.usted",
+      "enunciado": "¿Usted ___ (comprender) la pregunta?",
+      "respuestas": [
+        "comprende"
+      ],
+      "hr": "Razumijete li (Vi) pitanje?",
+      "explicacion": "Uz «usted» ide treće lice jednine, kao uz él/ella: comprende. Comprendéis bi bio oblik za vosotros."
+    },
+    {
+      "id": "f07-07",
+      "tipo": "conjugar",
+      "tema": "f07.sprezanje-er",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "beber",
+      "hr": "piti",
+      "formas": [
+        "bebo",
+        "bebes",
+        "bebe",
+        "bebemos",
+        "bebéis",
+        "beben"
+      ],
+      "explicacion": "Osnova beb- + nastavci za -er: -o, -es, -e, -emos, -éis, -en. Naglasni znak ima samo bebéis."
+    },
+    {
+      "id": "f07-08",
+      "tipo": "emparejar",
+      "tema": "f07.lice",
+      "enunciado": "Spoji zamjenicu s oblikom glagola «escribir» (pisati).",
+      "pares": [
+        {
+          "a": "yo",
+          "b": "escribo"
+        },
+        {
+          "a": "tú",
+          "b": "escribes"
+        },
+        {
+          "a": "él",
+          "b": "escribe"
+        },
+        {
+          "a": "nosotras",
+          "b": "escribimos"
+        },
+        {
+          "a": "vosotros",
+          "b": "escribís"
+        },
+        {
+          "a": "ellas",
+          "b": "escriben"
+        }
+      ],
+      "explicacion": "Nastavci za -ir: -o, -es, -e, -imos, -ís, -en. Nosotras i ellas su ženski oblici zamjenica; glagol je isti kao uz nosotros i ellos."
+    },
+    {
+      "id": "f07-09",
+      "tipo": "hueco",
+      "tema": "f07.vosotros-er",
+      "enunciado": "Vosotros ___ (correr) en el parque.",
+      "respuestas": [
+        "corréis"
+      ],
+      "hr": "Trčite u parku.",
+      "explicacion": "Correr je glagol na -er: nastavak za «vosotros» je -éis, s naglasnim znakom: corréis."
+    },
+    {
+      "id": "f07-10",
+      "tipo": "opcion",
+      "tema": "f07.vosotros-ir",
+      "enunciado": "¿Vosotros ___ en Zagreb?",
+      "opciones": [
+        "vivéis",
+        "vivis",
+        "vivís"
+      ],
+      "correcta": 2,
+      "explicacion": "Glagoli na -ir u «vosotros» imaju -ís, s naglasnim znakom na í: vivís. Nastavak -éis pripada glagolima na -er (coméis)."
+    },
+    {
+      "id": "f07-11",
+      "tipo": "dictado",
+      "tema": "f07.nosotros-ir",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Vivimos en Madrid y comemos en casa.",
+      "explicacion": "Vivimos (-ir → -imos) i comemos (-er → -emos): oba su oblika za «nosotros». Vivimos se piše slovom v, iako zvuči kao b."
+    },
+    {
+      "id": "f07-12",
+      "tipo": "hueco",
+      "tema": "f07.ellos",
+      "enunciado": "Javi y Carlos ___ (beber) zumo de naranja.",
+      "respuestas": [
+        "beben"
+      ],
+      "hr": "Javi i Carlos piju sok od naranče.",
+      "explicacion": "Javi y Carlos = ellos. Nastavak za treće lice množine je -en, i kod glagola na -er i kod onih na -ir: beben."
+    },
+    {
+      "id": "f07-13",
+      "tipo": "conjugar",
+      "tema": "f07.sprezanje-ir",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "abrir",
+      "hr": "otvoriti",
+      "formas": [
+        "abro",
+        "abres",
+        "abre",
+        "abrimos",
+        "abrís",
+        "abren"
+      ],
+      "explicacion": "Osnova abr- + nastavci za -ir: -o, -es, -e, -imos, -ís, -en. Od glagola na -er razlikuju se samo abrimos i abrís."
+    },
+    {
+      "id": "f07-14",
+      "tipo": "vf",
+      "tema": "f07.nosotros-er",
+      "enunciado": "Glagol **comer** u prezentu, u obliku «nosotros», glasi *comimos*.",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. Comer je glagol na -er, pa je «nosotros» comemos. Nastavak -imos u prezentu imaju glagoli na -ir: vivimos, escribimos."
+    },
+    {
+      "id": "f07-15",
+      "tipo": "error",
+      "tema": "f07.vosotros-ir",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Vosotros escribéis muy bien.",
+      "mal": "escribéis",
+      "respuestas": [
+        "escribís"
+      ],
+      "hr": "Vi jako dobro pišete.",
+      "explicacion": "Escribir je glagol na -ir, pa je «vosotros» escribís. Nastavak -éis imaju samo glagoli na -er: coméis, bebéis."
+    },
+    {
+      "id": "f07-16",
+      "tipo": "transformar",
+      "tema": "f07.nosotros-er",
+      "enunciado": "Prebaci rečenicu u «nosotros».",
+      "frase": "Aprendo español en clase.",
+      "respuestas": [
+        "Aprendemos español en clase.",
+        "Nosotros aprendemos español en clase.",
+        "Nosotras aprendemos español en clase."
+      ],
+      "hr": "Učim španjolski na satu.",
+      "explicacion": "Aprendo (yo) → aprendemos (nosotros). Aprender je glagol na -er, zato -emos, a ne -imos."
+    }
+  ]
+}

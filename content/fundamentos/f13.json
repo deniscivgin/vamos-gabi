@@ -1,0 +1,452 @@
+{
+  "id": "f13",
+  "num": 13,
+  "titulo": "Ser, estar, hay",
+  "resumen": "Soy Javi, estoy en casa, hay un libro: tri puta «biti»",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "U hrvatskom je sve to «biti»: «Ja sam Ana», «U školi sam», «Na stolu je knjiga». Španjolski tu ima **tri različite riječi**: *ser*, *estar* i *hay*. Oblike već znaš – ovdje učiš kada ide koja."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Tri puta «biti»",
+      "cabecera": [
+        "riječ",
+        "što kaže",
+        "primjer"
+      ],
+      "filas": [
+        [
+          "**ser**",
+          "tko je, što je, kakav je",
+          "Soy Javi."
+        ],
+        [
+          "**estar**",
+          "gdje je, kako je sada",
+          "Estoy en casa."
+        ],
+        [
+          "**hay**",
+          "ima, postoji",
+          "Hay un libro."
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "p",
+      "texto": "**Ser** opisuje ono što netko ili nešto **jest**: identitet, podrijetlo i nacionalnost, zanimanje, karakter i izgled. Sa *ser* se kaže i koliko je sati i koji je dan."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Ser",
+      "items": [
+        {
+          "es": "Soy Javi.",
+          "hr": "Ja sam Javi."
+        },
+        {
+          "es": "Soy de Croacia.",
+          "hr": "Iz Hrvatske sam."
+        },
+        {
+          "es": "Isabel es española.",
+          "hr": "Isabel je Španjolka."
+        },
+        {
+          "es": "Mi madre es profesora.",
+          "hr": "Moja mama je profesorica."
+        },
+        {
+          "es": "Carlos es alto y simpático.",
+          "hr": "Carlos je visok i simpatičan."
+        },
+        {
+          "es": "Hoy es lunes.",
+          "hr": "Danas je ponedjeljak."
+        },
+        {
+          "es": "Son las tres.",
+          "hr": "Tri su sata."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Estar** kaže **gdje** se netko ili nešto nalazi i **kako** je u ovom trenutku: mjesto, prolazno stanje, raspoloženje. Zato se pita *¿Cómo estás?*, a odgovara *Estoy bien*."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Estar",
+      "items": [
+        {
+          "es": "Madrid está en España.",
+          "hr": "Madrid je u Španjolskoj."
+        },
+        {
+          "es": "Estoy en casa.",
+          "hr": "Kod kuće sam."
+        },
+        {
+          "es": "Hoy estoy cansada.",
+          "hr": "Danas sam umorna."
+        },
+        {
+          "es": "Mi abuela está enferma.",
+          "hr": "Moja baka je bolesna."
+        },
+        {
+          "es": "Estamos contentos.",
+          "hr": "Zadovoljni smo."
+        },
+        {
+          "es": "¿Cómo estás?",
+          "hr": "Kako si?"
+        },
+        {
+          "es": "Estoy bien, gracias.",
+          "hr": "Dobro sam, hvala."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Hay** znači «ima, postoji». To je jedan jedini oblik, **isti za jedninu i množinu**. Njime prvi put spominješ nešto što sugovornik još ne poznaje."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Hay",
+      "items": [
+        {
+          "es": "Hay un libro en la mesa.",
+          "hr": "Na stolu je (neka) knjiga."
+        },
+        {
+          "es": "Hay dos libros en la mesa.",
+          "hr": "Na stolu su dvije knjige."
+        },
+        {
+          "es": "En mi ciudad hay muchos parques.",
+          "hr": "U mom gradu ima puno parkova."
+        },
+        {
+          "es": "¿Hay un supermercado cerca?",
+          "hr": "Ima li u blizini supermarket?"
+        },
+        {
+          "es": "No hay leche.",
+          "hr": "Nema mlijeka."
+        }
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Hay ili está?",
+      "cabecera": [
+        "hay + nešto novo",
+        "está(n) + nešto određeno"
+      ],
+      "filas": [
+        [
+          "un, una, unos, unas",
+          "el, la, los, las"
+        ],
+        [
+          "dos, tres, mucho…",
+          "mi, tu, su…"
+        ],
+        [
+          "imenica bez člana",
+          "vlastito ime"
+        ],
+        [
+          "Hay [un] parque cerca.",
+          "[El] parque está cerca."
+        ],
+        [
+          "Hay [dos] gatos en casa.",
+          "[Mis] gatos están en casa."
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Hrvatsko «je» ne prevodi se uvijek isto. Tri najčešće greške: ✗ Soy en casa → ✓ **Estoy** en casa (gdje si – *estar*). ✗ Está un libro en la mesa → ✓ **Hay** un libro en la mesa (nešto novo, s *un*). ✗ Hay el libro en la mesa → ✓ El libro **está** en la mesa (nešto određeno, s *el*)."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Dvije sitnice",
+      "texto": "Uz zanimanje **nema člana**: *Es profesora*, *Soy estudiante* – ne «es una profesora». A kod sata glagol prati broj: *Es la una*, ali *Son las dos*, *Son las tres*…"
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f13-01",
+      "tipo": "opcion",
+      "tema": "f13.ser-zanimanje",
+      "enunciado": "Mi madre ___ profesora.",
+      "opciones": [
+        "está",
+        "es",
+        "hay"
+      ],
+      "correcta": 1,
+      "explicacion": "Zanimanje kaže što je netko, pa ide *ser*: es profesora. Uz zanimanje nema člana."
+    },
+    {
+      "id": "f13-02",
+      "tipo": "opcion",
+      "tema": "f13.estar-mjesto",
+      "enunciado": "Madrid ___ en España.",
+      "opciones": [
+        "es",
+        "hay",
+        "está"
+      ],
+      "correcta": 2,
+      "explicacion": "Kaže se gdje se nešto nalazi, a za mjesto ide *estar*: Madrid está en España. «Es en España» je tipična greška jer je u hrvatskom i tu «je»."
+    },
+    {
+      "id": "f13-03",
+      "tipo": "opcion",
+      "tema": "f13.hay",
+      "enunciado": "En la mesa ___ un libro.",
+      "opciones": [
+        "hay",
+        "es",
+        "está"
+      ],
+      "correcta": 0,
+      "explicacion": "Knjiga se spominje prvi put i ima neodređeni član *un*, pa ide *hay* («ima, postoji»). *Está* ide uz određenu knjigu: El libro está en la mesa."
+    },
+    {
+      "id": "f13-04",
+      "tipo": "clasificar",
+      "tema": "f13.ser-estar",
+      "enunciado": "Što ide uz **soy**, a što uz **estoy**?",
+      "hr": "croata = Hrvat, Hrvatica · contenta = zadovoljna · enferma = bolesna",
+      "columnas": [
+        "soy…",
+        "estoy…"
+      ],
+      "items": [
+        {
+          "t": "de Croacia",
+          "c": 0
+        },
+        {
+          "t": "en casa",
+          "c": 1
+        },
+        {
+          "t": "estudiante",
+          "c": 0
+        },
+        {
+          "t": "cansada",
+          "c": 1
+        },
+        {
+          "t": "alta",
+          "c": 0
+        },
+        {
+          "t": "contenta",
+          "c": 1
+        },
+        {
+          "t": "croata",
+          "c": 0
+        },
+        {
+          "t": "en clase",
+          "c": 1
+        },
+        {
+          "t": "simpática",
+          "c": 0
+        },
+        {
+          "t": "enferma",
+          "c": 1
+        },
+        {
+          "t": "bien",
+          "c": 1
+        }
+      ],
+      "explicacion": "*Soy* kaže tko si i kakva si: podrijetlo, nacionalnost, zanimanje, izgled, karakter. *Estoy* kaže gdje si i kako si sada: mjesto (en casa, en clase) i stanje (cansada, contenta, enferma, bien)."
+    },
+    {
+      "id": "f13-05",
+      "tipo": "hueco",
+      "tema": "f13.ser-podrijetlo",
+      "enunciado": "Yo ___ (ser / estar) de Croacia.",
+      "respuestas": [
+        "soy"
+      ],
+      "explicacion": "Podrijetlo (*de* + zemlja ili grad) ide sa *ser*: Soy de Croacia. *Estoy* bi značilo da se ondje nalaziš: Estoy en Croacia."
+    },
+    {
+      "id": "f13-06",
+      "tipo": "emparejar",
+      "tema": "f13.zasto",
+      "enunciado": "Spoji rečenicu s onim što ona govori.",
+      "pares": [
+        {
+          "a": "Soy de Zagreb.",
+          "b": "podrijetlo"
+        },
+        {
+          "a": "Mi tío es médico.",
+          "b": "zanimanje"
+        },
+        {
+          "a": "Estamos en el parque.",
+          "b": "mjesto"
+        },
+        {
+          "a": "Hoy estoy triste.",
+          "b": "raspoloženje"
+        },
+        {
+          "a": "Son las ocho.",
+          "b": "sat"
+        },
+        {
+          "a": "Hay un gato.",
+          "b": "nešto postoji"
+        }
+      ],
+      "explicacion": "Podrijetlo, zanimanje i sat idu sa *ser*. Mjesto i raspoloženje idu s *estar*. *Hay* samo kaže da nešto postoji."
+    },
+    {
+      "id": "f13-07",
+      "tipo": "opcion",
+      "tema": "f13.hay-estar",
+      "enunciado": "¿Dónde ___ mi móvil?",
+      "opciones": [
+        "hay",
+        "está",
+        "es"
+      ],
+      "correcta": 1,
+      "explicacion": "Mobitel je određen (*mi* móvil), a pitaš gdje se nalazi: *estar*. *Hay* ne ide uz el, la, mi, tu…"
+    },
+    {
+      "id": "f13-08",
+      "tipo": "hueco",
+      "tema": "f13.estar-stanje",
+      "enunciado": "Mis amigos y yo ___ (ser / estar) muy contentos.",
+      "hr": "Moji prijatelji i ja jako smo zadovoljni.",
+      "respuestas": [
+        "estamos"
+      ],
+      "explicacion": "Raspoloženje je prolazno stanje, pa ide *estar*. «Mis amigos y yo» = nosotros: estamos."
+    },
+    {
+      "id": "f13-13",
+      "tipo": "dictado",
+      "tema": "f13.estar-stanje",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Hoy estoy muy cansada.",
+      "explicacion": "Estoy cansada: umor je prolazno stanje, pa ide *estar*. Pazi na pisanje: *hoy* počinje slovom h koje se ne čita."
+    },
+    {
+      "id": "f13-09",
+      "tipo": "opcion",
+      "tema": "f13.hay-estar",
+      "enunciado": "Koja je rečenica točna?",
+      "opciones": [
+        "Está un libro en la mesa.",
+        "Hay el libro en la mesa.",
+        "Hay un libro en la mesa."
+      ],
+      "correcta": 2,
+      "explicacion": "*Hay* ide uz nešto novo, s neodređenim članom: Hay un libro. Uz *el* libro ide *está*, a tada imenica dolazi naprijed: El libro está en la mesa."
+    },
+    {
+      "id": "f13-10",
+      "tipo": "error",
+      "tema": "f13.estar-mjesto",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Ahora soy en casa con mi hermana.",
+      "mal": "soy",
+      "respuestas": [
+        "estoy"
+      ],
+      "explicacion": "Rečenica kaže gdje si, a za mjesto ide *estar*: Estoy en casa. *Soy* govori tko si ili kakva si, ne gdje si."
+    },
+    {
+      "id": "f13-11",
+      "tipo": "transformar",
+      "tema": "f13.hay-estar",
+      "enunciado": "Sada je to određeni park. Reci gdje je i počni s «El parque».",
+      "frase": "Hay un parque cerca de mi casa.",
+      "hr": "Blizu moje kuće ima (jedan) park.",
+      "respuestas": [
+        "El parque está cerca de mi casa."
+      ],
+      "explicacion": "Uz određeni član (*el* parque) više ne ide *hay* nego *estar*: El parque está cerca de mi casa."
+    },
+    {
+      "id": "f13-12",
+      "tipo": "hueco",
+      "tema": "f13.ser-sat",
+      "enunciado": "___ (ser / estar) las cinco de la tarde.",
+      "hr": "Pet je sati popodne.",
+      "respuestas": [
+        "Son"
+      ],
+      "explicacion": "Sat se kaže sa *ser*. Uz *las cinco* glagol je u množini: Son las cinco. Jednina je samo za jedan sat: Es la una."
+    },
+    {
+      "id": "f13-14",
+      "tipo": "opcion",
+      "tema": "f13.hay",
+      "enunciado": "En mi ciudad ___ dos parques grandes.",
+      "opciones": [
+        "hay",
+        "están",
+        "está"
+      ],
+      "correcta": 0,
+      "explicacion": "Parkovi se spominju prvi put, uz broj (*dos*), pa ide *hay*. Oblik je isti za jedninu i množinu: hay un parque, hay dos parques."
+    },
+    {
+      "id": "f13-15",
+      "tipo": "transformar",
+      "tema": "f13.hay-estar",
+      "enunciado": "Sada je to «neka knjiga». Reci isto s **hay** i **un**.",
+      "frase": "El libro está en la mesa.",
+      "respuestas": [
+        "Hay un libro en la mesa.",
+        "En la mesa hay un libro."
+      ],
+      "explicacion": "Kad nešto spominješ prvi put, ide *hay* + neodređeni član: Hay un libro en la mesa. *Hay* i *el* ne idu zajedno."
+    },
+    {
+      "id": "f13-16",
+      "tipo": "conjugar",
+      "tema": "f13.estar-oblici",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "estar",
+      "hr": "biti (gdje, kako)",
+      "formas": [
+        "estoy",
+        "estás",
+        "está",
+        "estamos",
+        "estáis",
+        "están"
+      ],
+      "explicacion": "Estar je nepravilan u «yo» (estoy), a naglasni znak imaju estás, está, estáis i están. Bez znaka riječ *esta* znači «ova»."
+    }
+  ]
+}

@@ -1,0 +1,443 @@
+{
+  "id": "f08",
+  "num": 8,
+  "titulo": "Prezent: mješovita vježba",
+  "resumen": "-ar, -er, -ir zajedno: prepoznaj lice i složi oblik",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "U ovoj lekciji nema novog gradiva: vježbaš sve tri skupine pravilnih glagola zajedno. Trebaju ti dvije vještine: **iz oblika prepoznati** tko radi radnju i koji je to glagol, te **iz lica i infinitiva složiti** oblik."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Svi nastavci na jednom mjestu",
+      "cabecera": [
+        "tko",
+        "-ar",
+        "-er",
+        "-ir"
+      ],
+      "filas": [
+        [
+          "yo",
+          "-o",
+          "-o",
+          "-o"
+        ],
+        [
+          "tú",
+          "-as",
+          "-es",
+          "-es"
+        ],
+        [
+          "él / ella",
+          "-a",
+          "-e",
+          "-e"
+        ],
+        [
+          "nosotros",
+          "-amos",
+          "-emos",
+          "-imos"
+        ],
+        [
+          "vosotros",
+          "-áis",
+          "-éis",
+          "-ís"
+        ],
+        [
+          "ellos / ellas",
+          "-an",
+          "-en",
+          "-en"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Od oblika do lica i infinitiva.** Gledaj kraj riječi: nastavak ti kaže lice. Kad nastavak makneš, ostaje osnova, a na nju se vraća -ar, -er ili -ir."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Od oblika do infinitiva",
+      "cabecera": [
+        "oblik",
+        "tko",
+        "infinitiv"
+      ],
+      "filas": [
+        [
+          "estudi[amos]",
+          "nosotros",
+          "estudiar"
+        ],
+        [
+          "viv[en]",
+          "ellos / ellas",
+          "vivir"
+        ],
+        [
+          "beb[es]",
+          "tú",
+          "beber"
+        ],
+        [
+          "cant[áis]",
+          "vosotros",
+          "cantar"
+        ],
+        [
+          "le[o]",
+          "yo",
+          "leer"
+        ],
+        [
+          "abr[e]",
+          "él / ella",
+          "abrir"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Od lica i infinitiva do oblika.** Tri koraka: pogledaj završetak infinitiva (-ar, -er ili -ir), makni ga da dobiješ osnovu i dodaj nastavak za lice iz pravog stupca. Na primjer, *nosotros + escribir*: escrib- + imos → *escribimos*."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Iz samog oblika ne vidiš uvijek skupinu. Slovo **a** u nastavku znači -ar (habl[a]s, habl[a]n), **-emos** i **-éis** znače -er, a **-imos** i **-ís** znače -ir. Ali *comes* i *vives* imaju isti nastavak, a oblik za «yo» svima završava na -o (hablo, como, vivo). Zato svaki glagol uči zajedno s infinitivom."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f08-01",
+      "tipo": "opcion",
+      "tema": "f08.lice",
+      "enunciado": "Tko radi radnju u obliku **estudiamos**?",
+      "opciones": [
+        "vosotros",
+        "nosotros",
+        "ellos"
+      ],
+      "correcta": 1,
+      "explicacion": "Nastavak -amos je «nosotros»: estudiamos = (mi) učimo. Za vosotros bi bilo estudiáis, a za ellos estudian."
+    },
+    {
+      "id": "f08-02",
+      "tipo": "opcion",
+      "tema": "f08.infinitiv",
+      "enunciado": "Koji je infinitiv oblika **bebemos**?",
+      "opciones": [
+        "bebar",
+        "bebir",
+        "beber"
+      ],
+      "correcta": 2,
+      "explicacion": "Nastavak -emos imaju samo glagoli na -er: bebemos → beber (piti). Glagoli na -ar imali bi -amos, a oni na -ir -imos."
+    },
+    {
+      "id": "f08-03",
+      "tipo": "clasificar",
+      "tema": "f08.skupina",
+      "enunciado": "Razvrstaj oblike prema skupini glagola: -AR, -ER ili -IR.",
+      "columnas": [
+        "-AR",
+        "-ER",
+        "-IR"
+      ],
+      "items": [
+        {
+          "t": "hablamos",
+          "c": 0
+        },
+        {
+          "t": "comemos",
+          "c": 1
+        },
+        {
+          "t": "vivimos",
+          "c": 2
+        },
+        {
+          "t": "estudias",
+          "c": 0
+        },
+        {
+          "t": "bebes",
+          "c": 1
+        },
+        {
+          "t": "escribes",
+          "c": 2
+        },
+        {
+          "t": "cantan",
+          "c": 0
+        },
+        {
+          "t": "leen",
+          "c": 1
+        },
+        {
+          "t": "abren",
+          "c": 2
+        },
+        {
+          "t": "trabajo",
+          "c": 0
+        },
+        {
+          "t": "aprendo",
+          "c": 1
+        },
+        {
+          "t": "subo",
+          "c": 2
+        }
+      ],
+      "explicacion": "-AR: hablar, estudiar, cantar, trabajar. -ER: comer, beber, leer, aprender. -IR: vivir, escribir, abrir, subir. Kod parova bebes/escribes i leen/abren te kod svih oblika na -o nastavak je isti, pa skupinu znaš samo ako znaš infinitiv."
+    },
+    {
+      "id": "f08-04",
+      "tipo": "hueco",
+      "tema": "f08.oblik",
+      "enunciado": "Tú ___ (leer) un libro.",
+      "respuestas": [
+        "lees"
+      ],
+      "hr": "Čitaš knjigu.",
+      "explicacion": "Leer je glagol na -er, a nastavak za «tú» je -es: le + es = lees."
+    },
+    {
+      "id": "f08-05",
+      "tipo": "clasificar",
+      "tema": "f08.lice",
+      "enunciado": "Razvrstaj oblike po licu: tko radi radnju?",
+      "columnas": [
+        "yo",
+        "tú",
+        "nosotros",
+        "ellos / ellas"
+      ],
+      "items": [
+        {
+          "t": "canto",
+          "c": 0
+        },
+        {
+          "t": "bebes",
+          "c": 1
+        },
+        {
+          "t": "vivimos",
+          "c": 2
+        },
+        {
+          "t": "estudian",
+          "c": 3
+        },
+        {
+          "t": "escribo",
+          "c": 0
+        },
+        {
+          "t": "trabajas",
+          "c": 1
+        },
+        {
+          "t": "comemos",
+          "c": 2
+        },
+        {
+          "t": "abren",
+          "c": 3
+        },
+        {
+          "t": "leo",
+          "c": 0
+        },
+        {
+          "t": "subes",
+          "c": 1
+        },
+        {
+          "t": "bailamos",
+          "c": 2
+        },
+        {
+          "t": "corren",
+          "c": 3
+        }
+      ],
+      "explicacion": "-o je «yo»; -as ili -es je «tú»; -amos, -emos ili -imos je «nosotros»; -an ili -en je «ellos/ellas». Lice se vidi iz nastavka u sve tri skupine."
+    },
+    {
+      "id": "f08-06",
+      "tipo": "emparejar",
+      "tema": "f08.infinitiv",
+      "enunciado": "Spoji oblik s njegovim infinitivom.",
+      "pares": [
+        {
+          "a": "compras",
+          "b": "comprar"
+        },
+        {
+          "a": "vendemos",
+          "b": "vender"
+        },
+        {
+          "a": "recibís",
+          "b": "recibir"
+        },
+        {
+          "a": "llegan",
+          "b": "llegar"
+        },
+        {
+          "a": "respondo",
+          "b": "responder"
+        },
+        {
+          "a": "decide",
+          "b": "decidir"
+        }
+      ],
+      "explicacion": "Makni nastavak i dobiješ osnovu: compr-, vend-, recib-, lleg-, respond-, decid-. Na osnovu se vraća -ar, -er ili -ir. U rječniku ćeš glagol naći samo pod infinitivom."
+    },
+    {
+      "id": "f08-07",
+      "tipo": "conjugar",
+      "tema": "f08.sprezanje-ar",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "comprar",
+      "hr": "kupiti",
+      "formas": [
+        "compro",
+        "compras",
+        "compra",
+        "compramos",
+        "compráis",
+        "compran"
+      ],
+      "explicacion": "Glagol na -ar: osnova compr- + nastavci -o, -as, -a, -amos, -áis, -an. Naglasni znak ima samo compráis."
+    },
+    {
+      "id": "f08-08",
+      "tipo": "hueco",
+      "tema": "f08.oblik",
+      "enunciado": "Nosotros ___ (escribir) en español.",
+      "respuestas": [
+        "escribimos"
+      ],
+      "hr": "Pišemo na španjolskom.",
+      "explicacion": "Escribir je glagol na -ir, pa «nosotros» ima -imos: escribimos. Nastavak -emos imaju glagoli na -er."
+    },
+    {
+      "id": "f08-09",
+      "tipo": "opcion",
+      "tema": "f08.infinitiv",
+      "enunciado": "Što je točno za oblik **viven**?",
+      "opciones": [
+        "nosotros, vivir",
+        "ellos, viver",
+        "ellos, vivir"
+      ],
+      "correcta": 2,
+      "explicacion": "Nastavak -en je treće lice množine (ellos/ellas). Glagol je vivir (živjeti): vivo, vives, vive, vivimos, vivís, viven."
+    },
+    {
+      "id": "f08-10",
+      "tipo": "dictado",
+      "tema": "f08.oblik",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Estudiamos español y leemos mucho.",
+      "explicacion": "Estudiamos (-ar → -amos) i leemos (-er → -emos): oba su oblika za «nosotros». Leemos se piše s dva e."
+    },
+    {
+      "id": "f08-11",
+      "tipo": "hueco",
+      "tema": "f08.oblik",
+      "enunciado": "Mis padres ___ (trabajar) en Zagreb.",
+      "respuestas": [
+        "trabajan"
+      ],
+      "hr": "Moji roditelji rade u Zagrebu.",
+      "explicacion": "«Mis padres» = ellos. Trabajar je glagol na -ar, pa je nastavak -an: trabajan."
+    },
+    {
+      "id": "f08-12",
+      "tipo": "hueco",
+      "tema": "f08.oblik",
+      "enunciado": "Vosotros ___ (comprender) la pregunta.",
+      "respuestas": [
+        "comprendéis"
+      ],
+      "hr": "Vi razumijete pitanje.",
+      "explicacion": "Comprender je glagol na -er: «vosotros» ima -éis, s naglasnim znakom: comprendéis."
+    },
+    {
+      "id": "f08-13",
+      "tipo": "error",
+      "tema": "f08.lice",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Carlos y yo vive en Madrid.",
+      "mal": "vive",
+      "respuestas": [
+        "vivimos"
+      ],
+      "explicacion": "Carlos y yo = nosotros, pa glagol mora biti vivimos. Vive je oblik za jednu osobu (él/ella)."
+    },
+    {
+      "id": "f08-14",
+      "tipo": "transformar",
+      "tema": "f08.oblik",
+      "enunciado": "Prebaci rečenicu u «yo».",
+      "frase": "Leemos un libro en casa.",
+      "respuestas": [
+        "Leo un libro en casa.",
+        "Yo leo un libro en casa."
+      ],
+      "hr": "Čitamo knjigu kod kuće.",
+      "explicacion": "Leemos (nosotros) → leo (yo). Osnova je le-, a nastavak za «yo» uvijek je -o."
+    },
+    {
+      "id": "f08-15",
+      "tipo": "ordenar",
+      "tema": "f08.oblik",
+      "enunciado": "Složi rečenicu: «Moji prijatelji žive u Madridu.»",
+      "respuestas": [
+        "Mis amigos viven en Madrid.",
+        "En Madrid viven mis amigos.",
+        "Viven mis amigos en Madrid.",
+        "Viven en Madrid mis amigos."
+      ],
+      "extra": [
+        "vive",
+        "vivimos"
+      ],
+      "explicacion": "«Mis amigos» = ellos, pa treba oblik na -en: viven. Vive je oblik za jednu osobu, a vivimos za «nosotros»."
+    },
+    {
+      "id": "f08-16",
+      "tipo": "conjugar",
+      "tema": "f08.sprezanje-ir",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "vivir",
+      "hr": "živjeti",
+      "formas": [
+        "vivo",
+        "vives",
+        "vive",
+        "vivimos",
+        "vivís",
+        "viven"
+      ],
+      "explicacion": "Glagol na -ir: osnova viv- + nastavci -o, -es, -e, -imos, -ís, -en. Pazi na vivimos (ne vivemos) i na naglasni znak u vivís."
+    }
+  ]
+}

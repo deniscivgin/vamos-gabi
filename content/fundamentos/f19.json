@@ -1,0 +1,449 @@
+{
+  "id": "f19",
+  "num": 19,
+  "titulo": "Riječi koje se brkaju",
+  "resumen": "nieve ili nueve, pero ili perro, tú ili tu?",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Neke se španjolske riječi razlikuju samo jednim slovom ili jednim naglasnim znakom, a znače nešto posve drugo. Pomiješa ih svatko tko uči španjolski, pa ih vrijedi jednom dobro pogledati. Uz svaki par ide mali trik za pamćenje."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Drugi samoglasnik",
+      "cabecera": [
+        "par",
+        "znači",
+        "trik"
+      ],
+      "voz": 0,
+      "filas": [
+        [
+          "n[ie]ve, n[ue]ve",
+          "snijeg, devet",
+          "n[ie]ve – sn[ije]g"
+        ],
+        [
+          "h[o]mbre, h[a]mbre",
+          "muškarac, glad",
+          "h[a]mbre – gl[a]d"
+        ],
+        [
+          "h[o]y, h[a]y",
+          "danas, ima",
+          "h[a]y – im[a]"
+        ]
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Drugi suglasnik",
+      "cabecera": [
+        "par",
+        "znači",
+        "trik"
+      ],
+      "voz": 0,
+      "filas": [
+        [
+          "pe[r]o, pe[rr]o",
+          "ali, pas",
+          "pas reži: rrr"
+        ],
+        [
+          "ca[r]o, ca[rr]o",
+          "skup, kola",
+          "kotači tutnje: rrr"
+        ],
+        [
+          "cua[tr]o, cua[rt]o",
+          "četiri, četvrt",
+          "če[t]i[r]i, četv[rt]"
+        ],
+        [
+          "ca[n]sado, casado",
+          "umoran, oženjen",
+          "umora[n] ima n"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "*Cuarto* znači i «četvrt» (*las tres y cuarto*) i «soba» (*mi cuarto*). *Carro* su u Španjolskoj kola ili kolica (npr. za kupnju), a u Latinskoj Americi i auto; Španjolci za auto kažu *coche*. *Casado* dolazi od *casa*: tko se oženi, osniva dom."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "En invierno hay mucha nieve.",
+          "hr": "Zimi ima puno snijega."
+        },
+        {
+          "es": "Mi prima tiene nueve años.",
+          "hr": "Moja sestrična ima devet godina."
+        },
+        {
+          "es": "El hombre tiene hambre.",
+          "hr": "Čovjek je gladan."
+        },
+        {
+          "es": "Mi perro es pequeño, pero come mucho.",
+          "hr": "Moj pas je malen, ali puno jede."
+        },
+        {
+          "es": "Este móvil es muy caro.",
+          "hr": "Ovaj mobitel je jako skup."
+        },
+        {
+          "es": "Son las cuatro y cuarto.",
+          "hr": "Sada je četiri i četvrt."
+        },
+        {
+          "es": "Mi tío está casado y hoy está muy cansado.",
+          "hr": "Moj stric je oženjen i danas je jako umoran."
+        },
+        {
+          "es": "Hoy hay mucha gente en el parque.",
+          "hr": "Danas ima puno ljudi u parku."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Druga skupina su riječi koje zvuče jednako, a razlikuje ih samo **naglasni znak**. Ovdje znak ne mijenja izgovor, nego značenje."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Sa znakom ili bez njega",
+      "cabecera": [
+        "sa znakom",
+        "bez znaka"
+      ],
+      "filas": [
+        [
+          "t[ú] = ti",
+          "tu = tvoj"
+        ],
+        [
+          "[é]l = on",
+          "el = član (*el libro*)"
+        ],
+        [
+          "s[í] = da",
+          "si = ako"
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Trik",
+      "texto": "Znak nosi riječ koja može stajati **sama**, kao odgovor: *¿Quién? – Tú.* ili *Él.*, *¿Quieres? – Sí.* Bez znaka su riječi koje uvijek trebaju nešto iza sebe: *tu libro*, *el libro*, *si quieres…*"
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Tú eres mi amigo.",
+          "hr": "Ti si moj prijatelj."
+        },
+        {
+          "es": "Tu amigo es muy simpático.",
+          "hr": "Tvoj prijatelj je jako simpatičan."
+        },
+        {
+          "es": "Él es el profesor de inglés.",
+          "hr": "On je profesor engleskog."
+        },
+        {
+          "es": "Si quieres, vamos al cine.",
+          "hr": "Ako želiš, idemo u kino."
+        },
+        {
+          "es": "Sí, quiero.",
+          "hr": "Da, želim."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Provjera pravopisa ovdje ne pomaže: *nueve* i *nieve*, *tu* i *tú* – sve su to prave riječi, pa ih mobitel ne podcrta. Greška se vidi tek po smislu: «En invierno hay mucha nueve» znači «Zimi ima puno devet». Zato na kraju pročitaj rečenicu i pitaj se što si zapravo napisala."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f19-01",
+      "tipo": "opcion",
+      "tema": "f19.nieve-nueve",
+      "enunciado": "En invierno (zimi) hay mucha ___.",
+      "opciones": [
+        "nieve",
+        "nueve",
+        "nuevo"
+      ],
+      "correcta": 0,
+      "explicacion": "Zimi ima puno snijega: *nieve*. *Nueve* je broj devet, a *nuevo* znači «nov». Trik: n[ie]ve – sn[ije]g."
+    },
+    {
+      "id": "f19-02",
+      "tipo": "emparejar",
+      "tema": "f19.znacenje",
+      "enunciado": "Spoji riječ sa značenjem.",
+      "pares": [
+        {
+          "a": "nieve",
+          "b": "snijeg"
+        },
+        {
+          "a": "nueve",
+          "b": "devet"
+        },
+        {
+          "a": "hombre",
+          "b": "muškarac"
+        },
+        {
+          "a": "hambre",
+          "b": "glad"
+        },
+        {
+          "a": "hoy",
+          "b": "danas"
+        },
+        {
+          "a": "hay",
+          "b": "ima"
+        }
+      ],
+      "explicacion": "Ove parove razlikuje samo jedan samoglasnik. Pomažu trikovi: n[ie]ve – sn[ije]g, h[a]mbre – gl[a]d, h[a]y – im[a]."
+    },
+    {
+      "id": "f19-03",
+      "tipo": "opcion",
+      "tema": "f19.pero-perro",
+      "enunciado": "Mi ___ se llama Coco y tiene dos años.",
+      "opciones": [
+        "pero",
+        "pelo",
+        "perro"
+      ],
+      "correcta": 2,
+      "explicacion": "*Perro* (pas) piše se s dva r i izgovara s dugim, titravim r. *Pero* s jednim r znači «ali», a *pelo* je kosa."
+    },
+    {
+      "id": "f19-04",
+      "tipo": "hueco",
+      "tema": "f19.tu",
+      "estricto": true,
+      "enunciado": "Upiši *tú* ili *tu*: ¿___ eres de Madrid?",
+      "respuestas": [
+        "Tú"
+      ],
+      "explicacion": "Ispred glagola stoji zamjenica «ti»: *tú*, sa znakom. *Tu* bez znaka znači «tvoj» i uvijek stoji ispred imenice: *tu casa*."
+    },
+    {
+      "id": "f19-05",
+      "tipo": "opcion",
+      "tema": "f19.hombre-hambre",
+      "enunciado": "Tengo mucha ___. ¿Hay pizza?",
+      "opciones": [
+        "hombre",
+        "hambre",
+        "nombre"
+      ],
+      "correcta": 1,
+      "explicacion": "*Tener hambre* znači «biti gladan». *Hombre* je muškarac, a *nombre* ime. Trik: h[a]mbre – gl[a]d."
+    },
+    {
+      "id": "f19-06",
+      "tipo": "emparejar",
+      "tema": "f19.znacenje",
+      "enunciado": "Spoji riječ sa značenjem.",
+      "pares": [
+        {
+          "a": "pero",
+          "b": "ali"
+        },
+        {
+          "a": "perro",
+          "b": "pas"
+        },
+        {
+          "a": "caro",
+          "b": "skup"
+        },
+        {
+          "a": "carro",
+          "b": "kola"
+        },
+        {
+          "a": "cansado",
+          "b": "umoran"
+        },
+        {
+          "a": "casado",
+          "b": "oženjen"
+        }
+      ],
+      "explicacion": "Dvostruko rr mijenja značenje: pero/perro, caro/carro. *Cansado* (umoran) ima n, a *casado* (oženjen) dolazi od *casa* – tko se oženi, osniva dom."
+    },
+    {
+      "id": "f19-07",
+      "tipo": "opcion",
+      "tema": "f19.cuatro-cuarto",
+      "enunciado": "Son las tres y ___. (3:15)",
+      "opciones": [
+        "cuarto",
+        "cuatro",
+        "cuadro"
+      ],
+      "correcta": 0,
+      "explicacion": "Četvrt sata je *cuarto*: las tres y cuarto. *Cuatro* je broj četiri, a *cuadro* slika. Trik: u cua[tr]o je t pa r, kao u «če[t]i[r]i»; u cua[rt]o je r pa t, kao u «četv[rt]»."
+    },
+    {
+      "id": "f19-08",
+      "tipo": "error",
+      "tema": "f19.nieve-nueve",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "En enero hay mucha nueve en la montaña.",
+      "mal": "nueve",
+      "respuestas": [
+        "nieve"
+      ],
+      "explicacion": "U siječnju u planini ima puno snijega, a ne «puno devet». Snijeg je *nieve*, a *nueve* je broj 9. Obje riječi postoje, pa grešku otkriva samo smisao rečenice."
+    },
+    {
+      "id": "f19-09",
+      "tipo": "hueco",
+      "tema": "f19.si",
+      "estricto": true,
+      "enunciado": "Upiši *sí* ili *si*: ___ tienes hambre, hay pizza.",
+      "respuestas": [
+        "Si"
+      ],
+      "explicacion": "Ovdje je riječ o uvjetu, «ako si gladna»: *si* bez znaka. *Sí* sa znakom znači «da» i može stajati samo: *¿Quieres? – Sí.*"
+    },
+    {
+      "id": "f19-10",
+      "tipo": "opcion",
+      "tema": "f19.caro-carro",
+      "enunciado": "Poslušaj. Koju riječ čuješ?",
+      "audio": "carro",
+      "opciones": [
+        "caro",
+        "cuarto",
+        "carro"
+      ],
+      "correcta": 2,
+      "explicacion": "Čuje se dugo, titravo r, a ono se piše rr: *carro* (kola). *Caro* s jednim kratkim r znači «skup»."
+    },
+    {
+      "id": "f19-11",
+      "tipo": "clasificar",
+      "tema": "f19.tu",
+      "enunciado": "Što ide u prazninu: *tú* (ti) ili *tu* (tvoj)?",
+      "columnas": [
+        "tú",
+        "tu"
+      ],
+      "items": [
+        {
+          "t": "___ eres",
+          "c": 0
+        },
+        {
+          "t": "___ casa",
+          "c": 1
+        },
+        {
+          "t": "___ hablas",
+          "c": 0
+        },
+        {
+          "t": "___ perro",
+          "c": 1
+        },
+        {
+          "t": "___ tienes",
+          "c": 0
+        },
+        {
+          "t": "___ madre",
+          "c": 1
+        },
+        {
+          "t": "___ vives",
+          "c": 0
+        },
+        {
+          "t": "___ móvil",
+          "c": 1
+        }
+      ],
+      "explicacion": "Ispred glagola (eres, hablas, tienes, vives) stoji zamjenica *tú*. Ispred imenice (casa, perro, madre, móvil) stoji posvojno *tu*, bez znaka."
+    },
+    {
+      "id": "f19-12",
+      "tipo": "hueco",
+      "tema": "f19.el",
+      "estricto": true,
+      "enunciado": "Upiši *él* ili *el*: ___ es mi amigo Carlos.",
+      "respuestas": [
+        "Él"
+      ],
+      "explicacion": "«On je moj prijatelj Carlos»: osobna zamjenica *él* piše se sa znakom. *El* bez znaka je član i stoji ispred imenice: *el amigo*."
+    },
+    {
+      "id": "f19-13",
+      "tipo": "dictado",
+      "tema": "f19.pero-perro",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Tengo un perro, pero no tengo gato.",
+      "explicacion": "U istoj su rečenici obje riječi: *perro* (pas, dugo rr) i *pero* (ali, kratko r). Rečenica znači: «Imam psa, ali nemam mačku.»"
+    },
+    {
+      "id": "f19-14",
+      "tipo": "opcion",
+      "tema": "f19.cansado-casado",
+      "enunciado": "Mi padre trabaja mucho y por la noche está muy ___.",
+      "opciones": [
+        "casado",
+        "cansada",
+        "cansado"
+      ],
+      "correcta": 2,
+      "explicacion": "Tko puno radi, navečer je umoran: *cansado*. *Casado* znači «oženjen». *Padre* je muškog roda, pa je nastavak -o, a ne *cansada*."
+    },
+    {
+      "id": "f19-15",
+      "tipo": "error",
+      "tema": "f19.si",
+      "estricto": true,
+      "enunciado": "Jednoj riječi nedostaje naglasni znak. Dodirni je i napiši ispravno.",
+      "frase": "Si, me gusta mucho el chocolate.",
+      "mal": "Si",
+      "respuestas": [
+        "Sí"
+      ],
+      "explicacion": "Na početku je potvrdan odgovor «da»: *sí*, sa znakom. *Si* bez znaka znači «ako». Riječ *el* ovdje je član (*el chocolate*), pa ostaje bez znaka."
+    },
+    {
+      "id": "f19-16",
+      "tipo": "opcion",
+      "tema": "f19.hoy-hay",
+      "enunciado": "___ no hay clase de español.",
+      "opciones": [
+        "Hay",
+        "Hoy",
+        "Soy"
+      ],
+      "correcta": 1,
+      "explicacion": "*Hoy* znači «danas», a *hay* «ima»: Hoy no hay clase = Danas nema nastave. Trik: h[a]y – im[a]."
+    }
+  ]
+}

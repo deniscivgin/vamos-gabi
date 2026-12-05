@@ -1,0 +1,391 @@
+{
+  "id": "f12",
+  "num": 12,
+  "titulo": "Povratni glagoli",
+  "resumen": "me levanto, te duchas, se llama – «se» po licima",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Povratni glagoli rade kao hrvatski sa «se»: dižem **se** = **me** levanto. Razlika je u tome što hrvatski ima isto «se» u svim licima (dižem se, dižeš se), a španjolski za svako lice ima **drugu zamjenicu**."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "zamjenica + glagol",
+      "verbo": "levantarse",
+      "hr": "ustati, dići se",
+      "formas": [
+        "[me] levanto",
+        "[te] levantas",
+        "[se] levanta",
+        "[nos] levantamos",
+        "[os] levantáis",
+        "[se] levantan"
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Zamjenica stoji **ispred** sprezanog glagola, kao zasebna riječ: *me levanto*, a u niječnoj rečenici *no me levanto*. Sam glagol sprežeš kao i inače – *levantar* je pravilan glagol na -ar."
+    },
+    {
+      "tipo": "p",
+      "texto": "U rječniku povratni glagol prepoznaješ po **-se** na kraju infinitiva: levantar[se], duchar[se]. Kad ga sprežeš, makneš -se, a ispred glagola staviš zamjenicu za to lice."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Dnevna rutina",
+      "items": [
+        {
+          "es": "despertarse",
+          "hr": "probuditi se"
+        },
+        {
+          "es": "levantarse",
+          "hr": "ustati, dići se"
+        },
+        {
+          "es": "ducharse",
+          "hr": "tuširati se"
+        },
+        {
+          "es": "lavarse",
+          "hr": "prati se, umivati se"
+        },
+        {
+          "es": "peinarse",
+          "hr": "češljati se"
+        },
+        {
+          "es": "vestirse",
+          "hr": "obući se"
+        },
+        {
+          "es": "acostarse",
+          "hr": "leći, ići spavati"
+        },
+        {
+          "es": "llamarse",
+          "hr": "zvati se"
+        }
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "e → ie",
+      "verbo": "despertarse",
+      "hr": "probuditi se",
+      "formas": [
+        "[me] desp[ie]rto",
+        "[te] desp[ie]rtas",
+        "[se] desp[ie]rta",
+        "[nos] despertamos",
+        "[os] despertáis",
+        "[se] desp[ie]rtan"
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Promjene osnove iz lekcije 9 vrijede i ovdje, zajedno s pravilom čizme. Tako i *acostarse* (o → ue): me ac[ue]sto, ali nos acostamos; i *vestirse* (e → i): me v[i]sto, ali nos vestimos."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Moj dan",
+      "items": [
+        {
+          "es": "Me llamo Javi.",
+          "hr": "Zovem se Javi."
+        },
+        {
+          "es": "¿Cómo te llamas?",
+          "hr": "Kako se zoveš?"
+        },
+        {
+          "es": "Me despierto a las siete.",
+          "hr": "Budim se u sedam."
+        },
+        {
+          "es": "Me levanto y me ducho.",
+          "hr": "Ustajem i tuširam se."
+        },
+        {
+          "es": "Mi hermana se peina por la mañana.",
+          "hr": "Moja se sestra češlja ujutro."
+        },
+        {
+          "es": "Nos acostamos a las once.",
+          "hr": "Idemo spavati u jedanaest."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🧼",
+      "titulo": "Lavar ili lavarse?",
+      "texto": "Isti glagol može biti i bez «se»: *lavar* = prati nešto (*Lavo el coche* – perem auto), *lavarse* = prati se (*Me lavo* – perem se). Isto tako: *levantar* = podići nešto, *levantarse* = ustati."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Uz infinitiv",
+      "texto": "Kad povratni glagol ostane u infinitivu, zamjenica može ići i na njegov kraj, kao jedna riječ: *Quiero ducharme* (želim se istuširati). Zasad je dovoljno da to prepoznaš."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Dvije tipične greške. Prva: izostaviti zamjenicu – *Levanto a las siete* nije potpuna rečenica, treba *Me levanto a las siete*. Druga: «se» u svim licima, kao u hrvatskom – *Yo se levanto* je krivo, točno je *Yo me levanto*. I pravopis: piše se l[e]vantarse, s **e** – ne «lavantarse» (ne brkaj ga s *lavarse*)."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f12-01",
+      "tipo": "opcion",
+      "tema": "f12.zamjenica",
+      "enunciado": "Yo ___ llamo Javi.",
+      "opciones": [
+        "mi",
+        "se",
+        "me"
+      ],
+      "correcta": 2,
+      "explicacion": "Uz «yo» ide povratna zamjenica me: me llamo = zovem se. «Se» ide samo uz treće lice, a «mi» znači «moj»."
+    },
+    {
+      "id": "f12-02",
+      "tipo": "hueco",
+      "tema": "f12.zamjenica",
+      "enunciado": "Upiši povratnu zamjenicu. Tú ___ duchas por la mañana.",
+      "respuestas": [
+        "te"
+      ],
+      "explicacion": "Uz «tú» ide zamjenica te: te duchas = tuširaš se. Zamjenice po licima: me, te, se, nos, os, se."
+    },
+    {
+      "id": "f12-03",
+      "tipo": "emparejar",
+      "tema": "f12.zamjenica",
+      "enunciado": "Spoji lice s oblikom glagola «levantarse».",
+      "pares": [
+        {
+          "a": "yo",
+          "b": "me levanto"
+        },
+        {
+          "a": "tú",
+          "b": "te levantas"
+        },
+        {
+          "a": "ella",
+          "b": "se levanta"
+        },
+        {
+          "a": "nosotros",
+          "b": "nos levantamos"
+        },
+        {
+          "a": "vosotros",
+          "b": "os levantáis"
+        },
+        {
+          "a": "ellos",
+          "b": "se levantan"
+        }
+      ],
+      "explicacion": "Svako lice ima svoju zamjenicu: me, te, se, nos, os, se. «Se» služi i za jedninu (ella se levanta) i za množinu (ellos se levantan) – razlikuješ ih po nastavku glagola."
+    },
+    {
+      "id": "f12-04",
+      "tipo": "opcion",
+      "tema": "f12.pravopis",
+      "enunciado": "Kako se piše infinitiv glagola «ustati, dići se»?",
+      "opciones": [
+        "lavantarse",
+        "levantarse",
+        "levantarce"
+      ],
+      "correcta": 1,
+      "explicacion": "Piše se levantarse: u prvom slogu je e, a na kraju povratno -se. Ne brkaj ga s glagolom lavarse (prati se), koji ima a."
+    },
+    {
+      "id": "f12-05",
+      "tipo": "opcion",
+      "tema": "f12.zamjenica",
+      "enunciado": "Mi hermana ___ a las ocho.",
+      "hr": "Moja sestra ustaje u osam.",
+      "opciones": [
+        "se levanta",
+        "levanta",
+        "se levanto"
+      ],
+      "correcta": 0,
+      "explicacion": "«Mi hermana» je treće lice jednine: zamjenica se i nastavak -a daju se levanta. Bez zamjenice rečenica nije potpuna, a «levanto» je oblik za «yo»."
+    },
+    {
+      "id": "f12-06",
+      "tipo": "hueco",
+      "tema": "f12.cijeli-oblik",
+      "enunciado": "Upiši zamjenicu i glagol. Nosotros ___ (ducharse) por la noche.",
+      "respuestas": [
+        "nos duchamos"
+      ],
+      "explicacion": "Infinitivu makneš -se, glagol spregneš (duchamos) i ispred njega staviš zamjenicu za «nosotros»: nos duchamos."
+    },
+    {
+      "id": "f12-07",
+      "tipo": "conjugar",
+      "tema": "f12.cijeli-oblik",
+      "enunciado": "Spregni glagol u prezentu. U svako polje upiši i zamjenicu (me, te, se…).",
+      "verbo": "levantarse",
+      "hr": "ustati, dići se",
+      "formas": [
+        "me levanto",
+        "te levantas",
+        "se levanta",
+        "nos levantamos",
+        "os levantáis",
+        "se levantan"
+      ],
+      "explicacion": "Zamjenice idu redom me, te, se, nos, os, se i stoje ispred glagola. Sam glagol je pravilan na -ar: levanto, levantas, levanta, levantamos, levantáis, levantan."
+    },
+    {
+      "id": "f12-08",
+      "tipo": "error",
+      "tema": "f12.zamjenica",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Yo se levanto a las siete.",
+      "mal": "se",
+      "respuestas": [
+        "me"
+      ],
+      "explicacion": "U hrvatskom je «se» isto u svim licima, ali u španjolskom nije: uz «yo» ide me. «Se» ide samo uz treće lice (él, ella, ellos, ellas)."
+    },
+    {
+      "id": "f12-09",
+      "tipo": "hueco",
+      "tema": "f12.osnova",
+      "enunciado": "Yo me ___ (despertar) a las siete.",
+      "respuestas": [
+        "despierto"
+      ],
+      "explicacion": "Despertarse mijenja e → ie, kao u lekciji 9: me despierto, te despiertas, se despierta. Zamjenica «me» već piše u rečenici."
+    },
+    {
+      "id": "f12-10",
+      "tipo": "dictado",
+      "tema": "f12.cijeli-oblik",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Me levanto a las siete.",
+      "explicacion": "Me levanto = ustajem. Zamjenica me piše se odvojeno, ispred glagola, a levanto se piše s e u prvom slogu i slovom v."
+    },
+    {
+      "id": "f12-11",
+      "tipo": "ordenar",
+      "tema": "f12.red-rijeci",
+      "enunciado": "Složi rečenicu: «Ne tuširam se navečer.»",
+      "respuestas": [
+        "No me ducho por la noche.",
+        "Por la noche no me ducho."
+      ],
+      "explicacion": "Zamjenica stoji odmah ispred glagola, a niječnica «no» ispred zamjenice: no me ducho. «No» nikad ne ide između zamjenice i glagola («me no ducho» je krivo)."
+    },
+    {
+      "id": "f12-12",
+      "tipo": "conjugar",
+      "tema": "f12.osnova",
+      "enunciado": "Spregni glagol u prezentu. U svako polje upiši i zamjenicu (me, te, se…).",
+      "verbo": "acostarse",
+      "hr": "leći, ići spavati",
+      "formas": [
+        "me acuesto",
+        "te acuestas",
+        "se acuesta",
+        "nos acostamos",
+        "os acostáis",
+        "se acuestan"
+      ],
+      "explicacion": "Acostarse mijenja o → ue u čizmi (acuesto, acuestas, acuesta, acuestan), a u nosotros i vosotros ne (acostamos, acostáis). Zamjenice su iste kao uvijek: me, te, se, nos, os, se."
+    },
+    {
+      "id": "f12-13",
+      "tipo": "clasificar",
+      "tema": "f12.prepoznavanje",
+      "enunciado": "Je li glagol u rečenici povratan? Razvrstaj.",
+      "columnas": [
+        "povratan",
+        "nije povratan"
+      ],
+      "items": [
+        {
+          "t": "Me ducho.",
+          "c": 0
+        },
+        {
+          "t": "Lavo el coche.",
+          "c": 1
+        },
+        {
+          "t": "Te llamas Ana.",
+          "c": 0
+        },
+        {
+          "t": "Como una pizza.",
+          "c": 1
+        },
+        {
+          "t": "Nos acostamos tarde.",
+          "c": 0
+        },
+        {
+          "t": "Estudio español.",
+          "c": 1
+        },
+        {
+          "t": "Se peina.",
+          "c": 0
+        },
+        {
+          "t": "Vivimos en Madrid.",
+          "c": 1
+        }
+      ],
+      "explicacion": "Povratan glagol ispred sebe ima zamjenicu me, te, se, nos ili os: me ducho, te llamas, nos acostamos, se peina. U ostalim rečenicama zamjenice nema – «Lavo el coche» znači da perem auto, a ne sebe."
+    },
+    {
+      "id": "f12-14",
+      "tipo": "transformar",
+      "tema": "f12.osnova",
+      "enunciado": "Prebaci rečenicu u «yo».",
+      "frase": "Nos acostamos a las once.",
+      "respuestas": [
+        "Me acuesto a las once.",
+        "Yo me acuesto a las once."
+      ],
+      "explicacion": "Mijenjaju se tri stvari: zamjenica (nos → me), nastavak (-amos → -o) i osnova, jer je «yo» u čizmi (o → ue): me acuesto."
+    },
+    {
+      "id": "f12-15",
+      "tipo": "hueco",
+      "tema": "f12.osnova",
+      "enunciado": "Upiši zamjenicu i glagol. Ella ___ (vestirse) en su habitación.",
+      "hr": "Ona se oblači u svojoj sobi.",
+      "respuestas": [
+        "se viste"
+      ],
+      "explicacion": "Vestirse mijenja e → i: me visto, te vistes, se viste. Uz «ella» ide zamjenica se, i to ispred glagola: se viste."
+    },
+    {
+      "id": "f12-16",
+      "tipo": "opcion",
+      "tema": "f12.osnova",
+      "enunciado": "Poslušaj. Što rečenica znači?",
+      "audio": "¿A qué hora te acuestas?",
+      "opciones": [
+        "U koliko sati ustaješ?",
+        "U koliko sati ideš spavati?",
+        "U koliko sati idemo spavati?"
+      ],
+      "correcta": 1,
+      "explicacion": "Te acuestas = (ti) ideš spavati, od glagola acostarse (o → ue). «Ustaješ» bi bilo te levantas, a «idemo spavati» nos acostamos."
+    }
+  ]
+}

@@ -1,0 +1,485 @@
+{
+  "id": "f17",
+  "num": 17,
+  "titulo": "Prijedlozi",
+  "resumen": "Voy a Madrid, estoy en Madrid, juego al fútbol",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Prijedlozi su kratke riječi poput *a, en, de, con*. U hrvatskom njihov posao često obavi sam nastavak riječi («pišem olovk[om]», «Javij[eva] knjiga»), a u španjolskom toga nema – zato prijedlog mora biti tu: *escribo [con] un lápiz*, *el libro [de] Javi*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "a, en, de",
+      "cabecera": [
+        "prijedlog",
+        "pitanje",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "**a**",
+          "kamo?",
+          "Voy [a] Madrid."
+        ],
+        [
+          "**a**",
+          "u koliko sati?",
+          "Ceno [a] las nueve."
+        ],
+        [
+          "**en**",
+          "gdje?",
+          "Estoy [en] casa."
+        ],
+        [
+          "**en**",
+          "čime idem?",
+          "Voy [en] autobús."
+        ],
+        [
+          "**de**",
+          "odakle?",
+          "Soy [de] Zagreb."
+        ],
+        [
+          "**de**",
+          "čije?",
+          "el libro [de] Javi"
+        ],
+        [
+          "**de**",
+          "od čega? (drveni stol)",
+          "una mesa [de] madera"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Prijevozno sredstvo ide s **en**, bez člana: *en autobús, en coche, en tren, en bici*. Iznimka koju trebaš znati: **a pie** (pješice)."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔗",
+      "titulo": "Podsjetnik: al i del",
+      "texto": "Prijedlozi *a* i *de* stapaju se s članom *el*: **a + el = al**, **de + el = del**. *Voy al cine. Vengo del instituto.* S ostalim članovima stapanja nema: *a la playa, de los amigos*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "con, sin, para",
+      "cabecera": [
+        "prijedlog",
+        "značenje",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "**con**",
+          "s kim?",
+          "Voy [con] Carlos."
+        ],
+        [
+          "**con**",
+          "čime? (olovkom)",
+          "Escribo [con] un lápiz."
+        ],
+        [
+          "**sin**",
+          "bez",
+          "un bocadillo [sin] queso"
+        ],
+        [
+          "**para**",
+          "za koga?",
+          "Es [para] ti."
+        ],
+        [
+          "**para**",
+          "čemu? (+ infinitiv)",
+          "Leo [para] aprender."
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Gotovi izrazi s «por»",
+      "items": [
+        {
+          "es": "por la mañana",
+          "hr": "ujutro, prijepodne"
+        },
+        {
+          "es": "por la tarde",
+          "hr": "popodne"
+        },
+        {
+          "es": "por la noche",
+          "hr": "navečer, noću"
+        },
+        {
+          "es": "por favor",
+          "hr": "molim (te, Vas)"
+        },
+        {
+          "es": "gracias por el regalo",
+          "hr": "hvala na daru"
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Od … do: desde … hasta ili de … a",
+      "items": [
+        {
+          "es": "Tengo clase desde las ocho hasta las dos.",
+          "hr": "Imam nastavu od osam do dva."
+        },
+        {
+          "es": "Voy al instituto de lunes a viernes.",
+          "hr": "U školu idem od ponedjeljka do petka."
+        },
+        {
+          "es": "El tren va de Madrid a Sevilla.",
+          "hr": "Vlak vozi od Madrida do Seville."
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Kamo, gdje, odakle",
+      "items": [
+        {
+          "es": "ir al instituto",
+          "hr": "ići u školu"
+        },
+        {
+          "es": "llegar a casa",
+          "hr": "stići kući"
+        },
+        {
+          "es": "vivir en Zagreb",
+          "hr": "živjeti u Zagrebu"
+        },
+        {
+          "es": "estar en casa",
+          "hr": "biti kod kuće"
+        },
+        {
+          "es": "salir de casa",
+          "hr": "izaći iz kuće"
+        },
+        {
+          "es": "venir del instituto",
+          "hr": "dolaziti iz škole"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Glagol + prijedlog: uči kao cjelinu",
+      "items": [
+        {
+          "es": "jugar al fútbol",
+          "hr": "igrati nogomet"
+        },
+        {
+          "es": "jugar a las cartas",
+          "hr": "kartati se"
+        },
+        {
+          "es": "jugar con mi hermano",
+          "hr": "igrati se s bratom"
+        },
+        {
+          "es": "jugar con la nieve",
+          "hr": "igrati se snijegom"
+        },
+        {
+          "es": "quedar con los amigos",
+          "hr": "naći se s prijateljima"
+        },
+        {
+          "es": "hablar con Carlos",
+          "hr": "razgovarati s Carlosom"
+        },
+        {
+          "es": "hablar de fútbol",
+          "hr": "razgovarati o nogometu"
+        },
+        {
+          "es": "empezar a estudiar",
+          "hr": "početi učiti"
+        },
+        {
+          "es": "terminar de comer",
+          "hr": "završiti s jelom"
+        },
+        {
+          "es": "pensar en las vacaciones",
+          "hr": "misliti na praznike"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚽",
+      "titulo": "Jugar traži prijedlog",
+      "texto": "Mi kažemo «igrati nogomet» i «igrati se snijegom», bez prijedloga. U španjolskom sport ili igra koju igraš i ono čime se igraš dolaze s prijedlogom: **jugar a** + sport ili igra, s članom (*jugar al fútbol, jugar a las cartas*), i **jugar con** + osoba ili stvar (*jugar con mi hermano, jugar con la nieve*)."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Hrvatsko «u» ima dva prijevoda. Za kretanje (kamo?) ide **a**: *Voy a Madrid.* Za mjesto (gdje?) ide **en**: *Estoy en Madrid. Vivo en Zagreb.* A uz dane prijedloga nema: «u ponedjeljak» = *el lunes*."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f17-01",
+      "tipo": "opcion",
+      "tema": "f17.a-kamo",
+      "enunciado": "Mañana voy ___ Barcelona.",
+      "opciones": [
+        "en",
+        "a",
+        "de"
+      ],
+      "correcta": 1,
+      "explicacion": "*Ir* je glagol kretanja i odgovara na pitanje «kamo?», pa traži **a**: *voy a Barcelona*. Prijedlog *en* kaže gdje netko jest: *estoy en Barcelona*."
+    },
+    {
+      "id": "f17-02",
+      "tipo": "opcion",
+      "tema": "f17.en-gdje",
+      "enunciado": "Mi abuela vive ___ Sevilla.",
+      "opciones": [
+        "a",
+        "de",
+        "en"
+      ],
+      "correcta": 2,
+      "explicacion": "Na pitanje «gdje?» odgovara **en**: *vivir en Sevilla*. Uz mjesto prijedlog *a* ide samo kad je riječ o kretanju (*voy a Sevilla*), a *de* znači odakle (*soy de Sevilla*)."
+    },
+    {
+      "id": "f17-03",
+      "tipo": "hueco",
+      "tema": "f17.de",
+      "enunciado": "Mi amiga Ana es ___ Croacia.",
+      "respuestas": [
+        "de"
+      ],
+      "explicacion": "Porijeklo (odakle je netko) kaže se sa *ser* + **de**: *es de Croacia, soy de Zagreb*."
+    },
+    {
+      "id": "f17-04",
+      "tipo": "opcion",
+      "tema": "f17.al-del",
+      "enunciado": "Los sábados voy ___ cine.",
+      "opciones": [
+        "al",
+        "a el",
+        "en el"
+      ],
+      "correcta": 0,
+      "explicacion": "*Ir* traži *a*, a prijedlog *a* i član *el* uvijek se stapaju: **a + el = al**. «A el cine» se ne piše, a *en el cine* znači «u kinu» (gdje?), ne «u kino» (kamo?)."
+    },
+    {
+      "id": "f17-05",
+      "tipo": "opcion",
+      "tema": "f17.jugar",
+      "enunciado": "Los niños juegan ___ la nieve.",
+      "hr": "Djeca se igraju snijegom.",
+      "opciones": [
+        "a",
+        "– (bez prijedloga)",
+        "con"
+      ],
+      "correcta": 2,
+      "explicacion": "Ono čime se igraš ide s **con**: *jugar con la nieve*. Bez prijedloga rečenica je kriva, a *jugar a* ide uz sport ili igru (*jugar al fútbol*)."
+    },
+    {
+      "id": "f17-06",
+      "tipo": "clasificar",
+      "tema": "f17.a-en-de",
+      "enunciado": "Koji prijedlog ide u prazninu? Razvrstaj izraze.",
+      "columnas": [
+        "a",
+        "en",
+        "de"
+      ],
+      "items": [
+        {
+          "t": "ir ___ Madrid",
+          "c": 0
+        },
+        {
+          "t": "vivir ___ Zagreb",
+          "c": 1
+        },
+        {
+          "t": "soy ___ Croacia",
+          "c": 2
+        },
+        {
+          "t": "cenar ___ las nueve",
+          "c": 0
+        },
+        {
+          "t": "estar ___ casa",
+          "c": 1
+        },
+        {
+          "t": "el libro ___ Javi",
+          "c": 2
+        },
+        {
+          "t": "ir ___ la playa",
+          "c": 0
+        },
+        {
+          "t": "ir ___ autobús",
+          "c": 1
+        },
+        {
+          "t": "salir ___ casa",
+          "c": 2
+        },
+        {
+          "t": "un bocadillo ___ jamón",
+          "c": 2
+        }
+      ],
+      "explicacion": "**a** = kamo i u koliko sati (*ir a Madrid, ir a la playa, cenar a las nueve*). **en** = gdje i kojim prijevozom (*vivir en Zagreb, estar en casa, ir en autobús*). **de** = odakle, čije i od čega (*soy de Croacia, salir de casa, el libro de Javi, un bocadillo de jamón*)."
+    },
+    {
+      "id": "f17-07",
+      "tipo": "hueco",
+      "tema": "f17.jugar",
+      "enunciado": "Javi y Carlos juegan ___ fútbol los domingos.",
+      "respuestas": [
+        "al"
+      ],
+      "explicacion": "Sport ide s *jugar a* i članom: *a + el fútbol* = **al fútbol**. U hrvatskom prijedloga nema («igrati nogomet»), zato ga je lako zaboraviti."
+    },
+    {
+      "id": "f17-08",
+      "tipo": "emparejar",
+      "tema": "f17.glagol-prijedlog",
+      "enunciado": "Spoji glagol s ostatkom izraza.",
+      "pares": [
+        {
+          "a": "jugar",
+          "b": "al baloncesto"
+        },
+        {
+          "a": "pensar",
+          "b": "en ti"
+        },
+        {
+          "a": "empezar",
+          "b": "a estudiar"
+        },
+        {
+          "a": "terminar",
+          "b": "de comer"
+        }
+      ],
+      "explicacion": "Ovi se spojevi uče napamet: *jugar a* + sport, *pensar en* (misliti na), *empezar a* + infinitiv (početi) i *terminar de* + infinitiv (završiti)."
+    },
+    {
+      "id": "f17-13",
+      "tipo": "dictado",
+      "tema": "f17.por",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Por la tarde juego al tenis.",
+      "explicacion": "*Por la tarde* = popodne (gotov izraz s *por*). Sport ide s *jugar a*: *a + el tenis* = *al tenis*."
+    },
+    {
+      "id": "f17-09",
+      "tipo": "error",
+      "tema": "f17.en-gdje",
+      "enunciado": "Jedan je prijedlog kriv. Dodirni ga i napiši ispravan.",
+      "frase": "Vivo a Zagreb con mis padres.",
+      "mal": "a",
+      "respuestas": [
+        "en"
+      ],
+      "explicacion": "*Vivir* odgovara na pitanje «gdje?», pa traži **en**: *vivo en Zagreb*. Uz mjesto prijedlog *a* ide samo kad je riječ o kretanju: *voy a Zagreb*."
+    },
+    {
+      "id": "f17-10",
+      "tipo": "opcion",
+      "tema": "f17.para",
+      "enunciado": "Este regalo es ___ ti.",
+      "hr": "Ovaj je dar za tebe.",
+      "opciones": [
+        "de",
+        "para",
+        "con"
+      ],
+      "correcta": 1,
+      "explicacion": "Kome je nešto namijenjeno kaže se s **para**: *para ti, para mi madre*. Prijedlog *de* znači čije je nešto ili odakle je, a «s tobom» se kaže *contigo*."
+    },
+    {
+      "id": "f17-11",
+      "tipo": "ordenar",
+      "tema": "f17.desde-hasta",
+      "enunciado": "Složi rečenicu: «Imam nastavu od osam do dva.»",
+      "respuestas": [
+        "Tengo clase desde las ocho hasta las dos.",
+        "Desde las ocho hasta las dos tengo clase.",
+        "Desde las ocho tengo clase hasta las dos."
+      ],
+      "explicacion": "Od … do = **desde … hasta**. Uz sate ide član: *desde las ocho hasta las dos*. Kraće se može reći i *de ocho a dos*."
+    },
+    {
+      "id": "f17-12",
+      "tipo": "hueco",
+      "tema": "f17.al-del",
+      "enunciado": "Vuelvo ___ (de + el) instituto a las tres.",
+      "respuestas": [
+        "del"
+      ],
+      "explicacion": "*De* i *el* uvijek se stapaju: **de + el = del** – *vuelvo del instituto*. S članom *la* stapanja nema: *vuelvo de la playa*."
+    },
+    {
+      "id": "f17-14",
+      "tipo": "error",
+      "tema": "f17.a-kamo",
+      "enunciado": "Jedan je prijedlog kriv. Dodirni ga i napiši ispravan.",
+      "frase": "El sábado voy en Madrid con mis padres.",
+      "mal": "en",
+      "respuestas": [
+        "a"
+      ],
+      "explicacion": "*Ir* je glagol kretanja (kamo?), pa traži **a**: *voy a Madrid*. *En* je za mjesto gdje netko jest: *estoy en Madrid*. U hrvatskom je oboje «u», zato je ovo česta greška."
+    },
+    {
+      "id": "f17-15",
+      "tipo": "opcion",
+      "tema": "f17.prijevoz",
+      "enunciado": "Mi instituto está cerca: voy ___ pie.",
+      "hr": "Škola mi je blizu: idem pješice.",
+      "opciones": [
+        "a",
+        "en",
+        "con"
+      ],
+      "correcta": 0,
+      "explicacion": "Prijevozna sredstva idu s *en* (*en autobús, en coche, en bici*), ali pješice je **a pie**."
+    },
+    {
+      "id": "f17-16",
+      "tipo": "hueco",
+      "tema": "f17.con-sin",
+      "enunciado": "No me gusta el queso: quiero un bocadillo ___ queso.",
+      "respuestas": [
+        "sin"
+      ],
+      "explicacion": "**Sin** = bez, suprotno od *con* (s). *Un bocadillo con queso* je sendvič sa sirom, a *sin queso* bez sira."
+    }
+  ]
+}

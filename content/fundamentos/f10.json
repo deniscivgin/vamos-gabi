@@ -1,0 +1,429 @@
+{
+  "id": "f10",
+  "num": 10,
+  "titulo": "Nepravilni glagoli 2: prvo lice",
+  "resumen": "hago, salgo, pongo, sé – nepravilan je samo «yo»",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "U prošloj lekciji glagoli su mijenjali samoglasnik u četiri oblika. Ova je skupina lakša: nepravilan je **samo oblik «yo»**, a svi ostali oblici potpuno su pravilni."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "samo «yo»",
+      "verbo": "hacer",
+      "hr": "raditi, činiti",
+      "formas": [
+        "ha[go]",
+        "haces",
+        "hace",
+        "hacemos",
+        "hacéis",
+        "hacen"
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Zato ti je dovoljno zapamtiti oblik «yo». Ostalih pet oblika slažeš kao kod svakog pravilnog glagola: *haces, hace, hacemos, hacéis, hacen*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Skupina «-go»",
+      "cabecera": [
+        "infinitiv",
+        "značenje",
+        "yo",
+        "tú"
+      ],
+      "filas": [
+        [
+          "hacer",
+          "raditi",
+          "ha[go]",
+          "haces"
+        ],
+        [
+          "salir",
+          "izaći",
+          "sal[go]",
+          "sales"
+        ],
+        [
+          "poner",
+          "staviti",
+          "pon[go]",
+          "pones"
+        ],
+        [
+          "traer",
+          "donijeti",
+          "tra[igo]",
+          "traes"
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Drugačiji «yo»",
+      "cabecera": [
+        "infinitiv",
+        "značenje",
+        "yo",
+        "tú"
+      ],
+      "filas": [
+        [
+          "conocer",
+          "poznavati",
+          "cono[zco]",
+          "conoces"
+        ],
+        [
+          "saber",
+          "znati",
+          "[sé]",
+          "sabes"
+        ],
+        [
+          "dar",
+          "dati",
+          "d[oy]",
+          "das"
+        ],
+        [
+          "ver",
+          "vidjeti",
+          "v[eo]",
+          "ves"
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "aviso",
+      "icono": "✏️",
+      "titulo": "Naglasni znak: sé, dais, veis",
+      "texto": "*Sé* (znam) ima naglasni znak da se razlikuje od zamjenice *se*. *Dar* i *ver* u obliku «vosotros» nemaju naglasni znak jer su to riječi od jednog sloga: *dais*, *veis* (usporedi: *habláis*, *coméis*)."
+    },
+    {
+      "tipo": "p",
+      "texto": "U skupinu «-go» idu i tri vrlo česta glagola: *tener* → ten[go] (imam), *venir* → ven[go] (dolazim) i *decir* → di[go] (kažem). Oni uz to mijenjaju i osnovu (*tienes, vienes, dices*), pa ih cijele učiš u sljedećoj lekciji – zasad zapamti samo oblik «yo»."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🧠",
+      "titulo": "Saber ili conocer?",
+      "texto": "*Saber* = znati neku činjenicu ili nešto umjeti: *Sé tu nombre* (znam tvoje ime), *Sé nadar* (znam plivati). *Conocer* = poznavati osobu ili mjesto: *Conozco a Carlos* (poznajem Carlosa), *Conozco Madrid* (poznajem Madrid)."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Hago los deberes por la tarde.",
+          "hr": "Zadaću pišem poslijepodne."
+        },
+        {
+          "es": "Salgo de casa a las ocho.",
+          "hr": "Izlazim iz kuće u osam."
+        },
+        {
+          "es": "Pongo los libros en la mesa.",
+          "hr": "Stavljam knjige na stol."
+        },
+        {
+          "es": "Traigo un bocadillo de casa.",
+          "hr": "Donosim sendvič od kuće."
+        },
+        {
+          "es": "No sé la respuesta.",
+          "hr": "Ne znam odgovor."
+        },
+        {
+          "es": "Conozco a tu hermana.",
+          "hr": "Poznajem tvoju sestru."
+        },
+        {
+          "es": "Veo la tele por la noche.",
+          "hr": "Navečer gledam televiziju."
+        },
+        {
+          "es": "Doy clases de inglés.",
+          "hr": "Dajem satove engleskog."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Oblik «yo» ne slaži po pravilu: *yo hazo*, *yo sabo*, *yo pono* i *yo salo* nisu ispravni oblici. Točno je *hago*, *sé*, *pongo*, *salgo*. I obrnuto: nepravilnost ne prenosi na druga lica. «Tú» od *hacer* je *haces*, a «nosotros» od *salir* je *salimos* – bez g."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f10-01",
+      "tipo": "opcion",
+      "tema": "f10.yo-go",
+      "enunciado": "Yo ___ los deberes por la tarde.",
+      "hr": "Zadaću pišem poslijepodne.",
+      "opciones": [
+        "hazo",
+        "hago",
+        "haco"
+      ],
+      "correcta": 1,
+      "explicacion": "Hacer je u obliku «yo» nepravilan: hago. Oblici «hazo» i «haco» ne postoje – ovaj se «yo» ne može složiti po pravilu, nego se pamti."
+    },
+    {
+      "id": "f10-02",
+      "tipo": "hueco",
+      "tema": "f10.yo-go",
+      "enunciado": "Yo ___ (salir) de casa a las ocho.",
+      "respuestas": [
+        "salgo"
+      ],
+      "explicacion": "Salir spada u skupinu «-go»: (yo) salgo. Ostali su oblici pravilni: sales, sale, salimos, salís, salen."
+    },
+    {
+      "id": "f10-03",
+      "tipo": "emparejar",
+      "tema": "f10.infinitivo",
+      "enunciado": "Spoji infinitiv s njegovim oblikom za «yo».",
+      "pares": [
+        {
+          "a": "hacer",
+          "b": "hago"
+        },
+        {
+          "a": "poner",
+          "b": "pongo"
+        },
+        {
+          "a": "saber",
+          "b": "sé"
+        },
+        {
+          "a": "dar",
+          "b": "doy"
+        },
+        {
+          "a": "venir",
+          "b": "vengo"
+        },
+        {
+          "a": "decir",
+          "b": "digo"
+        }
+      ],
+      "explicacion": "Sve su to nepravilni oblici za «yo» koji se pamte: hago, pongo, vengo i digo završavaju na -go, a sé i doy su posebni. U rječniku ih tražiš pod infinitivom."
+    },
+    {
+      "id": "f10-04",
+      "tipo": "opcion",
+      "tema": "f10.resto-pravilno",
+      "enunciado": "U kojem je licu glagol **poner** (staviti) nepravilan u prezentu?",
+      "opciones": [
+        "samo u «yo»",
+        "u «yo», «tú», «él» i «ellos»",
+        "u svim licima"
+      ],
+      "correcta": 0,
+      "explicacion": "Nepravilan je samo «yo»: pongo. Ostalo je pravilno: pones, pone, ponemos, ponéis, ponen. Četiri oblika (čizma) mijenjaju glagoli iz lekcije 9, npr. volver."
+    },
+    {
+      "id": "f10-05",
+      "tipo": "hueco",
+      "tema": "f10.yo-otros",
+      "enunciado": "Yo no ___ (saber) la respuesta.",
+      "hr": "Ne znam odgovor.",
+      "respuestas": [
+        "sé"
+      ],
+      "explicacion": "Saber u obliku «yo» glasi sé – oblik «sabo» ne postoji. Piše se s naglasnim znakom da se razlikuje od zamjenice «se»."
+    },
+    {
+      "id": "f10-06",
+      "tipo": "transformar",
+      "tema": "f10.yo-go",
+      "enunciado": "Prebaci rečenicu u «yo».",
+      "frase": "Hacemos los deberes.",
+      "respuestas": [
+        "Hago los deberes.",
+        "Yo hago los deberes."
+      ],
+      "explicacion": "Hacemos (nosotros) je pravilan oblik, ali «yo» nije: hago. Kod ovih glagola nepravilno je samo prvo lice jednine."
+    },
+    {
+      "id": "f10-07",
+      "tipo": "hueco",
+      "tema": "f10.yo-go",
+      "enunciado": "Yo ___ (traer) un bocadillo de casa.",
+      "hr": "Donosim sendvič od kuće.",
+      "respuestas": [
+        "traigo"
+      ],
+      "explicacion": "Traer u obliku «yo» dobiva -igo: traigo. Ostali su oblici pravilni: traes, trae, traemos, traéis, traen."
+    },
+    {
+      "id": "f10-08",
+      "tipo": "conjugar",
+      "tema": "f10.yo-go",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "hacer",
+      "hr": "raditi, činiti",
+      "formas": [
+        "hago",
+        "haces",
+        "hace",
+        "hacemos",
+        "hacéis",
+        "hacen"
+      ],
+      "explicacion": "Nepravilan je samo «yo»: hago. Ostalih pet oblika ima pravilne nastavke za -er: -es, -e, -emos, -éis, -en."
+    },
+    {
+      "id": "f10-09",
+      "tipo": "error",
+      "tema": "f10.yo-go",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Yo pono los libros en la mesa.",
+      "mal": "pono",
+      "respuestas": [
+        "pongo"
+      ],
+      "explicacion": "Poner spada u skupinu «-go»: (yo) pongo. Oblik «pono» ne postoji, iako bi po pravilu za glagole na -er tako izgledao."
+    },
+    {
+      "id": "f10-10",
+      "tipo": "dictado",
+      "tema": "f10.yo-otros",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Veo la tele por la noche.",
+      "explicacion": "Veo je oblik «yo» glagola ver (vidjeti, gledati): e iz infinitiva ostaje ispred nastavka -o. Piše se slovom v, iako se izgovara isto kao b."
+    },
+    {
+      "id": "f10-11",
+      "tipo": "hueco",
+      "tema": "f10.yo-otros",
+      "enunciado": "Yo ___ (conocer) a tu hermano.",
+      "hr": "Poznajem tvog brata.",
+      "respuestas": [
+        "conozco"
+      ],
+      "explicacion": "Conocer u obliku «yo» dobiva -zco: conozco. Ostali su oblici pravilni: conoces, conoce, conocemos, conocéis, conocen."
+    },
+    {
+      "id": "f10-12",
+      "tipo": "hueco",
+      "tema": "f10.resto-pravilno",
+      "enunciado": "¿Tú ___ (hacer) los deberes en casa?",
+      "respuestas": [
+        "haces"
+      ],
+      "explicacion": "Kod glagola hacer nepravilan je samo «yo» (hago). «Tú» je pravilan: osnova hac- i nastavak -es daju haces."
+    },
+    {
+      "id": "f10-13",
+      "tipo": "clasificar",
+      "tema": "f10.infinitivo",
+      "enunciado": "Koji glagoli imaju nepravilan oblik «yo»? Razvrstaj.",
+      "columnas": [
+        "«yo» je pravilan",
+        "«yo» je nepravilan"
+      ],
+      "items": [
+        {
+          "t": "comer",
+          "c": 0
+        },
+        {
+          "t": "hacer",
+          "c": 1
+        },
+        {
+          "t": "vivir",
+          "c": 0
+        },
+        {
+          "t": "salir",
+          "c": 1
+        },
+        {
+          "t": "hablar",
+          "c": 0
+        },
+        {
+          "t": "poner",
+          "c": 1
+        },
+        {
+          "t": "beber",
+          "c": 0
+        },
+        {
+          "t": "traer",
+          "c": 1
+        },
+        {
+          "t": "escribir",
+          "c": 0
+        },
+        {
+          "t": "conocer",
+          "c": 1
+        },
+        {
+          "t": "estudiar",
+          "c": 0
+        },
+        {
+          "t": "dar",
+          "c": 1
+        }
+      ],
+      "explicacion": "Pravilni su: como, vivo, hablo, bebo, escribo, estudio. Nepravilan «yo» imaju: hago, salgo, pongo, traigo, conozco, doy."
+    },
+    {
+      "id": "f10-14",
+      "tipo": "opcion",
+      "tema": "f10.tener-venir-decir",
+      "enunciado": "Yo ___ un perro y dos gatos.",
+      "hr": "Imam psa i dvije mačke.",
+      "opciones": [
+        "teno",
+        "tieno",
+        "tengo"
+      ],
+      "correcta": 2,
+      "explicacion": "Tener (imati) spada u skupinu «-go»: (yo) tengo. Isto vrijedi za venir → vengo i decir → digo. Njihove ostale oblike učiš u sljedećoj lekciji."
+    },
+    {
+      "id": "f10-15",
+      "tipo": "vf",
+      "tema": "f10.pravopis",
+      "enunciado": "Glagol **dar** u obliku «vosotros» piše se s naglasnim znakom: *dáis*.",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. Dais je riječ od jednog sloga, a takve se u pravilu pišu bez naglasnog znaka (sé ga ima samo da se razlikuje od «se»). Isto vrijedi za veis (od ver). Usporedi: habláis ima dva sloga i znak."
+    },
+    {
+      "id": "f10-16",
+      "tipo": "conjugar",
+      "tema": "f10.yo-go",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "salir",
+      "hr": "izaći",
+      "formas": [
+        "salgo",
+        "sales",
+        "sale",
+        "salimos",
+        "salís",
+        "salen"
+      ],
+      "explicacion": "Nepravilan je samo «yo»: salgo. Ostalih pet oblika ima pravilne nastavke za -ir: -es, -e, -imos, -ís, -en."
+    }
+  ]
+}

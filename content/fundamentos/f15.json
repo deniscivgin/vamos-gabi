@@ -1,0 +1,732 @@
+{
+  "id": "f15",
+  "num": 15,
+  "titulo": "Brojevi, sat, dani, mjeseci",
+  "resumen": "dieciséis, las ocho y media, el lunes, en enero",
+  "minutos": 8,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Brojeve **0–15** treba znati napamet. Dalje se slažu: od 16 do 29 broj je **jedna riječ** (*dieciséis, veintidós*), a od 31 nadalje tri riječi – desetica + **y** + jedinica (*treinta y uno*)."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "0–15: napamet",
+      "voz": 1,
+      "filas": [
+        [
+          "0",
+          "cero"
+        ],
+        [
+          "1",
+          "uno"
+        ],
+        [
+          "2",
+          "dos"
+        ],
+        [
+          "3",
+          "tres"
+        ],
+        [
+          "4",
+          "cuatro"
+        ],
+        [
+          "5",
+          "cinco"
+        ],
+        [
+          "6",
+          "seis"
+        ],
+        [
+          "7",
+          "siete"
+        ],
+        [
+          "8",
+          "ocho"
+        ],
+        [
+          "9",
+          "nueve"
+        ],
+        [
+          "10",
+          "diez"
+        ],
+        [
+          "11",
+          "once"
+        ],
+        [
+          "12",
+          "doce"
+        ],
+        [
+          "13",
+          "trece"
+        ],
+        [
+          "14",
+          "catorce"
+        ],
+        [
+          "15",
+          "quince"
+        ]
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "16–29: jedna riječ",
+      "voz": 1,
+      "filas": [
+        [
+          "16",
+          "diecis[é]is"
+        ],
+        [
+          "17",
+          "diecisiete"
+        ],
+        [
+          "18",
+          "dieciocho"
+        ],
+        [
+          "19",
+          "diecinueve"
+        ],
+        [
+          "20",
+          "veinte"
+        ],
+        [
+          "21",
+          "veintiuno"
+        ],
+        [
+          "22",
+          "veintid[ó]s"
+        ],
+        [
+          "23",
+          "veintitr[é]s"
+        ],
+        [
+          "24",
+          "veinticuatro"
+        ],
+        [
+          "25",
+          "veinticinco"
+        ],
+        [
+          "26",
+          "veintis[é]is"
+        ],
+        [
+          "27",
+          "veintisiete"
+        ],
+        [
+          "28",
+          "veintiocho"
+        ],
+        [
+          "29",
+          "veintinueve"
+        ]
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Desetice · od 31 s «y»",
+      "voz": 1,
+      "filas": [
+        [
+          "30",
+          "treinta"
+        ],
+        [
+          "31",
+          "treinta [y] uno"
+        ],
+        [
+          "40",
+          "cuarenta"
+        ],
+        [
+          "45",
+          "cuarenta [y] cinco"
+        ],
+        [
+          "50",
+          "cincuenta"
+        ],
+        [
+          "60",
+          "sesenta"
+        ],
+        [
+          "70",
+          "setenta"
+        ],
+        [
+          "80",
+          "ochenta"
+        ],
+        [
+          "90",
+          "noventa"
+        ],
+        [
+          "99",
+          "noventa [y] nueve"
+        ],
+        [
+          "100",
+          "cien"
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔀",
+      "titulo": "Lako se pobrkaju",
+      "texto": "*se[s]enta* = 60 (kao *[s]eis*), *se[t]enta* = 70 (kao *sie[t]e*). *cinco* = 5, *quince* = 15, *cincuenta* = 50. *nueve* = 9, a *nieve* je snijeg."
+    },
+    {
+      "tipo": "p",
+      "texto": "*Uno* ispred imenice muškog roda postaje **un**, a ispred imenice ženskog roda **una**: *un libro*, *una casa*. Isto vrijedi i u većim brojevima: *veintiún años*, *treinta y un días*."
+    },
+    {
+      "tipo": "p",
+      "texto": "Na pitanje *¿Qué hora es?* odgovaraš **Son las** + broj; samo jedan sat ide u jednini: **Es la una**. Minute do pola dodaješ s **y**, a nakon pola oduzimaš od sljedećeg sata s **menos** – zato je 8:30 *las ocho y media* («osam i pola»), a ne «pola devet». Na pitanje *¿A qué hora?* (u koliko sati) odgovaraš **a las** + broj: *a las ocho*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "¿Qué hora es?",
+      "voz": 1,
+      "filas": [
+        [
+          "1:00",
+          "[Es la] una."
+        ],
+        [
+          "2:00",
+          "[Son las] dos."
+        ],
+        [
+          "8:00",
+          "Son las ocho [en punto]."
+        ],
+        [
+          "8:05",
+          "Son las ocho [y] cinco."
+        ],
+        [
+          "8:15",
+          "Son las ocho [y cuarto]."
+        ],
+        [
+          "8:30",
+          "Son las ocho [y media]."
+        ],
+        [
+          "8:45",
+          "Son las nueve [menos cuarto]."
+        ],
+        [
+          "8:50",
+          "Son las nueve [menos] diez."
+        ],
+        [
+          "8:00 ujutro",
+          "Son las ocho [de la mañana]."
+        ],
+        [
+          "5:00 popodne",
+          "Son las cinco [de la tarde]."
+        ],
+        [
+          "10:00 navečer",
+          "Son las diez [de la noche]."
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Dani u tjednu",
+      "items": [
+        {
+          "es": "el lunes",
+          "hr": "ponedjeljak"
+        },
+        {
+          "es": "el martes",
+          "hr": "utorak"
+        },
+        {
+          "es": "el miércoles",
+          "hr": "srijeda"
+        },
+        {
+          "es": "el jueves",
+          "hr": "četvrtak"
+        },
+        {
+          "es": "el viernes",
+          "hr": "petak"
+        },
+        {
+          "es": "el sábado",
+          "hr": "subota"
+        },
+        {
+          "es": "el domingo",
+          "hr": "nedjelja"
+        },
+        {
+          "es": "el fin de semana",
+          "hr": "vikend"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Mjeseci i godišnja doba",
+      "items": [
+        {
+          "es": "enero",
+          "hr": "siječanj"
+        },
+        {
+          "es": "febrero",
+          "hr": "veljača"
+        },
+        {
+          "es": "marzo",
+          "hr": "ožujak"
+        },
+        {
+          "es": "abril",
+          "hr": "travanj"
+        },
+        {
+          "es": "mayo",
+          "hr": "svibanj"
+        },
+        {
+          "es": "junio",
+          "hr": "lipanj"
+        },
+        {
+          "es": "julio",
+          "hr": "srpanj"
+        },
+        {
+          "es": "agosto",
+          "hr": "kolovoz"
+        },
+        {
+          "es": "septiembre",
+          "hr": "rujan"
+        },
+        {
+          "es": "octubre",
+          "hr": "listopad"
+        },
+        {
+          "es": "noviembre",
+          "hr": "studeni"
+        },
+        {
+          "es": "diciembre",
+          "hr": "prosinac"
+        },
+        {
+          "es": "la primavera",
+          "hr": "proljeće"
+        },
+        {
+          "es": "el verano",
+          "hr": "ljeto"
+        },
+        {
+          "es": "el otoño",
+          "hr": "jesen"
+        },
+        {
+          "es": "el invierno",
+          "hr": "zima"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "U hrvatskom kažeš «**u** ponedjeljak», a u španjolskom dan ide **bez prijedloga**, samo s članom: *el lunes* = u ponedjeljak, *los lunes* = ponedjeljkom. Nikad «en lunes»! Prijedlog *en* ide uz mjesece i godišnja doba (*en enero*, *en verano*), a uz sat ide *a* (*a las ocho* = u osam). Dani i mjeseci pišu se **malim slovom**."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "¿A qué hora cenas? A las nueve.",
+          "hr": "U koliko sati večeraš? U devet."
+        },
+        {
+          "es": "El sábado voy al cine.",
+          "hr": "U subotu idem u kino."
+        },
+        {
+          "es": "Los domingos como con mi abuela.",
+          "hr": "Nedjeljom ručam s bakom."
+        },
+        {
+          "es": "En verano vamos a la playa.",
+          "hr": "Ljeti idemo na plažu."
+        },
+        {
+          "es": "¿Qué día es hoy? Hoy es sábado, cinco de diciembre.",
+          "hr": "Koji je danas dan? Danas je subota, peti prosinca."
+        },
+        {
+          "es": "¿Cuándo es tu cumpleaños? Es el doce de mayo.",
+          "hr": "Kad ti je rođendan? Dvanaestog svibnja. (U španjolskom običan broj, ne redni.)"
+        },
+        {
+          "es": "Hoy es el uno de mayo.",
+          "hr": "Danas je prvi svibnja. (Može i: el primero de mayo.)"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f15-01",
+      "tipo": "emparejar",
+      "tema": "f15.brojevi-osnovni",
+      "enunciado": "Spoji broj s riječju.",
+      "pares": [
+        {
+          "a": "5",
+          "b": "cinco"
+        },
+        {
+          "a": "9",
+          "b": "nueve"
+        },
+        {
+          "a": "11",
+          "b": "once"
+        },
+        {
+          "a": "12",
+          "b": "doce"
+        },
+        {
+          "a": "14",
+          "b": "catorce"
+        },
+        {
+          "a": "15",
+          "b": "quince"
+        }
+      ],
+      "explicacion": "Brojevi 0–15 uče se napamet, bez pravila. Pazi na parove koji slično zvuče: *cinco* je 5, a *quince* 15; *once* je 11, a *doce* 12."
+    },
+    {
+      "id": "f15-02",
+      "tipo": "hueco",
+      "tema": "f15.brojevi-16-29",
+      "enunciado": "Napiši broj riječima: 16 → ___",
+      "respuestas": [
+        "dieciséis"
+      ],
+      "explicacion": "Od 16 do 19 broj je jedna riječ: *diez y seis* → **dieciséis**. Naglasni znak na *é* je obavezan, jer je naglasak na zadnjem slogu, a riječ završava na -s."
+    },
+    {
+      "id": "f15-03",
+      "tipo": "opcion",
+      "tema": "f15.sat-es-son",
+      "enunciado": "¿Qué hora es? – ___ una.",
+      "opciones": [
+        "Es la",
+        "Son las",
+        "Son la"
+      ],
+      "correcta": 0,
+      "explicacion": "Jedan sat je jednina: **Es la una**. Množina ide tek od dva nadalje: *Son las dos, son las tres…*"
+    },
+    {
+      "id": "f15-04",
+      "tipo": "hueco",
+      "tema": "f15.brojevi-16-29",
+      "enunciado": "Napiši broj riječima: 22 → ___",
+      "respuestas": [
+        "veintidós"
+      ],
+      "explicacion": "Od 21 do 29 broj je jedna riječ: *veinte y dos* → **veintidós**. Naglasni znak imaju *veintidós*, *veintitrés* i *veintiséis*."
+    },
+    {
+      "id": "f15-05",
+      "tipo": "hueco",
+      "tema": "f15.desetice",
+      "enunciado": "Napiši broj riječima: 70 → ___",
+      "respuestas": [
+        "setenta"
+      ],
+      "explicacion": "**Setenta** dolazi od *siete* (7), a *sesenta* (60) od *seis* (6). Gledaj treće slovo: se[t]enta – sie[t]e, se[s]enta – [s]eis."
+    },
+    {
+      "id": "f15-06",
+      "tipo": "opcion",
+      "tema": "f15.desetice",
+      "enunciado": "Poslušaj. Koliko godina ima baka?",
+      "audio": "Mi abuela tiene sesenta años.",
+      "opciones": [
+        "70",
+        "60",
+        "16"
+      ],
+      "correcta": 1,
+      "explicacion": "*Sesenta* = 60 (od *seis*). 70 je *setenta* (od *siete*), a 16 je *dieciséis*."
+    },
+    {
+      "id": "f15-07",
+      "tipo": "hueco",
+      "tema": "f15.brojevi-y",
+      "enunciado": "Napiši broj riječima: 37 → ___",
+      "respuestas": [
+        "treinta y siete"
+      ],
+      "explicacion": "Od 31 nadalje pišu se tri riječi: desetica + **y** + jedinica. *Treinta y siete* – za razliku od *veintisiete*, koji je jedna riječ."
+    },
+    {
+      "id": "f15-08",
+      "tipo": "hueco",
+      "tema": "f15.sat-minute",
+      "enunciado": "Koliko je sati? 8:30 → Son las ocho y ___.",
+      "respuestas": [
+        "media",
+        "treinta"
+      ],
+      "explicacion": "Pola sata je **y media**. Španjolski kaže «osam i pola» (*las ocho y media*), a hrvatski «pola devet» – pazi da zbog toga ne napišeš *nueve*."
+    },
+    {
+      "id": "f15-09",
+      "tipo": "emparejar",
+      "tema": "f15.sat-minute",
+      "enunciado": "Spoji sat s izrazom.",
+      "pares": [
+        {
+          "a": "1:00",
+          "b": "Es la una."
+        },
+        {
+          "a": "3:15",
+          "b": "Son las tres y cuarto."
+        },
+        {
+          "a": "6:30",
+          "b": "Son las seis y media."
+        },
+        {
+          "a": "9:45",
+          "b": "Son las diez menos cuarto."
+        },
+        {
+          "a": "11:50",
+          "b": "Son las doce menos diez."
+        }
+      ],
+      "explicacion": "*Y cuarto* = i četvrt, *y media* = i pola. Nakon pola računa se unatrag od sljedećeg sata: 9:45 je «deset manje četvrt» (*las diez menos cuarto*), 11:50 je «dvanaest manje deset»."
+    },
+    {
+      "id": "f15-10",
+      "tipo": "hueco",
+      "tema": "f15.dani",
+      "enunciado": "Después del martes viene el ___.",
+      "hr": "Poslije utorka dolazi …",
+      "respuestas": [
+        "miércoles"
+      ],
+      "explicacion": "Redom: *lunes, martes, miércoles, jueves, viernes, sábado, domingo*. *Miércoles* (srijeda) ima naglasni znak na *é* i piše se malim slovom."
+    },
+    {
+      "id": "f15-11",
+      "tipo": "clasificar",
+      "tema": "f15.dani-mjeseci-doba",
+      "enunciado": "Razvrstaj riječi: što je dan, što mjesec, a što godišnje doba?",
+      "columnas": [
+        "dan",
+        "mjesec",
+        "godišnje doba"
+      ],
+      "items": [
+        {
+          "t": "martes",
+          "c": 0
+        },
+        {
+          "t": "marzo",
+          "c": 1
+        },
+        {
+          "t": "invierno",
+          "c": 2
+        },
+        {
+          "t": "jueves",
+          "c": 0
+        },
+        {
+          "t": "mayo",
+          "c": 1
+        },
+        {
+          "t": "verano",
+          "c": 2
+        },
+        {
+          "t": "sábado",
+          "c": 0
+        },
+        {
+          "t": "junio",
+          "c": 1
+        },
+        {
+          "t": "otoño",
+          "c": 2
+        },
+        {
+          "t": "domingo",
+          "c": 0
+        },
+        {
+          "t": "octubre",
+          "c": 1
+        },
+        {
+          "t": "primavera",
+          "c": 2
+        }
+      ],
+      "explicacion": "Ne brkaj *martes* (utorak) i *marzo* (ožujak). Godišnja doba su *la primavera* (proljeće), *el verano* (ljeto), *el otoño* (jesen) i *el invierno* (zima)."
+    },
+    {
+      "id": "f15-12",
+      "tipo": "opcion",
+      "tema": "f15.sat-a-las",
+      "enunciado": "¿A qué hora empieza la clase? – ___ ocho.",
+      "opciones": [
+        "Son las",
+        "En las",
+        "A las"
+      ],
+      "correcta": 2,
+      "explicacion": "Na pitanje «u koliko sati?» odgovaraš s **a las** + sat. *Son las ocho* znači «sada je osam sati», a prijedlog *en* uz sate ne ide."
+    },
+    {
+      "id": "f15-13",
+      "tipo": "opcion",
+      "tema": "f15.dani-el-los",
+      "enunciado": "Kako se kaže «Subotom igram tenis.»?",
+      "opciones": [
+        "El sábado juego al tenis.",
+        "Los sábados juego al tenis.",
+        "En sábados juego al tenis."
+      ],
+      "correcta": 1,
+      "explicacion": "Množina s članom znači naviku: *los sábados* = subotom, svake subote. *El sábado* znači «u (ovu) subotu», a prijedlog *en* uz dane ne ide."
+    },
+    {
+      "id": "f15-14",
+      "tipo": "error",
+      "tema": "f15.dani-bez-prijedloga",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "En viernes voy al cine con Carlos.",
+      "mal": "En",
+      "respuestas": [
+        "El",
+        "Los",
+        "Este",
+        "Cada"
+      ],
+      "explicacion": "Uz dane nema prijedloga, umjesto njega stoji član: *el viernes* = u petak (*los viernes* = petkom). «En viernes» je doslovan prijevod s hrvatskog."
+    },
+    {
+      "id": "f15-15",
+      "tipo": "hueco",
+      "tema": "f15.godisnja-doba",
+      "enunciado": "Diciembre, enero y febrero son meses de ___.",
+      "hr": "Prosinac, siječanj i veljača zimski su mjeseci.",
+      "respuestas": [
+        "invierno"
+      ],
+      "explicacion": "Zima je *el invierno*. Ostala godišnja doba: *la primavera* (proljeće), *el verano* (ljeto), *el otoño* (jesen)."
+    },
+    {
+      "id": "f15-16",
+      "tipo": "error",
+      "tema": "f15.sat-es-son",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Son la una y media.",
+      "mal": "Son",
+      "respuestas": [
+        "Es"
+      ],
+      "explicacion": "Za jedan sat glagol je u jednini: *Es la una y media*. Množina *son las* ide tek od dva: *Son las dos y media*."
+    },
+    {
+      "id": "f15-17",
+      "tipo": "hueco",
+      "tema": "f15.desetice",
+      "enunciado": "Napiši broj riječima: 100 → ___",
+      "respuestas": [
+        "cien"
+      ],
+      "explicacion": "Točno sto je **cien**. Oblik *ciento* koristi se tek u brojevima iznad sto: *ciento uno* = 101."
+    },
+    {
+      "id": "f15-18",
+      "tipo": "opcion",
+      "tema": "f15.brojevi-osnovni",
+      "enunciado": "Poslušaj. Koliko godina ima brat?",
+      "audio": "Mi hermano tiene quince años.",
+      "opciones": [
+        "5",
+        "50",
+        "15"
+      ],
+      "correcta": 2,
+      "explicacion": "*Quince* = 15. *Cinco* je 5, a *cincuenta* 50 – sva tri počinju slično, pa ih je lako pobrkati."
+    },
+    {
+      "id": "f15-19",
+      "tipo": "vf",
+      "tema": "f15.datum",
+      "enunciado": "U španjolskom se datum kaže rednim brojem, kao u hrvatskom («dvanaesti svibnja»).",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. Datum ide s običnim (glavnim) brojem: *el doce de mayo*, doslovno «dvanaest od svibnja». Iznimka je samo prvi dan u mjesecu: *el uno* ili *el primero de mayo*."
+    },
+    {
+      "id": "f15-20",
+      "tipo": "hueco",
+      "tema": "f15.uno-un",
+      "enunciado": "Mi hermana tiene ___ (21) años.",
+      "respuestas": [
+        "veintiún"
+      ],
+      "explicacion": "*Uno* ispred imenice muškog roda gubi -o: *un año* → **veintiún años** (s naglasnim znakom). Sam broj, bez imenice, glasi *veintiuno*."
+    }
+  ]
+}

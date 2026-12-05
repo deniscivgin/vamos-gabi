@@ -1,0 +1,479 @@
+{
+  "id": "f14",
+  "num": 14,
+  "titulo": "Gustar",
+  "resumen": "Me gusta el chocolate – «sviđa mi se», a ne «volim»",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "*Gustar* ne znači «voljeti» nego **«sviđati se»**. Rečenica se zato gradi kao naše «sviđa mi se»: *Me gusta el chocolate* doslovno je «Sviđa mi se čokolada». Onaj kome se sviđa izražen je zamjenicom, a glagol se slaže s onim **što** se sviđa."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Kome se sviđa?",
+      "cabecera": [
+        "kome",
+        "zamjenica",
+        "primjer"
+      ],
+      "filas": [
+        [
+          "meni",
+          "**me**",
+          "Me gusta el cine."
+        ],
+        [
+          "tebi",
+          "**te**",
+          "Te gusta el cine."
+        ],
+        [
+          "njemu, njoj, Vama",
+          "**le**",
+          "Le gusta el cine."
+        ],
+        [
+          "nama",
+          "**nos**",
+          "Nos gusta el cine."
+        ],
+        [
+          "vama",
+          "**os**",
+          "Os gusta el cine."
+        ],
+        [
+          "njima",
+          "**les**",
+          "Les gusta el cine."
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Gusta ili gustan?",
+      "cabecera": [
+        "oblik",
+        "što se sviđa",
+        "primjer"
+      ],
+      "filas": [
+        [
+          "gust[a]",
+          "imenica u jednini",
+          "Me gusta el chocolate."
+        ],
+        [
+          "gust[a]",
+          "infinitiv",
+          "Me gusta bailar."
+        ],
+        [
+          "gust[an]",
+          "imenica u množini",
+          "Me gustan los gatos."
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Uvijek s članom",
+      "texto": "Iza *gustar* imenica ne stoji sama nego ima član: *Me gusta el fútbol*, *Me gustan los perros*. Hrvatski člana nema, pa ga je ovdje lako zaboraviti. Umjesto člana može stajati samo riječ poput *mi* ili *tu*: *Me gusta tu casa*."
+    },
+    {
+      "tipo": "p",
+      "texto": "Za isticanje ili pojašnjenje dodaje se **a + osoba**, ali zamjenica ostaje: *A mí me gusta*, *A Javi le gusta*. To je korisno uz *le* i *les*, jer se iz same zamjenice ne vidi je li riječ o njemu, njoj ili Vama."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Isticanje: a + osoba",
+      "filas": [
+        [
+          "a mí",
+          "me gusta"
+        ],
+        [
+          "a ti",
+          "te gusta"
+        ],
+        [
+          "a él, a ella, a usted",
+          "le gusta"
+        ],
+        [
+          "a nosotros, a nosotras",
+          "nos gusta"
+        ],
+        [
+          "a vosotros, a vosotras",
+          "os gusta"
+        ],
+        [
+          "a ellos, a ellas, a ustedes",
+          "les gusta"
+        ]
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Koliko ti se sviđa?",
+      "items": [
+        {
+          "es": "Me encanta.",
+          "hr": "Obožavam."
+        },
+        {
+          "es": "Me gusta mucho.",
+          "hr": "Jako mi se sviđa."
+        },
+        {
+          "es": "Me gusta.",
+          "hr": "Sviđa mi se."
+        },
+        {
+          "es": "No me gusta mucho.",
+          "hr": "Ne sviđa mi se baš."
+        },
+        {
+          "es": "No me gusta nada.",
+          "hr": "Uopće mi se ne sviđa."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Isto se ponašaju *encantar* (obožavati), *interesar* (zanimati) i *doler* (boljeti; o → ue: *duele, duelen*). *Encantar* već znači «jako se sviđati», pa se uz njega nikad ne dodaje *mucho*."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "A Javi le gusta el fútbol.",
+          "hr": "Javiju se sviđa nogomet."
+        },
+        {
+          "es": "A mis padres les gusta viajar.",
+          "hr": "Moji roditelji vole putovati."
+        },
+        {
+          "es": "¿Te gustan los perros?",
+          "hr": "Sviđaju li ti se psi?"
+        },
+        {
+          "es": "No me gusta el café.",
+          "hr": "Ne sviđa mi se kava."
+        },
+        {
+          "es": "Me encantan las películas.",
+          "hr": "Obožavam filmove."
+        },
+        {
+          "es": "¿Te interesa la historia?",
+          "hr": "Zanima li te povijest?"
+        },
+        {
+          "es": "Me duele la cabeza.",
+          "hr": "Boli me glava."
+        },
+        {
+          "es": "Me duelen los pies.",
+          "hr": "Bole me stopala."
+        }
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Slažeš li se?",
+      "cabecera": [
+        "netko kaže",
+        "kod tebe isto",
+        "kod tebe drukčije"
+      ],
+      "filas": [
+        [
+          "Me gusta el té.",
+          "A mí **también**. (I meni.)",
+          "A mí **no**. (Meni ne.)"
+        ],
+        [
+          "No me gusta el té.",
+          "A mí **tampoco**. (Ni meni.)",
+          "A mí **sí**. (Meni da.)"
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Hrvatsko «volim» vuče na krivu rečenicu. ✗ Yo gusto el chocolate i ✗ Me gusto el chocolate → ✓ **Me gusta** el chocolate. ✗ Me gusta los gatos → ✓ Me **gustan** los gatos. Subjekt je ono što se sviđa, a ne ti: zato glagol nije *gusto* i zato u množini prelazi u *gustan*."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f14-01",
+      "tipo": "opcion",
+      "tema": "f14.gradnja",
+      "enunciado": "Kako se kaže «Sviđa mi se čokolada»?",
+      "opciones": [
+        "Yo gusto el chocolate.",
+        "Me gusta el chocolate.",
+        "Me gusto el chocolate."
+      ],
+      "correcta": 1,
+      "explicacion": "Gustar se gradi kao «sviđa mi se»: zamjenica *me* + *gusta*. Subjekt je čokolada, zato glagol nije u prvom licu (gusto)."
+    },
+    {
+      "id": "f14-02",
+      "tipo": "opcion",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "Me ___ los gatos.",
+      "opciones": [
+        "gusta",
+        "gusto",
+        "gustan"
+      ],
+      "correcta": 2,
+      "explicacion": "Glagol se slaže s onim što se sviđa. *Los gatos* je množina, pa ide *gustan*."
+    },
+    {
+      "id": "f14-03",
+      "tipo": "hueco",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "A mi hermana le ___ (gustar) bailar.",
+      "hr": "Moja sestra voli plesati.",
+      "respuestas": [
+        "gusta"
+      ],
+      "explicacion": "Iza gustar stoji infinitiv (bailar), a uz infinitiv uvijek ide jednina: gusta."
+    },
+    {
+      "id": "f14-04",
+      "tipo": "clasificar",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "*Me gusta…* ili *Me gustan…*? Razvrstaj.",
+      "columnas": [
+        "Me gusta…",
+        "Me gustan…"
+      ],
+      "items": [
+        {
+          "t": "el cine",
+          "c": 0
+        },
+        {
+          "t": "los perros",
+          "c": 1
+        },
+        {
+          "t": "bailar",
+          "c": 0
+        },
+        {
+          "t": "las películas",
+          "c": 1
+        },
+        {
+          "t": "la música",
+          "c": 0
+        },
+        {
+          "t": "leer",
+          "c": 0
+        },
+        {
+          "t": "los videojuegos",
+          "c": 1
+        },
+        {
+          "t": "el verano",
+          "c": 0
+        },
+        {
+          "t": "tus amigos",
+          "c": 1
+        },
+        {
+          "t": "la pizza",
+          "c": 0
+        },
+        {
+          "t": "los helados",
+          "c": 1
+        }
+      ],
+      "explicacion": "Jednina i infinitiv idu uz *gusta*: el cine, la música, el verano, la pizza, bailar, leer. Množina ide uz *gustan*: los perros, las películas, los videojuegos, los helados, tus amigos."
+    },
+    {
+      "id": "f14-05",
+      "tipo": "opcion",
+      "tema": "f14.zamjenica",
+      "enunciado": "A Javi ___ gusta el fútbol.",
+      "opciones": [
+        "le",
+        "se",
+        "les"
+      ],
+      "correcta": 0,
+      "explicacion": "Javi je jedna osoba, treće lice: *le*. *Les* je za više osoba (A Javi y a Carlos les gusta), a *se* je povratna zamjenica i uz gustar ne ide."
+    },
+    {
+      "id": "f14-06",
+      "tipo": "emparejar",
+      "tema": "f14.zamjenica",
+      "enunciado": "Spoji osobu s njezinom zamjenicom.",
+      "pares": [
+        {
+          "a": "a mí",
+          "b": "me"
+        },
+        {
+          "a": "a ti",
+          "b": "te"
+        },
+        {
+          "a": "a Carlos",
+          "b": "le"
+        },
+        {
+          "a": "a nosotros",
+          "b": "nos"
+        },
+        {
+          "a": "a vosotras",
+          "b": "os"
+        },
+        {
+          "a": "a mis padres",
+          "b": "les"
+        }
+      ],
+      "explicacion": "A mí me, a ti te, a él / a ella le, a nosotros nos, a vosotros os, a ellos les. Carlos je «él», a «mis padres» su «ellos»."
+    },
+    {
+      "id": "f14-07",
+      "tipo": "ordenar",
+      "tema": "f14.negacija",
+      "enunciado": "Složi rečenicu: «Ne sviđa mi se kava.» Jedna je riječ suvišna.",
+      "respuestas": [
+        "No me gusta el café.",
+        "El café no me gusta."
+      ],
+      "extra": [
+        "yo"
+      ],
+      "explicacion": "*No* stoji ispred zamjenice: No me gusta. Imenica ima član (el café), a «yo» je suvišan jer subjekt nije «ja» nego kava."
+    },
+    {
+      "id": "f14-08",
+      "tipo": "opcion",
+      "tema": "f14.clan",
+      "enunciado": "Me gusta ___.",
+      "opciones": [
+        "fútbol",
+        "al fútbol",
+        "el fútbol"
+      ],
+      "correcta": 2,
+      "explicacion": "Iza gustar imenica ne stoji bez člana: Me gusta el fútbol. *Al* fútbol ide uz jugar (juego al fútbol), ne uz gustar."
+    },
+    {
+      "id": "f14-13",
+      "tipo": "dictado",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Me gustan los perros grandes.",
+      "explicacion": "*Los perros* je množina, zato *gustan* – na kraju se čuje -n. I pridjev se slaže s imenicom: *perros grandes*."
+    },
+    {
+      "id": "f14-09",
+      "tipo": "opcion",
+      "tema": "f14.tambien",
+      "enunciado": "Složi se s prijateljem. – Me gusta mucho el cine. – ___",
+      "opciones": [
+        "Yo también.",
+        "A mí también.",
+        "A mí tampoco."
+      ],
+      "correcta": 1,
+      "explicacion": "Na potvrdnu rečenicu slažeš se s *también*. Budući da je gustar «sviđa se meni», kaže se *A mí* también, a ne «Yo también». *Tampoco* ide samo na niječnu rečenicu."
+    },
+    {
+      "id": "f14-10",
+      "tipo": "hueco",
+      "tema": "f14.tampoco",
+      "enunciado": "Složi se s prijateljem. – No me gustan los lunes. – A mí ___.",
+      "hr": "los lunes = ponedjeljci",
+      "respuestas": [
+        "tampoco"
+      ],
+      "explicacion": "Na niječnu rečenicu slažeš se s *tampoco* («ni meni»). *También* ide samo na potvrdnu rečenicu."
+    },
+    {
+      "id": "f14-11",
+      "tipo": "error",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Me gusta mucho los gatos de mi abuela.",
+      "mal": "gusta",
+      "respuestas": [
+        "gustan"
+      ],
+      "explicacion": "*Los gatos* je množina, pa glagol mora biti *gustan*: Me gustan mucho los gatos de mi abuela."
+    },
+    {
+      "id": "f14-12",
+      "tipo": "hueco",
+      "tema": "f14.doler",
+      "enunciado": "Me ___ (doler) la cabeza.",
+      "hr": "Boli me glava.",
+      "respuestas": [
+        "duele"
+      ],
+      "explicacion": "Doler se ponaša kao gustar i mijenja o → ue. *La cabeza* je jednina: me duele. Za množinu: Me duelen los pies."
+    },
+    {
+      "id": "f14-14",
+      "tipo": "opcion",
+      "tema": "f14.znacenje",
+      "enunciado": "Što znači «Nos gusta mucho tu casa.»?",
+      "opciones": [
+        "Jako nam se sviđa tvoja kuća.",
+        "Jako vam se sviđa naša kuća.",
+        "Tvojoj se kući jako sviđamo."
+      ],
+      "correcta": 0,
+      "explicacion": "*Nos* = nama, a subjekt je *tu casa* (tvoja kuća). Zato: «Jako nam se sviđa tvoja kuća.» Za «vama» bi stajalo *os*."
+    },
+    {
+      "id": "f14-15",
+      "tipo": "opcion",
+      "tema": "f14.si-no",
+      "enunciado": "Ne slaži se: tebi se kava sviđa. – No me gusta el café. – ___",
+      "opciones": [
+        "A mí también.",
+        "A mí no.",
+        "A mí sí."
+      ],
+      "correcta": 2,
+      "explicacion": "Kad se ne slažeš s niječnom rečenicom, kažeš *A mí sí* («meni da»). *También* ne može jer je rečenica niječna, a *A mí no* ide na potvrdnu rečenicu, kad se tebi nešto ne sviđa."
+    },
+    {
+      "id": "f14-16",
+      "tipo": "transformar",
+      "tema": "f14.gusta-gustan",
+      "enunciado": "Sad ti se sviđa više knjiga. Prebaci imenicu u množinu.",
+      "frase": "Me gusta el libro.",
+      "respuestas": [
+        "Me gustan los libros.",
+        "A mí me gustan los libros."
+      ],
+      "explicacion": "Kad imenica prijeđe u množinu (el libro → los libros), mijenja se i glagol: gusta → gustan. Zamjenica *me* ostaje ista."
+    }
+  ]
+}

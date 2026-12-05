@@ -1,0 +1,395 @@
+{
+  "id": "f16",
+  "num": 16,
+  "titulo": "Pitanja i negacija",
+  "resumen": "¿Dónde vives? No hablo inglés. Kako pitati i nijekati",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Upitne riječi u španjolskom **sve imaju naglasni znak**: *qué, dónde, cómo*… A pitanje se piše s dva upitnika: obrnutim **¿** na početku i običnim **?** na kraju."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Upitne riječi",
+      "cabecera": [
+        "riječ",
+        "znači",
+        "primjer"
+      ],
+      "filas": [
+        [
+          "qué",
+          "što; koji",
+          "¿Qué estudias?"
+        ],
+        [
+          "quién, quiénes",
+          "tko",
+          "¿Quién es tu profesor?"
+        ],
+        [
+          "dónde",
+          "gdje",
+          "¿Dónde vives?"
+        ],
+        [
+          "adónde",
+          "kamo",
+          "¿Adónde vas?"
+        ],
+        [
+          "de dónde",
+          "odakle",
+          "¿De dónde eres?"
+        ],
+        [
+          "cuándo",
+          "kada",
+          "¿Cuándo es tu cumpleaños?"
+        ],
+        [
+          "cómo",
+          "kako",
+          "¿Cómo te llamas?"
+        ],
+        [
+          "cuánto, -a, -os, -as",
+          "koliko",
+          "¿Cuántos años tienes?"
+        ],
+        [
+          "cuál, cuáles",
+          "koji, koja",
+          "¿Cuál es tu color favorito?"
+        ],
+        [
+          "por qué",
+          "zašto",
+          "¿Por qué estudias español?"
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "p",
+      "texto": "Za pitanje na koje se odgovara s da ili ne **nema posebne riječi** kao što je naše «li» ili «je li». Rečenica ostaje ista, mijenja se samo intonacija i dolaze upitnici: *Hablas español.* → *¿Hablas español?*"
+    },
+    {
+      "tipo": "p",
+      "texto": "Iza upitne riječi glagol dolazi **ispred subjekta**: *¿Dónde vive Javi?* Ako pitanje ima prijedlog, on stoji **ispred upitne riječi**, kao i u hrvatskom: *¿De dónde eres?* (Odakle si?), *¿Con quién vives?* (S kim živiš?)."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Pitanja",
+      "items": [
+        {
+          "es": "¿Hablas español?",
+          "hr": "Govoriš li španjolski?"
+        },
+        {
+          "es": "¿Tienes hermanos?",
+          "hr": "Imaš li braće ili sestara?"
+        },
+        {
+          "es": "¿Dónde vive Javi?",
+          "hr": "Gdje živi Javi?"
+        },
+        {
+          "es": "¿Con quién vives?",
+          "hr": "S kim živiš?"
+        },
+        {
+          "es": "¿A qué hora empieza la clase?",
+          "hr": "U koliko sati počinje nastava?"
+        }
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Cuánto se slaže s imenicom",
+      "filas": [
+        [
+          "cuánt[o]",
+          "m. r. jednina",
+          "¿Cuánto tiempo tienes?"
+        ],
+        [
+          "cuánt[a]",
+          "ž. r. jednina",
+          "¿Cuánta leche hay?"
+        ],
+        [
+          "cuánt[os]",
+          "m. r. množina",
+          "¿Cuántos hermanos tienes?"
+        ],
+        [
+          "cuánt[as]",
+          "ž. r. množina",
+          "¿Cuántas horas duermes?"
+        ]
+      ],
+      "voz": 2
+    },
+    {
+      "tipo": "aviso",
+      "icono": "💡",
+      "titulo": "Por qué ili porque?",
+      "texto": "U pitanju: **por qué** (zašto) – dvije riječi, s naglasnim znakom. U odgovoru: **porque** (jer, zato što) – jedna riječ, bez znaka. *¿Por qué estudias español? – Porque me gusta.*"
+    },
+    {
+      "tipo": "p",
+      "texto": "**Negacija** je jednostavna: *no* stoji **odmah ispred glagola**. Ako je ispred glagola zamjenica (povratni glagoli, *gustar*), *no* ide ispred zamjenice: *No me levanto tarde*, *No me gusta*."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Negacija",
+      "items": [
+        {
+          "es": "No hablo inglés.",
+          "hr": "Ne govorim engleski."
+        },
+        {
+          "es": "Mi hermano no come carne.",
+          "hr": "Moj brat ne jede meso."
+        },
+        {
+          "es": "No me levanto tarde.",
+          "hr": "Ne ustajem kasno."
+        },
+        {
+          "es": "No me gusta el café.",
+          "hr": "Ne sviđa mi se kava."
+        },
+        {
+          "es": "No tengo hermanos.",
+          "hr": "Nemam braće ni sestara."
+        },
+        {
+          "es": "No, no soy español.",
+          "hr": "Ne, nisam Španjolac."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "U hrvatskom se «ne» često stopi s glagolom: **ni**sam, **ne**mam, **ne**ću. U španjolskom je *no* uvijek zasebna riječ ispred glagola: *no soy, no tengo, no quiero*. Zato u odgovoru često stoje dva *no*: *¿Eres español? – No, no soy español.* Prvo znači «ne», drugo niječe glagol. I ne zaboravi naglasni znak na upitnoj riječi: u pitanju se piše *dónde*, ne «donde»."
+    },
+    {
+      "tipo": "p",
+      "texto": "Riječi *nada* (ništa), *nadie* (nitko) i *nunca* (nikad) također niječu i često stoje zajedno s *no* – to dolazi u jedinici 6."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f16-01",
+      "tipo": "opcion",
+      "tema": "f16.upitne",
+      "enunciado": "¿___ vives? – En Zagreb.",
+      "opciones": [
+        "Dónde",
+        "Cuándo",
+        "Quién"
+      ],
+      "correcta": 0,
+      "explicacion": "Odgovor je mjesto (en Zagreb), pa pitaš *dónde* – gdje. *Cuándo* pita za vrijeme, a *quién* za osobu."
+    },
+    {
+      "id": "f16-02",
+      "tipo": "opcion",
+      "tema": "f16.upitne",
+      "enunciado": "¿___ te llamas? – Me llamo Isabel.",
+      "opciones": [
+        "Qué",
+        "Quién",
+        "Cómo"
+      ],
+      "correcta": 2,
+      "explicacion": "Španjolski pita «kako se zoveš», isto kao hrvatski: ¿Cómo te llamas? *Qué* (što) i *quién* (tko) ovdje ne idu."
+    },
+    {
+      "id": "f16-03",
+      "tipo": "emparejar",
+      "tema": "f16.pitanje-odgovor",
+      "enunciado": "Spoji pitanje s odgovorom.",
+      "pares": [
+        {
+          "a": "¿Dónde vives?",
+          "b": "En Zagreb."
+        },
+        {
+          "a": "¿De dónde eres?",
+          "b": "De Croacia."
+        },
+        {
+          "a": "¿Cuántos años tienes?",
+          "b": "Quince."
+        },
+        {
+          "a": "¿Cuándo es tu cumpleaños?",
+          "b": "En mayo."
+        },
+        {
+          "a": "¿Por qué estudias español?",
+          "b": "Porque me gusta."
+        },
+        {
+          "a": "¿Cómo estás?",
+          "b": "Muy bien, gracias."
+        }
+      ],
+      "explicacion": "Upitna riječ određuje odgovor: dónde → mjesto, de dónde → podrijetlo, cuántos → broj, cuándo → vrijeme, por qué → porque…, cómo → kako."
+    },
+    {
+      "id": "f16-04",
+      "tipo": "opcion",
+      "tema": "f16.cuanto",
+      "enunciado": "¿___ hermanas tienes? – Dos.",
+      "opciones": [
+        "Cuántos",
+        "Cuántas",
+        "Cuánto"
+      ],
+      "correcta": 1,
+      "explicacion": "*Cuánto* se slaže s imenicom u rodu i broju. *Hermanas* je ženski rod, množina: cuántas hermanas."
+    },
+    {
+      "id": "f16-05",
+      "tipo": "vf",
+      "tema": "f16.da-ne",
+      "enunciado": "Za pitanje «Govoriš li španjolski?» u španjolskom treba posebna riječ, kao naše «li».",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. Da/ne pitanje je ista rečenica s upitnom intonacijom i upitnicima: Hablas español. → ¿Hablas español?"
+    },
+    {
+      "id": "f16-06",
+      "tipo": "opcion",
+      "tema": "f16.negacija",
+      "enunciado": "Koja je rečenica točna?",
+      "opciones": [
+        "Yo no hablo inglés.",
+        "Yo hablo no inglés.",
+        "No yo hablo inglés."
+      ],
+      "correcta": 0,
+      "explicacion": "*No* stoji odmah ispred glagola, dakle iza subjekta: Yo no hablo inglés. Između *no* i glagola ne može stajati «yo»."
+    },
+    {
+      "id": "f16-07",
+      "tipo": "ordenar",
+      "tema": "f16.prijedlog",
+      "enunciado": "Složi pitanje: «S kim ideš u kino?»",
+      "respuestas": [
+        "¿Con quién vas al cine?"
+      ],
+      "explicacion": "Prijedlog stoji ispred upitne riječi, kao u hrvatskom: con quién = s kim. Zatim dolazi glagol: vas."
+    },
+    {
+      "id": "f16-08",
+      "tipo": "transformar",
+      "tema": "f16.negacija",
+      "enunciado": "Napiši niječnu rečenicu.",
+      "frase": "Mi hermano come carne.",
+      "respuestas": [
+        "Mi hermano no come carne."
+      ],
+      "explicacion": "*No* dolazi odmah ispred glagola: no come. Subjekt (mi hermano) ostaje ispred."
+    },
+    {
+      "id": "f16-13",
+      "tipo": "dictado",
+      "tema": "f16.prijedlog",
+      "enunciado": "Poslušaj i zapiši pitanje.",
+      "audio": "¿De dónde es tu profesora?",
+      "explicacion": "De dónde = odakle. Prijedlog *de* stoji ispred upitne riječi, a *dónde* ima naglasni znak. Pitanje počinje znakom ¿."
+    },
+    {
+      "id": "f16-09",
+      "tipo": "opcion",
+      "tema": "f16.porque",
+      "enunciado": "No voy al cine ___ estoy cansada.",
+      "opciones": [
+        "por qué",
+        "por que",
+        "porque"
+      ],
+      "correcta": 2,
+      "explicacion": "Ovdje se ne pita nego objašnjava: *porque* = jer, zato što – jedna riječ, bez naglasnog znaka. *Por qué* (dvije riječi, sa znakom) stoji samo u pitanju."
+    },
+    {
+      "id": "f16-10",
+      "tipo": "hueco",
+      "tema": "f16.porque",
+      "enunciado": "¿___ no vienes al cine? – Porque estoy enferma.",
+      "respuestas": [
+        "Por qué"
+      ],
+      "estricto": true,
+      "explicacion": "U pitanju «zašto» pišu se dvije riječi i naglasni znak: *por qué*. U odgovoru je *porque* – jedna riječ, bez znaka."
+    },
+    {
+      "id": "f16-11",
+      "tipo": "error",
+      "tema": "f16.naglasak",
+      "enunciado": "Jednoj riječi nedostaje naglasni znak. Dodirni je i napiši ispravno.",
+      "frase": "¿Donde vive tu amigo Carlos?",
+      "mal": "Donde",
+      "respuestas": [
+        "Dónde"
+      ],
+      "estricto": true,
+      "explicacion": "Upitne riječi uvijek imaju naglasni znak: *dónde*. Ostale riječi u ovoj rečenici pišu se bez znaka."
+    },
+    {
+      "id": "f16-12",
+      "tipo": "opcion",
+      "tema": "f16.negacija-zamjenica",
+      "enunciado": "A Carlos ___ el pescado.",
+      "hr": "Carlosu se ne sviđa riba.",
+      "opciones": [
+        "le no gusta",
+        "no le gusta",
+        "le gusta no"
+      ],
+      "correcta": 1,
+      "explicacion": "Kad je ispred glagola zamjenica, *no* ide ispred nje: no le gusta. Između zamjenice i glagola ne smije stajati ništa."
+    },
+    {
+      "id": "f16-14",
+      "tipo": "ordenar",
+      "tema": "f16.dva-no",
+      "enunciado": "Složi odgovor: «Ne, nisam Španjolka.»",
+      "respuestas": [
+        "No, no soy española."
+      ],
+      "explicacion": "Prvo *no* znači «ne», a drugo niječe glagol: no soy = nisam. U španjolskom se *no* ne stapa s glagolom kao u hrvatskom «nisam»."
+    },
+    {
+      "id": "f16-15",
+      "tipo": "hueco",
+      "tema": "f16.cuanto",
+      "enunciado": "¿___ años tienes? – Tengo quince.",
+      "respuestas": [
+        "Cuántos"
+      ],
+      "estricto": true,
+      "explicacion": "*Años* je muški rod, množina: cuántos. Kao svaka upitna riječ, ima naglasni znak – ovdje na á."
+    },
+    {
+      "id": "f16-16",
+      "tipo": "transformar",
+      "tema": "f16.negacija-zamjenica",
+      "enunciado": "Napiši niječnu rečenicu.",
+      "frase": "Me levanto temprano.",
+      "hr": "Ustajem rano.",
+      "respuestas": [
+        "No me levanto temprano.",
+        "Yo no me levanto temprano."
+      ],
+      "explicacion": "Kod povratnih glagola *no* stoji ispred zamjenice: no me levanto. Zamjenica i glagol ostaju zajedno."
+    }
+  ]
+}

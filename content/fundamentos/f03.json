@@ -1,0 +1,446 @@
+{
+  "id": "f03",
+  "num": 3,
+  "titulo": "Rod, broj i član",
+  "resumen": "el libro, la casa – i zašto je mlijeko «la leche»",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "U hrvatskom kažemo samo «knjiga». U španjolskom imenica najčešće ima ispred sebe malu riječ – **član**: *el libro*, *una casa*. Član pokazuje **rod** (muški ili ženski – srednjeg roda nema) i **broj** (jednina ili množina)."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Određeni član",
+      "cabecera": [
+        "broj",
+        "muški rod",
+        "ženski rod"
+      ],
+      "filas": [
+        [
+          "jednina",
+          "[el] libro",
+          "[la] casa"
+        ],
+        [
+          "množina",
+          "[los] libros",
+          "[las] casas"
+        ]
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Neodređeni član",
+      "cabecera": [
+        "broj",
+        "muški rod",
+        "ženski rod"
+      ],
+      "filas": [
+        [
+          "jednina",
+          "[un] libro",
+          "[una] casa"
+        ],
+        [
+          "množina",
+          "[unos] libros",
+          "[unas] casas"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**Određeni član** (*el, la, los, las*) stoji uz nešto poznato ili već spomenuto – «ta knjiga, zna se koja». **Neodređeni član** (*un, una*) stoji uz nešto što spominješ prvi put – «jedna, neka knjiga». *Unos* i *unas* znače «neki, nekoliko»."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Kad koji?",
+      "items": [
+        {
+          "es": "Tengo un perro. El perro es pequeño.",
+          "hr": "Imam (jednog) psa. (Taj) pas je malen."
+        },
+        {
+          "es": "En la mesa hay un libro.",
+          "hr": "Na stolu je (neka) knjiga."
+        },
+        {
+          "es": "El libro es de Javi.",
+          "hr": "(Ta) knjiga je Javijeva."
+        },
+        {
+          "es": "Tengo unos libros de Carlos.",
+          "hr": "Imam nekoliko Carlosovih knjiga."
+        }
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Rod se najčešće vidi iz završetka: imenice na **-o** obično su muškog roda (*el libro, el chico*), a imenice na **-a** ženskog (*la casa, la chica*). Ženskog su roda i imenice na **-ción**, **-sión** i **-dad**: *la canción* (pjesma), *la televisión*, *la ciudad* (grad)."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Česte iznimke",
+      "items": [
+        {
+          "es": "el día",
+          "hr": "dan"
+        },
+        {
+          "es": "el problema",
+          "hr": "problem"
+        },
+        {
+          "es": "el mapa",
+          "hr": "karta, zemljovid"
+        },
+        {
+          "es": "el idioma",
+          "hr": "jezik"
+        },
+        {
+          "es": "la mano",
+          "hr": "ruka"
+        },
+        {
+          "es": "la foto",
+          "hr": "fotografija"
+        },
+        {
+          "es": "la moto",
+          "hr": "motocikl"
+        },
+        {
+          "es": "la radio",
+          "hr": "radio"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Rod se često **ne poklapa** s hrvatskim: *el libro* je muškog roda (a «knjiga» ženskog), *la mesa* ženskog (a «stol» muškog), *la leche* ženskog (a «mlijeko» srednjeg). Zato svaku novu imenicu uči **zajedno s članom**: ne «leche», nego «la leche»."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Množina",
+      "cabecera": [
+        "riječ završava na",
+        "dodaj",
+        "primjer"
+      ],
+      "filas": [
+        [
+          "samoglasnik",
+          "-s",
+          "libro → libro[s]"
+        ],
+        [
+          "suglasnik",
+          "-es",
+          "ciudad → ciudad[es]"
+        ],
+        [
+          "-z",
+          "z → c, pa -es",
+          "lápiz → lápi[ces]"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "U množinu ide i član: *el libro* → *los libros*, *la casa* → *las casas*, *el profesor* → *los profesores*."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔗",
+      "titulo": "Stapanje: al i del",
+      "texto": "Prijedlozi *a* i *de* stapaju se s članom *el* u jednu riječ: a + el = **al**, de + el = **del**. *Voy al cine.* (Idem u kino.) *Es el libro del profesor.* (To je profesorova knjiga.) S ostalim članovima stapanja nema: *a la playa* (na plažu), *de la profesora*, *de los chicos*."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f03-01",
+      "tipo": "clasificar",
+      "tema": "f03.rod",
+      "enunciado": "Razvrstaj imenice: ide li uz njih *el* ili *la*?",
+      "columnas": [
+        "el",
+        "la"
+      ],
+      "items": [
+        {
+          "t": "libro",
+          "c": 0
+        },
+        {
+          "t": "casa",
+          "c": 1
+        },
+        {
+          "t": "chico",
+          "c": 0
+        },
+        {
+          "t": "mesa",
+          "c": 1
+        },
+        {
+          "t": "perro",
+          "c": 0
+        },
+        {
+          "t": "chica",
+          "c": 1
+        },
+        {
+          "t": "amigo",
+          "c": 0
+        },
+        {
+          "t": "hermana",
+          "c": 1
+        }
+      ],
+      "explicacion": "Imenice na -o najčešće su muškog roda (el libro, el chico, el perro, el amigo), a imenice na -a ženskog (la casa, la mesa, la chica, la hermana)."
+    },
+    {
+      "id": "f03-02",
+      "tipo": "opcion",
+      "tema": "f03.clan-odredeni",
+      "enunciado": "Dodaj određeni član: ___ casa",
+      "opciones": [
+        "el",
+        "la",
+        "las"
+      ],
+      "correcta": 1,
+      "explicacion": "Casa završava na -a, ženskog je roda i u jednini: la casa. «Las» je množina (las casas), a «el» ide uz muški rod."
+    },
+    {
+      "id": "f03-03",
+      "tipo": "hueco",
+      "tema": "f03.clan-neodredeni",
+      "enunciado": "Dodaj neodređeni član: ___ mochila",
+      "hr": "ruksak",
+      "respuestas": [
+        "una"
+      ],
+      "explicacion": "Mochila završava na -a i ženskog je roda, pa je neodređeni član una: una mochila = jedan, neki ruksak. «Un» ide uz muški rod: un libro."
+    },
+    {
+      "id": "f03-04",
+      "tipo": "opcion",
+      "tema": "f03.iznimke",
+      "enunciado": "Dodaj određeni član: ___ problema",
+      "opciones": [
+        "la",
+        "los",
+        "el"
+      ],
+      "correcta": 2,
+      "explicacion": "Problema završava na -a, ali je muškog roda: el problema. Isto vrijedi za el día, el mapa i el idioma. «La problema» je jedna od najčešćih grešaka."
+    },
+    {
+      "id": "f03-05",
+      "tipo": "hueco",
+      "tema": "f03.mnozina",
+      "enunciado": "Napiši množinu: el profesor → los ___",
+      "respuestas": [
+        "profesores"
+      ],
+      "explicacion": "Profesor završava na suglasnik, pa množina dobiva -es: profesores. Samo -s dobivaju riječi koje završavaju na samoglasnik: libro → libros."
+    },
+    {
+      "id": "f03-06",
+      "tipo": "opcion",
+      "tema": "f03.odredeni-neodredeni",
+      "enunciado": "Tengo ___ perro. El perro es pequeño y blanco.",
+      "hr": "Imam psa. Pas je malen i bijel.",
+      "opciones": [
+        "el",
+        "un",
+        "una"
+      ],
+      "correcta": 1,
+      "explicacion": "Psa spominješ prvi put, pa ide neodređeni član: un perro. U drugoj rečenici već se zna o kojem je psu riječ, zato ondje stoji el perro."
+    },
+    {
+      "id": "f03-07",
+      "tipo": "clasificar",
+      "tema": "f03.iznimke",
+      "enunciado": "*El* ili *la*? Pazi, ovdje su i iznimke.",
+      "columnas": [
+        "el",
+        "la"
+      ],
+      "items": [
+        {
+          "t": "día",
+          "c": 0
+        },
+        {
+          "t": "mano",
+          "c": 1
+        },
+        {
+          "t": "mapa",
+          "c": 0
+        },
+        {
+          "t": "foto",
+          "c": 1
+        },
+        {
+          "t": "problema",
+          "c": 0
+        },
+        {
+          "t": "ciudad",
+          "c": 1
+        },
+        {
+          "t": "idioma",
+          "c": 0
+        },
+        {
+          "t": "canción",
+          "c": 1
+        },
+        {
+          "t": "moto",
+          "c": 1
+        },
+        {
+          "t": "televisión",
+          "c": 1
+        }
+      ],
+      "explicacion": "Muškog su roda, iako završavaju na -a: el día, el mapa, el problema, el idioma. Ženskog su roda, iako završavaju na -o: la mano, la foto, la moto. Imenice na -dad, -ción i -sión uvijek su ženskog roda: la ciudad, la canción, la televisión."
+    },
+    {
+      "id": "f03-08",
+      "tipo": "hueco",
+      "tema": "f03.al-del",
+      "enunciado": "Dopuni stopljenim oblikom (a + el): Voy ___ cine.",
+      "hr": "Idem u kino.",
+      "respuestas": [
+        "al"
+      ],
+      "explicacion": "A + el uvijek se stapa u al: Voy al cine. «A el cine» se ne piše i ne govori."
+    },
+    {
+      "id": "f03-09",
+      "tipo": "opcion",
+      "tema": "f03.al-del",
+      "enunciado": "Es el libro ___ profesora.",
+      "hr": "To je profesoričina knjiga.",
+      "opciones": [
+        "del",
+        "de la",
+        "de el"
+      ],
+      "correcta": 1,
+      "explicacion": "Profesora je ženskog roda, pa je član la, a de + la se ne stapa: de la profesora. Del nastaje samo od de + el: el libro del profesor."
+    },
+    {
+      "id": "f03-10",
+      "tipo": "dictado",
+      "tema": "f03.al-del",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "El libro es del profesor.",
+      "explicacion": "Del je stopljeno de + el i piše se kao jedna riječ: del profesor = profesorov. Ispred imenice libro stoji određeni član el."
+    },
+    {
+      "id": "f03-11",
+      "tipo": "opcion",
+      "tema": "f03.mnozina",
+      "enunciado": "Množina od «el lápiz» (olovka) je:",
+      "opciones": [
+        "los lápices",
+        "los lápizes",
+        "los lápizs"
+      ],
+      "correcta": 0,
+      "explicacion": "Lápiz završava na suglasnik, pa dobiva -es, a slovo z ispred e prelazi u c: lápices. I član ide u množinu: el → los."
+    },
+    {
+      "id": "f03-12",
+      "tipo": "error",
+      "tema": "f03.rod-hrvatski",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "El leche está en la mesa.",
+      "hr": "Mlijeko je na stolu.",
+      "mal": "El",
+      "respuestas": [
+        "La"
+      ],
+      "explicacion": "Leche je u španjolskom ženskog roda: la leche, iako je «mlijeko» u hrvatskom srednjeg roda. Rod se ne može pogoditi prema hrvatskom, zato se imenica uči zajedno s članom."
+    },
+    {
+      "id": "f03-13",
+      "tipo": "emparejar",
+      "tema": "f03.rod-hrvatski",
+      "enunciado": "Spoji imenicu s prijevodom i pogledaj član: rod nije isti kao u hrvatskom.",
+      "pares": [
+        {
+          "a": "la leche",
+          "b": "mlijeko"
+        },
+        {
+          "a": "el libro",
+          "b": "knjiga"
+        },
+        {
+          "a": "la mesa",
+          "b": "stol"
+        },
+        {
+          "a": "la ciudad",
+          "b": "grad"
+        },
+        {
+          "a": "el año",
+          "b": "godina"
+        }
+      ],
+      "explicacion": "Ni u jednom paru rod se ne poklapa: la leche (ž.) – mlijeko (s.), el libro (m.) – knjiga (ž.), la mesa (ž.) – stol (m.), la ciudad (ž.) – grad (m.), el año (m.) – godina (ž.). Zato riječi pamti zajedno s članom."
+    },
+    {
+      "id": "f03-14",
+      "tipo": "transformar",
+      "tema": "f03.mnozina",
+      "enunciado": "Prebaci u množinu, zajedno s članom.",
+      "frase": "la ciudad",
+      "respuestas": [
+        "las ciudades"
+      ],
+      "explicacion": "Ciudad završava na suglasnik, pa dobiva -es: ciudades. Član la u množini glasi las: las ciudades."
+    },
+    {
+      "id": "f03-15",
+      "tipo": "vf",
+      "tema": "f03.rod-hrvatski",
+      "enunciado": "Španjolska imenica uvijek je istog roda kao njezin hrvatski prijevod.",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. El libro je muškog roda, a «knjiga» ženskog; la leche je ženskog roda, a «mlijeko» srednjeg. Španjolske imenice uz to uopće nemaju srednji rod."
+    },
+    {
+      "id": "f03-16",
+      "tipo": "ordenar",
+      "tema": "f03.al-del",
+      "enunciado": "Složi rečenicu: «Imam profesorovu knjigu.» Jedna je riječ suvišna.",
+      "respuestas": [
+        "Tengo el libro del profesor."
+      ],
+      "extra": [
+        "de"
+      ],
+      "explicacion": "De + el stapa se u del: el libro del profesor. Riječ «de» zato ostaje neiskorištena – «de el» se ne koristi."
+    }
+  ]
+}

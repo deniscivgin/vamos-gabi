@@ -1,0 +1,436 @@
+{
+  "id": "f11",
+  "num": 11,
+  "titulo": "Nepravilni glagoli 3: ser, estar, ir, tener…",
+  "resumen": "soy, estoy, voy, tengo – šest glagola koje stalno trebaš",
+  "minutos": 7,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Šest vrlo čestih španjolskih glagola nepravilno je u većini oblika: **ser** i **estar** (oba znače «biti» – razliku učiš u lekciji 13), **ir** (ići), **tener** (imati), **venir** (doći) i **decir** (reći). Prva tri uče se napamet, a druga tri slažeš od onoga što već znaš."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "sve nepravilno",
+      "verbo": "ser",
+      "hr": "biti",
+      "formas": [
+        "soy",
+        "eres",
+        "es",
+        "somos",
+        "sois",
+        "son"
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "-oy + naglasni znak",
+      "verbo": "estar",
+      "hr": "biti, nalaziti se",
+      "formas": [
+        "est[oy]",
+        "est[á]s",
+        "est[á]",
+        "estamos",
+        "estáis",
+        "est[á]n"
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "kao «dar», s v-",
+      "verbo": "ir",
+      "hr": "ići",
+      "formas": [
+        "v[oy]",
+        "vas",
+        "va",
+        "vamos",
+        "vais",
+        "van"
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔗",
+      "titulo": "Četiri glagola na -oy",
+      "texto": "U obliku «yo» na **-oy** završavaju *soy*, *estoy*, *voy* i *doy* (iz prošle lekcije). *Ir* se spreže kao *dar*, samo s v- na početku: voy, vas, va, vamos, vais, van. *Vais* i *sois* nemaju naglasni znak jer imaju samo jedan slog."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "-go + e → ie",
+      "verbo": "tener",
+      "hr": "imati",
+      "formas": [
+        "ten[go]",
+        "t[ie]nes",
+        "t[ie]ne",
+        "tenemos",
+        "tenéis",
+        "t[ie]nen"
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "venir (doći) i decir (reći)",
+      "cabecera": [
+        "lice",
+        "venir",
+        "decir"
+      ],
+      "filas": [
+        [
+          "yo",
+          "ven[go]",
+          "d[igo]"
+        ],
+        [
+          "tú",
+          "v[ie]nes",
+          "d[i]ces"
+        ],
+        [
+          "él, ella",
+          "v[ie]ne",
+          "d[i]ce"
+        ],
+        [
+          "nosotros",
+          "venimos",
+          "decimos"
+        ],
+        [
+          "vosotros",
+          "venís",
+          "decís"
+        ],
+        [
+          "ellos",
+          "v[ie]nen",
+          "d[i]cen"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Ova tri glagola slažeš od poznatih dijelova: **tener** i **venir** imaju «-go» u «yo» (tengo, vengo) i e → ie u ostatku čizme (tienes, viene, vienen). **Decir** ima *digo* i e → i (dices, dice, dicen). U «nosotros» i «vosotros» sve je pravilno: tenemos, venís, decimos."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "Čemu služe",
+      "items": [
+        {
+          "es": "Soy de Zagreb.",
+          "hr": "Ja sam iz Zagreba. (ser de = biti iz)"
+        },
+        {
+          "es": "Estoy en casa.",
+          "hr": "Kod kuće sam. (estar en = biti negdje)"
+        },
+        {
+          "es": "Voy a clase a las ocho.",
+          "hr": "Idem na nastavu u osam. (ir a = ići u, na)"
+        },
+        {
+          "es": "Vengo de la biblioteca.",
+          "hr": "Dolazim iz knjižnice. (venir de = dolaziti iz)"
+        },
+        {
+          "es": "¿Qué dices?",
+          "hr": "Što kažeš? (decir = reći, kazati)"
+        },
+        {
+          "es": "Tengo un hermano y una hermana.",
+          "hr": "Imam brata i sestru. (tener = imati)"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🎂",
+      "titulo": "Godine se «imaju»",
+      "texto": "Kao i u hrvatskom, u španjolskom se godine **imaju**: *Tengo quince años* = Imam petnaest godina. Ne prevodi iz engleskog (*I am fifteen*): *Soy quince años* je greška. Pitanje glasi: *¿Cuántos años tienes?*"
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Kod glagola *estar* naglasni znak mijenja riječ: *está* znači «(on, ona) je», a *esta* «ova». Znak imaju *estás, está, estáis, están*. I ne slaži ove glagole po pravilu: *yo teno*, *tú tenes* i *ellos venen* ne postoje – točno je *tengo*, *tienes*, *vienen*."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f11-01",
+      "tipo": "opcion",
+      "tema": "f11.ser",
+      "enunciado": "Yo ___ (ser) de Zagreb.",
+      "opciones": [
+        "es",
+        "sero",
+        "soy"
+      ],
+      "correcta": 2,
+      "explicacion": "Ser je potpuno nepravilan: soy, eres, es, somos, sois, son. Za «yo» je soy. «Es» je treće lice (él, ella), a «sero» ne postoji."
+    },
+    {
+      "id": "f11-02",
+      "tipo": "hueco",
+      "tema": "f11.tener",
+      "enunciado": "Yo ___ (tener) quince años.",
+      "respuestas": [
+        "tengo"
+      ],
+      "explicacion": "Tener u obliku «yo» ima -go: tengo. Godine se u španjolskom «imaju», kao i u hrvatskom: Tengo quince años = Imam petnaest godina."
+    },
+    {
+      "id": "f11-03",
+      "tipo": "hueco",
+      "tema": "f11.estar",
+      "enunciado": "Mi hermano ___ (estar) en casa.",
+      "respuestas": [
+        "está"
+      ],
+      "explicacion": "«Mi hermano» je treće lice jednine (él): está. Piše se s naglasnim znakom – bez njega je to druga riječ (esta = ova)."
+    },
+    {
+      "id": "f11-04",
+      "tipo": "emparejar",
+      "tema": "f11.infinitivo",
+      "enunciado": "Spoji oblik za «yo» s njegovim infinitivom.",
+      "pares": [
+        {
+          "a": "soy",
+          "b": "ser"
+        },
+        {
+          "a": "estoy",
+          "b": "estar"
+        },
+        {
+          "a": "voy",
+          "b": "ir"
+        },
+        {
+          "a": "tengo",
+          "b": "tener"
+        },
+        {
+          "a": "vengo",
+          "b": "venir"
+        },
+        {
+          "a": "digo",
+          "b": "decir"
+        }
+      ],
+      "explicacion": "Soy, estoy i voy završavaju na -oy; tengo, vengo i digo na -go. Najteže je prepoznati voy: uopće ne sliči infinitivu ir."
+    },
+    {
+      "id": "f11-05",
+      "tipo": "hueco",
+      "tema": "f11.ir",
+      "enunciado": "Nosotros ___ (ir) al cine los sábados.",
+      "hr": "Subotom idemo u kino.",
+      "respuestas": [
+        "vamos"
+      ],
+      "explicacion": "Ir se spreže kao da mu osnova počinje na v-: voy, vas, va, vamos, vais, van. Za «nosotros» je vamos."
+    },
+    {
+      "id": "f11-06",
+      "tipo": "conjugar",
+      "tema": "f11.ser",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "ser",
+      "hr": "biti",
+      "formas": [
+        "soy",
+        "eres",
+        "es",
+        "somos",
+        "sois",
+        "son"
+      ],
+      "explicacion": "Ser nema pravila, uči se napamet: soy, eres, es, somos, sois, son. Sois se piše bez naglasnog znaka jer ima jedan slog."
+    },
+    {
+      "id": "f11-07",
+      "tipo": "hueco",
+      "tema": "f11.venir",
+      "enunciado": "¿De dónde ___ (venir) tú?",
+      "hr": "Odakle dolaziš?",
+      "respuestas": [
+        "vienes"
+      ],
+      "explicacion": "Venir u čizmi mijenja e → ie: vienes, viene, vienen. Samo «yo» ima -go (vengo), a venimos i venís su pravilni."
+    },
+    {
+      "id": "f11-08",
+      "tipo": "error",
+      "tema": "f11.tener",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Mis padres tenen un coche nuevo.",
+      "mal": "tenen",
+      "respuestas": [
+        "tienen"
+      ],
+      "explicacion": "Tener mijenja e → ie u čizmi, pa i u trećem licu množine: tienen. Oblik «tenen» ne postoji; bez promjene su samo tenemos i tenéis."
+    },
+    {
+      "id": "f11-09",
+      "tipo": "conjugar",
+      "tema": "f11.ir",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "ir",
+      "hr": "ići",
+      "formas": [
+        "voy",
+        "vas",
+        "va",
+        "vamos",
+        "vais",
+        "van"
+      ],
+      "explicacion": "Ir se spreže kao dar, samo s v-: voy, vas, va, vamos, vais, van. Vais se piše bez naglasnog znaka jer ima jedan slog."
+    },
+    {
+      "id": "f11-10",
+      "tipo": "dictado",
+      "tema": "f11.estar",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Mis amigos están en el parque.",
+      "explicacion": "Están je treće lice množine glagola estar. Naglasak je na zadnjem slogu, a riječ završava na -n, pa se piše s naglasnim znakom: están."
+    },
+    {
+      "id": "f11-11",
+      "tipo": "hueco",
+      "tema": "f11.decir",
+      "enunciado": "Mi madre ___ (decir) que no.",
+      "hr": "Mama kaže da ne.",
+      "respuestas": [
+        "dice"
+      ],
+      "explicacion": "Decir mijenja e → i u čizmi: dices, dice, dicen. «Mi madre» je treće lice jednine: dice. Samo «yo» glasi digo."
+    },
+    {
+      "id": "f11-12",
+      "tipo": "clasificar",
+      "tema": "f11.infinitivo",
+      "enunciado": "Kojem glagolu pripada oblik? Razvrstaj.",
+      "columnas": [
+        "ser",
+        "estar",
+        "ir",
+        "tener"
+      ],
+      "items": [
+        {
+          "t": "somos",
+          "c": 0
+        },
+        {
+          "t": "estáis",
+          "c": 1
+        },
+        {
+          "t": "vais",
+          "c": 2
+        },
+        {
+          "t": "tienen",
+          "c": 3
+        },
+        {
+          "t": "eres",
+          "c": 0
+        },
+        {
+          "t": "está",
+          "c": 1
+        },
+        {
+          "t": "voy",
+          "c": 2
+        },
+        {
+          "t": "tengo",
+          "c": 3
+        },
+        {
+          "t": "son",
+          "c": 0
+        },
+        {
+          "t": "están",
+          "c": 1
+        },
+        {
+          "t": "van",
+          "c": 2
+        },
+        {
+          "t": "tenéis",
+          "c": 3
+        }
+      ],
+      "explicacion": "Ser: eres, somos, son. Estar: svi oblici počinju na est-. Ir: svi oblici počinju na v- (voy, vais, van). Tener: tengo, tienen, tenéis."
+    },
+    {
+      "id": "f11-13",
+      "tipo": "conjugar",
+      "tema": "f11.tener",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "tener",
+      "hr": "imati",
+      "formas": [
+        "tengo",
+        "tienes",
+        "tiene",
+        "tenemos",
+        "tenéis",
+        "tienen"
+      ],
+      "explicacion": "«Yo» ima -go (tengo), ostatak čizme e → ie (tienes, tiene, tienen), a nosotros i vosotros su pravilni (tenemos, tenéis)."
+    },
+    {
+      "id": "f11-14",
+      "tipo": "hueco",
+      "tema": "f11.estar",
+      "estricto": true,
+      "enunciado": "Pazi na naglasni znak. ¿Tú ___ (estar) en casa ahora?",
+      "hr": "Jesi li sada kod kuće?",
+      "respuestas": [
+        "estás"
+      ],
+      "explicacion": "Estar ima naglasni znak u svim oblicima osim estoy i estamos: estás, está, estáis, están. Bez znaka je to druga riječ: estas = ove."
+    },
+    {
+      "id": "f11-15",
+      "tipo": "transformar",
+      "tema": "f11.venir",
+      "enunciado": "Prebaci rečenicu u «nosotros».",
+      "frase": "Vengo de casa.",
+      "respuestas": [
+        "Venimos de casa.",
+        "Nosotros venimos de casa.",
+        "Nosotras venimos de casa."
+      ],
+      "explicacion": "Vengo (yo) → venimos (nosotros). U «nosotros» nema ni -go ni promjene e → ie: osnova ven- i pravilan nastavak -imos."
+    },
+    {
+      "id": "f11-16",
+      "tipo": "opcion",
+      "tema": "f11.tener",
+      "enunciado": "Poslušaj. Što rečenica znači?",
+      "audio": "¿Cuántos años tienes?",
+      "opciones": [
+        "Koliko on ima godina?",
+        "Koliko imaš godina?",
+        "Koliko imate godina?"
+      ],
+      "correcta": 1,
+      "explicacion": "Tienes = (ti) imaš, od glagola tener. «On ima» bilo bi tiene, a «vi imate» tenéis. Godine se u španjolskom «imaju»."
+    }
+  ]
+}

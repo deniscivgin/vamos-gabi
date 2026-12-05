@@ -1,0 +1,474 @@
+{
+  "id": "f06",
+  "num": 6,
+  "titulo": "Prezent: glagoli na -ar",
+  "resumen": "hablo, hablas, habla… po jedan nastavak za svako lice",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Svaki španjolski glagol u rječniku završava na **-ar**, **-er** ili **-ir**. To je infinitiv, kao naše «govoriti». Glagola na -ar ima najviše, pa krećemo od njih: *hablar* (govoriti), *estudiar* (učiti), *trabajar* (raditi)."
+    },
+    {
+      "tipo": "p",
+      "texto": "Kao i u hrvatskom, nastavak se mijenja prema licu: govor[im], govor[iš], govor[i]… U španjolskom je isto, samo su nastavci drugi. Zato se zamjenica može ispustiti: *hablo* već znači «govorim»."
+    },
+    {
+      "tipo": "p",
+      "texto": "Recept ima dva koraka. **1.** Makni *-ar* i dobiješ **osnovu**: hablar → habl-. **2.** Na osnovu dodaj nastavak za lice: habl- + o → *hablo*."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "-ar",
+      "verbo": "hablar",
+      "hr": "govoriti",
+      "formas": [
+        "habl[o]",
+        "habl[as]",
+        "habl[a]",
+        "habl[amos]",
+        "habl[áis]",
+        "habl[an]"
+      ]
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Nastavci za -ar",
+      "cabecera": [
+        "tko",
+        "nastavak",
+        "značenje"
+      ],
+      "filas": [
+        [
+          "yo",
+          "-o",
+          "govorim"
+        ],
+        [
+          "tú",
+          "-as",
+          "govoriš"
+        ],
+        [
+          "él, ella, usted",
+          "-a",
+          "govori"
+        ],
+        [
+          "nosotros, nosotras",
+          "-amos",
+          "govorimo"
+        ],
+        [
+          "vosotros, vosotras",
+          "-áis",
+          "govorite"
+        ],
+        [
+          "ellos, ellas, ustedes",
+          "-an",
+          "govore"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Isti nastavci vrijede za **sve pravilne glagole na -ar**: estudiar → estudi[o], cantar → cant[as], trabajar → trabaj[amos]. Kad naučiš ovih šest nastavaka, znaš spregnuti stotine glagola."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Česti glagoli na -ar",
+      "items": [
+        {
+          "es": "hablar",
+          "hr": "govoriti"
+        },
+        {
+          "es": "estudiar",
+          "hr": "učiti"
+        },
+        {
+          "es": "trabajar",
+          "hr": "raditi"
+        },
+        {
+          "es": "escuchar",
+          "hr": "slušati"
+        },
+        {
+          "es": "mirar",
+          "hr": "gledati"
+        },
+        {
+          "es": "preguntar",
+          "hr": "pitati"
+        },
+        {
+          "es": "necesitar",
+          "hr": "trebati"
+        },
+        {
+          "es": "terminar",
+          "hr": "završiti"
+        },
+        {
+          "es": "llegar",
+          "hr": "stići, doći"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Svaki dan i slobodno vrijeme",
+      "items": [
+        {
+          "es": "desayunar",
+          "hr": "doručkovati"
+        },
+        {
+          "es": "cenar",
+          "hr": "večerati"
+        },
+        {
+          "es": "comprar",
+          "hr": "kupiti"
+        },
+        {
+          "es": "tomar",
+          "hr": "uzeti, popiti"
+        },
+        {
+          "es": "llevar",
+          "hr": "nositi"
+        },
+        {
+          "es": "cantar",
+          "hr": "pjevati"
+        },
+        {
+          "es": "bailar",
+          "hr": "plesati"
+        },
+        {
+          "es": "viajar",
+          "hr": "putovati"
+        }
+      ]
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Hablo español y croata.",
+          "hr": "Govorim španjolski i hrvatski."
+        },
+        {
+          "es": "¿Estudias mucho?",
+          "hr": "Učiš li puno?"
+        },
+        {
+          "es": "Mi madre trabaja en un hospital.",
+          "hr": "Moja mama radi u bolnici."
+        },
+        {
+          "es": "Cenamos a las ocho.",
+          "hr": "Večeramo u osam."
+        },
+        {
+          "es": "¿Escucháis música en casa?",
+          "hr": "Slušate li glazbu kod kuće?"
+        },
+        {
+          "es": "Javi y Carlos bailan muy bien.",
+          "hr": "Javi i Carlos jako dobro plešu."
+        },
+        {
+          "es": "¿Usted habla español?",
+          "hr": "Govorite li (Vi) španjolski?"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "U obliku **vosotros** naglasni znak je obavezan: habl[áis], estudi[áis], cant[áis]. I jedna hrvatska zamka: «Vi govorite» rečeno jednoj osobi nije *usted habláis*, nego *usted habl[a]*. Uz *usted* ide oblik kao uz él/ella, a uz *ustedes* kao uz ellos: *ustedes habl[an]*."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔎",
+      "titulo": "Osnova ostaje cijela",
+      "texto": "Kod *estudiar* osnova je *estudi-*, pa slovo **i** ostaje u svim oblicima: estud[i]o, estud[i]as, estud[i]amos. Ne piše se *estudo*. Makneš samo -ar i ništa više: desayunar → desayun-, viajar → viaj-."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f06-01",
+      "tipo": "opcion",
+      "tema": "f06.osnova",
+      "enunciado": "Koja je osnova glagola **trabajar**?",
+      "opciones": [
+        "traba-",
+        "trabaj-",
+        "trabaja-"
+      ],
+      "correcta": 1,
+      "explicacion": "Osnova se dobije tako da se od infinitiva makne samo -ar: trabajar → trabaj-. Na nju dolaze nastavci: trabajo, trabajas, trabaja…"
+    },
+    {
+      "id": "f06-02",
+      "tipo": "opcion",
+      "tema": "f06.yo",
+      "enunciado": "Yo ___ español.",
+      "opciones": [
+        "habla",
+        "hablas",
+        "hablo"
+      ],
+      "correcta": 2,
+      "explicacion": "Nastavak za «yo» je -o: hablo. Habla je oblik za él/ella/usted, a hablas za tú."
+    },
+    {
+      "id": "f06-03",
+      "tipo": "hueco",
+      "tema": "f06.tu",
+      "enunciado": "Tú ___ (estudiar) mucho.",
+      "respuestas": [
+        "estudias"
+      ],
+      "hr": "Ti puno učiš.",
+      "explicacion": "Nastavak za «tú» je -as. Osnova je estudi- (slovo i ostaje): estudi + as = estudias."
+    },
+    {
+      "id": "f06-04",
+      "tipo": "emparejar",
+      "tema": "f06.nastavci",
+      "enunciado": "Spoji zamjenicu s oblikom glagola «cantar» (pjevati).",
+      "pares": [
+        {
+          "a": "yo",
+          "b": "canto"
+        },
+        {
+          "a": "tú",
+          "b": "cantas"
+        },
+        {
+          "a": "ella",
+          "b": "canta"
+        },
+        {
+          "a": "nosotros",
+          "b": "cantamos"
+        },
+        {
+          "a": "vosotros",
+          "b": "cantáis"
+        },
+        {
+          "a": "ellos",
+          "b": "cantan"
+        }
+      ],
+      "explicacion": "Nastavci za -ar: -o, -as, -a, -amos, -áis, -an. Osnova cant- se ne mijenja, mijenja se samo kraj riječi."
+    },
+    {
+      "id": "f06-05",
+      "tipo": "hueco",
+      "tema": "f06.el",
+      "enunciado": "Mi madre ___ (trabajar) en un hospital.",
+      "respuestas": [
+        "trabaja"
+      ],
+      "hr": "Moja mama radi u bolnici.",
+      "explicacion": "«Mi madre» je treće lice jednine (ella), a nastavak je -a: trabaja."
+    },
+    {
+      "id": "f06-06",
+      "tipo": "hueco",
+      "tema": "f06.nosotros",
+      "enunciado": "Nosotros ___ (desayunar) a las siete.",
+      "respuestas": [
+        "desayunamos"
+      ],
+      "hr": "Doručkujemo u sedam.",
+      "explicacion": "Nastavak za «nosotros» je -amos: desayun + amos = desayunamos."
+    },
+    {
+      "id": "f06-07",
+      "tipo": "conjugar",
+      "tema": "f06.sprezanje",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "estudiar",
+      "hr": "učiti",
+      "formas": [
+        "estudio",
+        "estudias",
+        "estudia",
+        "estudiamos",
+        "estudiáis",
+        "estudian"
+      ],
+      "explicacion": "Osnova estudi- + nastavci -o, -as, -a, -amos, -áis, -an. Slovo i iz osnove ostaje u svim oblicima, a estudiáis ima naglasni znak."
+    },
+    {
+      "id": "f06-08",
+      "tipo": "opcion",
+      "tema": "f06.vosotros",
+      "enunciado": "Vosotros ___ música en clase.",
+      "opciones": [
+        "escuchan",
+        "escuchais",
+        "escucháis"
+      ],
+      "correcta": 2,
+      "hr": "Slušate glazbu na satu.",
+      "explicacion": "Nastavak za «vosotros» je -áis, uvijek s naglasnim znakom: escucháis. Escuchan je oblik za ellos/ellas."
+    },
+    {
+      "id": "f06-09",
+      "tipo": "hueco",
+      "tema": "f06.ellos",
+      "enunciado": "Javi y Carlos ___ (bailar) muy bien.",
+      "respuestas": [
+        "bailan"
+      ],
+      "hr": "Javi i Carlos jako dobro plešu.",
+      "explicacion": "Javi y Carlos = ellos (treće lice množine), a nastavak je -an: bailan."
+    },
+    {
+      "id": "f06-10",
+      "tipo": "dictado",
+      "tema": "f06.ellos",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Mis padres trabajan mucho.",
+      "explicacion": "Mis padres = ellos, zato trabajan (nastavak -an). Glas koji čuješ kao jako h piše se slovom j: trabajan."
+    },
+    {
+      "id": "f06-11",
+      "tipo": "opcion",
+      "tema": "f06.usted",
+      "enunciado": "¿Usted ___ español?",
+      "opciones": [
+        "hablas",
+        "habla",
+        "habláis"
+      ],
+      "correcta": 1,
+      "hr": "Govorite li (Vi) španjolski?",
+      "explicacion": "Uz «usted» ide treće lice jednine, kao uz él/ella: usted habla. Hablas je za tú, a habláis za vosotros, iako u hrvatskom kažemo «Vi govorite»."
+    },
+    {
+      "id": "f06-12",
+      "tipo": "clasificar",
+      "tema": "f06.lice",
+      "enunciado": "Razvrstaj oblike: tko radi radnju?",
+      "columnas": [
+        "yo",
+        "él / ella",
+        "ellos / ellas"
+      ],
+      "items": [
+        {
+          "t": "canto",
+          "c": 0
+        },
+        {
+          "t": "baila",
+          "c": 1
+        },
+        {
+          "t": "compran",
+          "c": 2
+        },
+        {
+          "t": "llego",
+          "c": 0
+        },
+        {
+          "t": "necesita",
+          "c": 1
+        },
+        {
+          "t": "viajan",
+          "c": 2
+        },
+        {
+          "t": "miro",
+          "c": 0
+        },
+        {
+          "t": "cena",
+          "c": 1
+        },
+        {
+          "t": "toman",
+          "c": 2
+        }
+      ],
+      "explicacion": "Nastavak -o je «yo» (canto, llego, miro), -a je «él/ella» (baila, necesita, cena), a -an «ellos/ellas» (compran, viajan, toman)."
+    },
+    {
+      "id": "f06-13",
+      "tipo": "transformar",
+      "tema": "f06.nosotros",
+      "enunciado": "Prebaci rečenicu u «nosotros».",
+      "frase": "Escucho música en casa.",
+      "respuestas": [
+        "Escuchamos música en casa.",
+        "Nosotros escuchamos música en casa.",
+        "Nosotras escuchamos música en casa."
+      ],
+      "hr": "Slušam glazbu kod kuće.",
+      "explicacion": "Escucho (yo) → escuchamos (nosotros). Osnova escuch- ostaje ista, mijenja se samo nastavak: -o → -amos."
+    },
+    {
+      "id": "f06-14",
+      "tipo": "error",
+      "tema": "f06.ellos",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Mis amigos canta muy bien.",
+      "mal": "canta",
+      "respuestas": [
+        "cantan"
+      ],
+      "hr": "Moji prijatelji jako dobro pjevaju.",
+      "explicacion": "«Mis amigos» je množina (ellos), pa glagol treba nastavak -an: cantan. Canta je oblik za jednu osobu (él/ella)."
+    },
+    {
+      "id": "f06-15",
+      "tipo": "ordenar",
+      "tema": "f06.el",
+      "enunciado": "Složi rečenicu: «Moja sestra putuje u Madrid.»",
+      "respuestas": [
+        "Mi hermana viaja a Madrid.",
+        "A Madrid viaja mi hermana.",
+        "Viaja mi hermana a Madrid.",
+        "Viaja a Madrid mi hermana."
+      ],
+      "extra": [
+        "viajas"
+      ],
+      "explicacion": "«Mi hermana» je treće lice jednine (ella), nastavak -a: viaja. Viajas bi bio oblik za «tú»."
+    },
+    {
+      "id": "f06-16",
+      "tipo": "conjugar",
+      "tema": "f06.sprezanje",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "trabajar",
+      "hr": "raditi",
+      "formas": [
+        "trabajo",
+        "trabajas",
+        "trabaja",
+        "trabajamos",
+        "trabajáis",
+        "trabajan"
+      ],
+      "explicacion": "Osnova trabaj- + nastavci -o, -as, -a, -amos, -áis, -an. Nastavci su isti kao kod hablar; naglasni znak ima samo trabajáis."
+    }
+  ]
+}

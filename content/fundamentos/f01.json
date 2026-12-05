@@ -1,0 +1,526 @@
+{
+  "id": "f01",
+  "num": 1,
+  "titulo": "Izgovor i slova",
+  "resumen": "hola = «ola», jueves = «huebes», queso = «keso»",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Dobra vijest: španjolski se, kao i hrvatski, čita gotovo onako kako se piše. Samoglasnici **a, e, i, o, u** zvuče kao naši. Trebaš zapamtiti samo nekoliko slova koja se čitaju drukčije nego u hrvatskom."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Slova s drugim glasom",
+      "cabecera": [
+        "slovo",
+        "čita se",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "h",
+          "ne čita se",
+          "[h]ola, [h]otel"
+        ],
+        [
+          "j",
+          "h",
+          "[j]ueves, ro[j]o"
+        ],
+        [
+          "ll",
+          "j",
+          "[ll]amarse, ca[ll]e"
+        ],
+        [
+          "y",
+          "j",
+          "[y]o, pla[y]a"
+        ],
+        [
+          "ñ",
+          "nj",
+          "Espa[ñ]a, ni[ñ]o"
+        ],
+        [
+          "ch",
+          "č",
+          "[ch]ocolate, mu[ch]o"
+        ],
+        [
+          "v",
+          "b",
+          "[v]aca, [v]ino"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Slovo **y** zvuči kao naše **i** kad stoji samo ili na kraju riječi: *y* (= i), *hoy*, *muy*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "c, z i qu",
+      "cabecera": [
+        "piše se",
+        "čita se",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "c + a, o, u",
+          "k",
+          "[c]asa, [c]olor"
+        ],
+        [
+          "c + e, i",
+          "«th»",
+          "[c]ine, [c]ena"
+        ],
+        [
+          "z",
+          "«th»",
+          "[z]apato, a[z]ul"
+        ],
+        [
+          "qu + e, i",
+          "k",
+          "[qu]eso, a[qu]í"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "**«th»** je glas kao u engleskom *think*: vrh jezika staviš među zube i pustiš zrak. Tako se govori u većem dijelu Španjolske. U Latinskoj Americi ista se slova čitaju kao obično **s**, pa će te razumjeti i ako *cine* izgovoriš «sine»."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "g i gu",
+      "cabecera": [
+        "piše se",
+        "čita se",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "g + a, o, u",
+          "g",
+          "[g]ato, ami[g]o"
+        ],
+        [
+          "g + e, i",
+          "h",
+          "[g]ente, pá[g]ina"
+        ],
+        [
+          "gu + e, i",
+          "g (u je nijemo)",
+          "[gu]itarra"
+        ],
+        [
+          "gü + e, i",
+          "gu (u se čuje)",
+          "pin[gü]ino"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "U skupinama **que, qui, gue, gui** slovo u se ne čita: *queso* = «keso», *guitarra* = «gitara». Ono samo čuva glas k, odnosno g. Kad se u iza g ipak treba čuti, dobije dvije točkice: *pingüino*. Ispred a i o čita se normalno: *cuatro*, *agua*."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "r i rr",
+      "cabecera": [
+        "piše se",
+        "čita se",
+        "primjer"
+      ],
+      "voz": 2,
+      "filas": [
+        [
+          "r u sredini",
+          "kratko r, kao naše",
+          "pe[r]o, ca[r]o"
+        ],
+        [
+          "rr",
+          "dugo, titravo r",
+          "pe[rr]o, ca[rr]o"
+        ],
+        [
+          "r na početku",
+          "dugo, titravo r",
+          "[r]ojo, [r]adio"
+        ]
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Slovo **h** samo za sebe nikad se ne čita (čita se jedino u spoju *ch* = č): *hola* je «ola», *hotel* je «otel». Naš glas h pišu **j** i **g** (ispred e, i): *jueves* = «huebes», *gente* = «hente». I ne zaboravi da se **v** izgovara kao b: *vaca* (krava) čita se «baka»."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "❓",
+      "titulo": "¿ i ¡",
+      "texto": "Pitanje i usklik imaju znak i na početku, okrenut naopako: *¿Cómo te llamas?*, *¡Hola!*, *¡Buenos días!* Tako već od prve riječi znaš da čitaš pitanje ili usklik."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "Pročitaj naglas, pa poslušaj",
+      "items": [
+        {
+          "es": "hola",
+          "hr": "bok"
+        },
+        {
+          "es": "jueves",
+          "hr": "četvrtak"
+        },
+        {
+          "es": "gente",
+          "hr": "ljudi"
+        },
+        {
+          "es": "llamarse",
+          "hr": "zvati se"
+        },
+        {
+          "es": "queso",
+          "hr": "sir"
+        },
+        {
+          "es": "guitarra",
+          "hr": "gitara"
+        },
+        {
+          "es": "cine",
+          "hr": "kino"
+        },
+        {
+          "es": "zapato",
+          "hr": "cipela"
+        },
+        {
+          "es": "chocolate",
+          "hr": "čokolada"
+        },
+        {
+          "es": "niño",
+          "hr": "dječak, dijete"
+        }
+      ]
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f01-01",
+      "tipo": "opcion",
+      "tema": "f01.h",
+      "enunciado": "Kako se čita riječ *hola* (bok)?",
+      "opciones": [
+        "«hola»",
+        "«ola»",
+        "«jola»"
+      ],
+      "correcta": 1,
+      "explicacion": "Slovo h u španjolskom se nikad ne čita, pa je *hola* jednostavno «ola». Isto vrijedi za *hotel*, *hoy* i *hermano*."
+    },
+    {
+      "id": "f01-02",
+      "tipo": "vf",
+      "tema": "f01.j-g",
+      "enunciado": "U riječi *jueves* (četvrtak) slovo **j** čita se kao hrvatsko h.",
+      "correcta": true,
+      "explicacion": "Točno. Španjolsko j uvijek je glas h: *jueves* = «huebes», *rojo* = «roho». Hrvatski glas j pišu slova ll i y."
+    },
+    {
+      "id": "f01-03",
+      "tipo": "opcion",
+      "tema": "f01.j-g",
+      "enunciado": "Kako se čita riječ *gente* (ljudi)?",
+      "opciones": [
+        "«gente»",
+        "«đente»",
+        "«hente»"
+      ],
+      "correcta": 2,
+      "explicacion": "G ispred e i i čita se kao h: *gente* = «hente», *página* = «pahina». Ispred a, o, u ostaje obično g: *gato*, *amigo*."
+    },
+    {
+      "id": "f01-04",
+      "tipo": "clasificar",
+      "tema": "f01.c-z",
+      "enunciado": "Kako se čita slovo **c** u ovim riječima?",
+      "columnas": [
+        "c = k",
+        "c = «th»"
+      ],
+      "items": [
+        {
+          "t": "casa",
+          "c": 0
+        },
+        {
+          "t": "cine",
+          "c": 1
+        },
+        {
+          "t": "color",
+          "c": 0
+        },
+        {
+          "t": "cena",
+          "c": 1
+        },
+        {
+          "t": "cuatro",
+          "c": 0
+        },
+        {
+          "t": "cero",
+          "c": 1
+        },
+        {
+          "t": "cama",
+          "c": 0
+        },
+        {
+          "t": "ciudad",
+          "c": 1
+        }
+      ],
+      "explicacion": "Ispred a, o, u slovo c je k: casa, color, cuatro, cama. Ispred e, i čita se kao englesko «th» (u Latinskoj Americi kao s): cine, cena, cero, ciudad."
+    },
+    {
+      "id": "f01-05",
+      "tipo": "emparejar",
+      "tema": "f01.citanje",
+      "enunciado": "Spoji riječ s time kako se čita (zapisano hrvatskim slovima).",
+      "pares": [
+        {
+          "a": "hotel",
+          "b": "otel"
+        },
+        {
+          "a": "queso",
+          "b": "keso"
+        },
+        {
+          "a": "niño",
+          "b": "ninjo"
+        },
+        {
+          "a": "mucho",
+          "b": "mučo"
+        },
+        {
+          "a": "calle",
+          "b": "kaje"
+        },
+        {
+          "a": "vaca",
+          "b": "baka"
+        }
+      ],
+      "explicacion": "H se ne čita (otel), qu je k (keso), ñ je nj (ninjo), ch je č (mučo), ll je j (kaje), a v se izgovara kao b (baka). *Calle* znači ulica, a *vaca* krava."
+    },
+    {
+      "id": "f01-06",
+      "tipo": "opcion",
+      "tema": "f01.qu-gu",
+      "enunciado": "U kojoj se riječi slovo **u** NE čita?",
+      "opciones": [
+        "queso",
+        "cuatro",
+        "jueves"
+      ],
+      "correcta": 0,
+      "explicacion": "U skupini qu slovo u je nijemo: *queso* = «keso». U riječima *cuatro* i *jueves* u se normalno čuje."
+    },
+    {
+      "id": "f01-07",
+      "tipo": "vf",
+      "tema": "f01.r-rr",
+      "enunciado": "Riječi *pero* (ali) i *perro* (pas) izgovaraju se potpuno jednako.",
+      "correcta": false,
+      "explicacion": "Ne izgovaraju se jednako. Jedno r u sredini riječi je kratko, kao naše, a rr je dugo i titravo. Ta razlika mijenja značenje: *pero* = ali, *perro* = pas."
+    },
+    {
+      "id": "f01-08",
+      "tipo": "opcion",
+      "tema": "f01.r-rr",
+      "enunciado": "Poslušaj. Koju riječ čuješ?",
+      "audio": "perro",
+      "opciones": [
+        "pero",
+        "perro",
+        "pelo"
+      ],
+      "correcta": 1,
+      "explicacion": "Čuje se dugo, titravo r, a ono se piše rr: *perro* (pas). S jednim kratkim r bilo bi *pero* (ali)."
+    },
+    {
+      "id": "f01-09",
+      "tipo": "clasificar",
+      "tema": "f01.j-g",
+      "enunciado": "Kako se čita slovo **g** u ovim riječima?",
+      "columnas": [
+        "g = g",
+        "g = h"
+      ],
+      "items": [
+        {
+          "t": "gato",
+          "c": 0
+        },
+        {
+          "t": "gente",
+          "c": 1
+        },
+        {
+          "t": "amigo",
+          "c": 0
+        },
+        {
+          "t": "página",
+          "c": 1
+        },
+        {
+          "t": "gustar",
+          "c": 0
+        },
+        {
+          "t": "gimnasio",
+          "c": 1
+        },
+        {
+          "t": "guitarra",
+          "c": 0
+        },
+        {
+          "t": "general",
+          "c": 1
+        }
+      ],
+      "explicacion": "Ispred a, o, u slovo g je obično g: gato, amigo, gustar. I u *guitarra* je g: iza njega stoji nijemo u, pa g nije izravno ispred slova i. Ispred e, i čita se kao h: gente, página, gimnasio, general."
+    },
+    {
+      "id": "f01-10",
+      "tipo": "hueco",
+      "tema": "f01.qu-gu",
+      "enunciado": "Riječ za «sir» čita se «keso». Kako se piše? ___",
+      "respuestas": [
+        "queso"
+      ],
+      "explicacion": "Glas k ispred e i i piše se **qu**: *queso*, *que*, *aquí*. Slova k u španjolskim riječima gotovo da nema, a «ceso» bi se čitalo s «th»."
+    },
+    {
+      "id": "f01-11",
+      "tipo": "opcion",
+      "tema": "f01.znakovi",
+      "enunciado": "Koje je pitanje ispravno napisano?",
+      "opciones": [
+        "Cómo te llamas?",
+        "¿Cómo te llamas?",
+        "?Cómo te llamas?"
+      ],
+      "correcta": 1,
+      "explicacion": "Španjolsko pitanje ima obrnuti upitnik (¿) na početku i obični (?) na kraju. Isto vrijedi za uskličnik: *¡Hola!*"
+    },
+    {
+      "id": "f01-12",
+      "tipo": "opcion",
+      "tema": "f01.c-z",
+      "enunciado": "Kako se u Španjolskoj izgovara slovo **z** u riječi *zapato* (cipela)?",
+      "opciones": [
+        "kao hrvatsko z u «zima»",
+        "kao hrvatsko c u «cipela»",
+        "kao englesko «th» u «think»"
+      ],
+      "correcta": 2,
+      "explicacion": "Španjolsko z nikad ne zvuči kao naše z ni kao naše c. U Španjolskoj je to «th» (jezik među zubima), a u Latinskoj Americi obično s."
+    },
+    {
+      "id": "f01-13",
+      "tipo": "dictado",
+      "tema": "f01.citanje",
+      "enunciado": "Poslušaj i zapiši pitanje.",
+      "audio": "Hola, ¿cómo te llamas?",
+      "explicacion": "*Hola* se piše s h iako se ono ne čuje. Glas j u *llamas* piše se ll, a pitanje počinje obrnutim upitnikom: ¿Cómo te llamas?"
+    },
+    {
+      "id": "f01-14",
+      "tipo": "clasificar",
+      "tema": "f01.qu-gu",
+      "enunciado": "Čita li se slovo **u** u ovim riječima?",
+      "columnas": [
+        "u se čita",
+        "u se ne čita"
+      ],
+      "items": [
+        {
+          "t": "cuatro",
+          "c": 0
+        },
+        {
+          "t": "queso",
+          "c": 1
+        },
+        {
+          "t": "agua",
+          "c": 0
+        },
+        {
+          "t": "guitarra",
+          "c": 1
+        },
+        {
+          "t": "pingüino",
+          "c": 0
+        },
+        {
+          "t": "aquí",
+          "c": 1
+        },
+        {
+          "t": "bueno",
+          "c": 0
+        },
+        {
+          "t": "Miguel",
+          "c": 1
+        }
+      ],
+      "explicacion": "U skupinama que, qui, gue, gui slovo u je nijemo: queso, aquí, guitarra i ime Miguel («Migel»). Inače se čita: cuatro, agua, bueno. U *pingüino* dvije točkice (ü) kažu da se u ipak čuje."
+    },
+    {
+      "id": "f01-15",
+      "tipo": "opcion",
+      "tema": "f01.r-rr",
+      "enunciado": "Poslušaj. Koju riječ čuješ?",
+      "audio": "caro",
+      "opciones": [
+        "carro",
+        "caro",
+        "claro"
+      ],
+      "correcta": 1,
+      "explicacion": "Čuje se jedno kratko r: *caro* (skup). S dugim, titravim rr bilo bi *carro* (kola)."
+    },
+    {
+      "id": "f01-16",
+      "tipo": "vf",
+      "tema": "f01.v-b",
+      "enunciado": "Slovo **v** u riječi *vino* izgovara se kao hrvatsko v.",
+      "correcta": false,
+      "explicacion": "U španjolskom nema glasa v: slova b i v izgovaraju se jednako, kao b. *Vino* zvuči «bino», a *vaca* «baka»."
+    }
+  ]
+}

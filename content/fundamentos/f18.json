@@ -1,0 +1,414 @@
+{
+  "id": "f18",
+  "num": 18,
+  "titulo": "Posvojni i pokazni",
+  "resumen": "mi casa, tus libros, este perro, esa mochila",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Posvojni pridjevi (moj, tvoj, njegov…) stoje **ispred imenice**, kao u hrvatskom: *mi casa* = moja kuća. Oblika je puno manje nego u hrvatskom: *mi*, *tu* i *su* isti su za muški i ženski rod."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Posvojni pridjevi",
+      "cabecera": [
+        "čiji?",
+        "jednina",
+        "množina"
+      ],
+      "filas": [
+        [
+          "moj",
+          "mi",
+          "mis"
+        ],
+        [
+          "tvoj",
+          "tu",
+          "tus"
+        ],
+        [
+          "njegov, njezin",
+          "su",
+          "sus"
+        ],
+        [
+          "naš",
+          "nuestro, nuestra",
+          "nuestros, nuestras"
+        ],
+        [
+          "vaš",
+          "vuestro, vuestra",
+          "vuestros, vuestras"
+        ],
+        [
+          "njihov",
+          "su",
+          "sus"
+        ]
+      ]
+    },
+    {
+      "tipo": "p",
+      "texto": "Posvojni se slaže s **onim što se posjeduje**, a ne s vlasnikom. Jedna knjiga: *mi libro*; više knjiga: *mis libros*. *Nuestro* i *vuestro* uz to imaju i ženski rod: *nuestra casa*, *vuestras amigas*."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Mi madre es profesora.",
+          "hr": "Moja mama je profesorica."
+        },
+        {
+          "es": "¿Dónde están tus libros?",
+          "hr": "Gdje su tvoje knjige?"
+        },
+        {
+          "es": "Nuestra casa es pequeña.",
+          "hr": "Naša kuća je malena."
+        },
+        {
+          "es": "¿Vuestros abuelos viven en Madrid?",
+          "hr": "Žive li vaši djed i baka u Madridu?"
+        },
+        {
+          "es": "Javi tiene un gato. Su gato es negro.",
+          "hr": "Javi ima mačka. Njegov mačak je crn."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🔎",
+      "titulo": "Su ima četiri značenja",
+      "texto": "*Su* znači i **njegov**, i **njezin**, i **njihov**, i **Vaš** (kad nekome govoriš «Vi»). *Su casa* može biti njegova, njezina, njihova ili Vaša kuća – čija je, vidi se iz razgovora. Španjolski nema ni posebnu riječ za hrvatsko «svoj» – koristi se obični posvojni: *Hablo con mi madre* = Razgovaram sa svojom mamom."
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Ispred posvojnog **ne ide član**: *mi casa*, nikad «la mi casa». Pazi i na naglasni znak: *tu* (tvoj) piše se bez znaka, a *tú* (ti) sa znakom. *Tú tienes tu libro.* (Ti imaš svoju knjigu.)"
+    },
+    {
+      "tipo": "p",
+      "texto": "Pokazni pridjevi kažu gdje je nešto: **este** = ovaj (blizu mene), **ese** = taj (blizu tebe). I oni se slažu s imenicom u rodu i broju. Postoji i *aquel* (onaj, daleko i od mene i od tebe) – njega obrađuješ u jedinici 1."
+    },
+    {
+      "tipo": "cuadro",
+      "titulo": "Pokazni pridjevi",
+      "cabecera": [
+        "hrvatski",
+        "muški rod",
+        "ženski rod"
+      ],
+      "filas": [
+        [
+          "ovaj, ova",
+          "este",
+          "esta"
+        ],
+        [
+          "ovi, ove",
+          "estos",
+          "estas"
+        ],
+        [
+          "taj, ta",
+          "ese",
+          "esa"
+        ],
+        [
+          "ti, te",
+          "esos",
+          "esas"
+        ]
+      ]
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Este libro es de Javi.",
+          "hr": "Ova knjiga je Javijeva."
+        },
+        {
+          "es": "Esta mochila es nueva.",
+          "hr": "Ovaj ruksak je nov."
+        },
+        {
+          "es": "Estos chicos son mis primos.",
+          "hr": "Ovi dječaci su moji bratići."
+        },
+        {
+          "es": "¿Ese perro es de tu abuelo?",
+          "hr": "Je li taj pas tvog djeda?"
+        },
+        {
+          "es": "Esas chicas son mis amigas.",
+          "hr": "Te djevojke su moje prijateljice."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "👉",
+      "titulo": "este ili esto?",
+      "texto": "Ispred imenice muškog roda idu **este** i **ese**: *este libro*, *ese chico* – ne «esto libro». *Esto* i *eso* znače «ovo» i «to» i stoje **sami, bez imenice**: *¿Qué es esto?* (Što je ovo?) *Eso es un regalo.* (To je poklon.)"
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f18-01",
+      "tipo": "opcion",
+      "tema": "f18.posvojni-broj",
+      "enunciado": "Kako se kaže «moje knjige»?",
+      "opciones": [
+        "mi libros",
+        "mis libros",
+        "los mis libros"
+      ],
+      "correcta": 1,
+      "explicacion": "Knjiga je više, pa posvojni ide u množinu: mis libros. Član se ispred posvojnog ne stavlja, zato «los mis libros» ne postoji."
+    },
+    {
+      "id": "f18-02",
+      "tipo": "hueco",
+      "tema": "f18.posvojni-broj",
+      "enunciado": "¿Dónde están ___ libros, Carlos? (tvoje knjige)",
+      "respuestas": [
+        "tus"
+      ],
+      "explicacion": "Libros je množina, pa je i posvojni u množini: tus libros. Tu bi išlo uz jednu knjigu: tu libro."
+    },
+    {
+      "id": "f18-03",
+      "tipo": "opcion",
+      "tema": "f18.nuestro",
+      "enunciado": "Tenemos una casa. ___ casa es pequeña.",
+      "hr": "Imamo kuću. Naša kuća je malena.",
+      "opciones": [
+        "Nuestro",
+        "Nuestras",
+        "Nuestra"
+      ],
+      "correcta": 2,
+      "explicacion": "Nuestro se slaže s imenicom koju prati: casa je ženskog roda i u jednini, dakle nuestra casa. Nije važno jesu li vlasnici muškarci ili žene."
+    },
+    {
+      "id": "f18-04",
+      "tipo": "emparejar",
+      "tema": "f18.posvojni",
+      "enunciado": "Spoji španjolski izraz s prijevodom.",
+      "pares": [
+        {
+          "a": "mi madre",
+          "b": "moja mama"
+        },
+        {
+          "a": "tus primos",
+          "b": "tvoji bratići"
+        },
+        {
+          "a": "nuestro perro",
+          "b": "naš pas"
+        },
+        {
+          "a": "vuestra casa",
+          "b": "vaša kuća"
+        },
+        {
+          "a": "sus gatos",
+          "b": "njihove mačke"
+        }
+      ],
+      "explicacion": "Mi = moj, tus = tvoji, nuestro = naš, vuestra = vaša, sus = njihovi (ili njegovi, njezini). Nastavak -s na posvojnom znači da je ono što se posjeduje u množini: tus primos, sus gatos."
+    },
+    {
+      "id": "f18-05",
+      "tipo": "opcion",
+      "tema": "f18.su",
+      "enunciado": "Isabel tiene un perro. ___ perro es blanco.",
+      "hr": "Isabel ima psa. Njezin pas je bijel.",
+      "opciones": [
+        "Sus",
+        "Su",
+        "Sua"
+      ],
+      "correcta": 1,
+      "explicacion": "Su je isti za «njegov» i «njezin» – ne mijenja se prema vlasniku, pa «sua» ne postoji. Pas je jedan, zato su, a ne sus."
+    },
+    {
+      "id": "f18-06",
+      "tipo": "hueco",
+      "tema": "f18.su",
+      "enunciado": "Carlos tiene dos hermanas. ___ hermanas son altas. (njegove sestre)",
+      "respuestas": [
+        "Sus"
+      ],
+      "explicacion": "Sestre su dvije, pa posvojni ide u množinu: sus hermanas. Vlasnik (Carlos) je jedan, ali to nije važno – broj se ravna prema onome što se posjeduje."
+    },
+    {
+      "id": "f18-07",
+      "tipo": "opcion",
+      "tema": "f18.bez-clana",
+      "enunciado": "Koja je rečenica točna?",
+      "hr": "Moja soba je velika.",
+      "opciones": [
+        "Mi habitación es grande.",
+        "La mi habitación es grande.",
+        "Mi la habitación es grande."
+      ],
+      "correcta": 0,
+      "explicacion": "Posvojni zamjenjuje član, pa ne mogu stajati zajedno. Ili član, ili posvojni: la habitación / mi habitación."
+    },
+    {
+      "id": "f18-08",
+      "tipo": "clasificar",
+      "tema": "f18.pokazni",
+      "enunciado": "Koji oblik ide uz imenicu: *este*, *esta*, *estos* ili *estas*?",
+      "columnas": [
+        "este",
+        "esta",
+        "estos",
+        "estas"
+      ],
+      "items": [
+        {
+          "t": "libro",
+          "c": 0
+        },
+        {
+          "t": "mochila",
+          "c": 1
+        },
+        {
+          "t": "gatos",
+          "c": 2
+        },
+        {
+          "t": "casas",
+          "c": 3
+        },
+        {
+          "t": "perro",
+          "c": 0
+        },
+        {
+          "t": "habitación",
+          "c": 1
+        },
+        {
+          "t": "amigos",
+          "c": 2
+        },
+        {
+          "t": "primas",
+          "c": 3
+        },
+        {
+          "t": "móvil",
+          "c": 0
+        },
+        {
+          "t": "abuela",
+          "c": 1
+        }
+      ],
+      "explicacion": "Pokazni se slaže s imenicom u rodu i broju: este libro, este perro, este móvil · esta mochila, esta habitación, esta abuela · estos gatos, estos amigos · estas casas, estas primas."
+    },
+    {
+      "id": "f18-09",
+      "tipo": "error",
+      "tema": "f18.este-esto",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Esto móvil es de mi padre.",
+      "hr": "Ovaj mobitel pripada mom tati.",
+      "mal": "Esto",
+      "respuestas": [
+        "Este"
+      ],
+      "explicacion": "Ispred imenice muškog roda ide este: este móvil. Esto znači «ovo» i stoji samo, bez imenice: ¿Qué es esto?"
+    },
+    {
+      "id": "f18-10",
+      "tipo": "hueco",
+      "tema": "f18.ese",
+      "enunciado": "___ chicas son mis primas. (te djevojke)",
+      "respuestas": [
+        "Esas"
+      ],
+      "explicacion": "«Taj, ta, ti, te» (blizu tebe) = ese, esa, esos, esas. Chicas je ženski rod množine, dakle esas chicas. Estas chicas bile bi «ove djevojke»."
+    },
+    {
+      "id": "f18-11",
+      "tipo": "dictado",
+      "tema": "f18.pokazni",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Mi abuela vive en esta casa.",
+      "explicacion": "Mi abuela = moja baka; esta casa = ova kuća. Esta je u ženskom rodu jer je casa ženskog roda."
+    },
+    {
+      "id": "f18-12",
+      "tipo": "opcion",
+      "tema": "f18.tu-tu",
+      "enunciado": "¿Cómo se llama ___ hermano?",
+      "opciones": [
+        "tu",
+        "tú",
+        "tus"
+      ],
+      "correcta": 0,
+      "explicacion": "Tu bez naglasnog znaka znači «tvoj»: tu hermano. Tú sa znakom je zamjenica «ti» (Tú eres mi amigo), a tus ide uz množinu (tus hermanos)."
+    },
+    {
+      "id": "f18-13",
+      "tipo": "vf",
+      "tema": "f18.su",
+      "enunciado": "*Su casa* može značiti i «njegova kuća», i «njezina kuća», i «njihova kuća».",
+      "correcta": true,
+      "explicacion": "Točno. Su pokriva sva tri značenja, a još i «Vaša kuća» kad nekome govoriš «Vi». Na koga se misli, vidi se iz ostatka razgovora."
+    },
+    {
+      "id": "f18-14",
+      "tipo": "transformar",
+      "tema": "f18.mnozina",
+      "enunciado": "Prebaci rečenicu u množinu.",
+      "frase": "Ese chico es mi primo.",
+      "respuestas": [
+        "Esos chicos son mis primos."
+      ],
+      "explicacion": "U množinu idu svi dijelovi: ese → esos, chico → chicos, es → son, mi → mis, primo → primos. Pazi: množina od ese je esos, ne «eses»."
+    },
+    {
+      "id": "f18-15",
+      "tipo": "ordenar",
+      "tema": "f18.pokazni",
+      "enunciado": "Složi rečenicu: «Taj pas pripada mojoj sestri.» Jedna je riječ suvišna.",
+      "respuestas": [
+        "Ese perro es de mi hermana."
+      ],
+      "extra": [
+        "esa"
+      ],
+      "explicacion": "Perro je muškog roda, pa ide ese perro – «esa» ostaje neiskorišteno. Ispred posvojnog nema člana: de mi hermana."
+    },
+    {
+      "id": "f18-16",
+      "tipo": "opcion",
+      "tema": "f18.este-esto",
+      "enunciado": "Poslušaj. Što rečenica znači?",
+      "audio": "¿Qué es esto?",
+      "opciones": [
+        "Tko je ovaj?",
+        "Čije je ovo?",
+        "Što je ovo?"
+      ],
+      "correcta": 2,
+      "explicacion": "Esto = «ovo», bez imenice. Qué znači «što»; «tko» bi bilo quién, a «čije» de quién."
+    }
+  ]
+}

@@ -574,6 +574,9 @@
     },
   };
 
+  // Prijevod rečenice ispod zadatka. Kod sprezanja je "hr" značenje glagola i već stoji uz njega.
+  const pista = (ej) => (ej.hr && ej.tipo !== 'conjugar' ? h('p', { class: 'pista' }, ej.hr) : null);
+
   /* ---------- sadržaj ---------- */
 
   const lecciones = DATA.fundamentos.lecciones;
@@ -888,6 +891,7 @@
       if (i >= lista.length) return fin();
       cnt.textContent = i + 1 + ' / ' + lista.length;
       const ej = lista[i];
+      cuerpo.dataset.ej = ej.id; // oznaka za automatsku provjeru
       const w = TIPOS[ej.tipo](ej);
       const falta = h('p', { class: 'falta', role: 'status' });
       const fb = h('div');
@@ -918,7 +922,7 @@
       w.el.addEventListener('input', limpiar);
 
       poner(cuerpo, h('p', { class: 'tipo' }, ej.audio && ej.tipo !== 'dictado' ? 'Slušanje' : NOMBRE_TIPO[ej.tipo]), w.el,
-        ej.hr ? h('p', { class: 'pista' }, ej.hr) : null, w.usaTeclado ? barraTildes() : null, falta, fb);
+        pista(ej), w.usaTeclado ? barraTildes() : null, falta, fb);
       poner(cta, btn);
       window.scrollTo(0, 0);
     }
@@ -1010,7 +1014,7 @@
       w.el.addEventListener('click', limpiar);
       w.el.addEventListener('input', limpiar);
       poner(cuerpo, h('p', { class: 'tipo' }, NOMBRE_TIPO[ej.tipo]), w.el,
-        ej.hr ? h('p', { class: 'pista' }, ej.hr) : null, w.usaTeclado ? barraTildes() : null, falta);
+        pista(ej), w.usaTeclado ? barraTildes() : null, falta);
       poner(cta, h('div', { class: 'par-btn' },
         h('button', { class: 'btn sec2', type: 'button', onclick: () => seguir(false) }, 'Ne znam'),
         h('button', { class: 'btn', type: 'button', onclick: accion }, i + 1 < DX.length ? 'Dalje' : 'Završi')));
