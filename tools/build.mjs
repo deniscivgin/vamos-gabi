@@ -1,15 +1,11 @@
 // Spaja src/ i content/ u jednu datoteku dist/index.html (bez vanjskih ovisnosti).
 import { readFileSync, writeFileSync, mkdirSync, copyFileSync } from 'node:fs';
-import { dirname, join } from 'node:path';
-import { fileURLToPath } from 'node:url';
+import { join } from 'node:path';
+import { cargarContenido, root } from './contenido.mjs';
 
-const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const read = (p) => readFileSync(join(root, p), 'utf8');
 
-const data = {
-  plan: JSON.parse(read('content/plan.json')),
-  fundamentos: JSON.parse(read('content/fundamentos.json')),
-};
+const data = cargarContenido();
 
 const pkg = JSON.parse(read('package.json'));
 const build = `${pkg.version} · ${new Date().toISOString().slice(0, 10)}`;

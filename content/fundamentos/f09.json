@@ -1,0 +1,533 @@
+{
+  "id": "f09",
+  "num": 9,
+  "titulo": "Nepravilni glagoli 1: promjena u osnovi",
+  "resumen": "empiezo, vuelvo, pido – i zašto je «empezamos» ipak pravilno",
+  "minutos": 6,
+  "bloques": [
+    {
+      "tipo": "p",
+      "texto": "Neki glagoli u prezentu promijene **samoglasnik u osnovi**. Nastavci ostaju potpuno isti kao kod pravilnih glagola (-o, -as, -a… / -o, -es, -e…), mijenja se samo jedan samoglasnik u sredini riječi."
+    },
+    {
+      "tipo": "p",
+      "texto": "Postoje tri vrste promjene: **e → ie**, **o → ue** i **e → i**. Uz njih ide jedan poseban glagol, *jugar*, s promjenom u → ue."
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "e → ie",
+      "verbo": "empezar",
+      "hr": "početi",
+      "formas": [
+        "emp[ie]zo",
+        "emp[ie]zas",
+        "emp[ie]za",
+        "empezamos",
+        "empezáis",
+        "emp[ie]zan"
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "o → ue",
+      "verbo": "volver",
+      "hr": "vratiti se",
+      "formas": [
+        "v[ue]lvo",
+        "v[ue]lves",
+        "v[ue]lve",
+        "volvemos",
+        "volvéis",
+        "v[ue]lven"
+      ]
+    },
+    {
+      "tipo": "tabla",
+      "titulo": "e → i",
+      "verbo": "pedir",
+      "hr": "zatražiti, naručiti",
+      "formas": [
+        "p[i]do",
+        "p[i]des",
+        "p[i]de",
+        "pedimos",
+        "pedís",
+        "p[i]den"
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "🥾",
+      "titulo": "Pravilo čizme",
+      "texto": "Pogledaj tablice: promjena se događa u četiri oblika (yo, tú, él, ellos), a u **nosotros** i **vosotros** je **nema**. Označeni oblici u svakoj tablici zajedno izgledaju kao čizma. Zato: *empiezo*, ali *empezamos*; *vuelvo*, ali *volvemos*."
+    },
+    {
+      "tipo": "p",
+      "texto": "Zašto baš tako? Samoglasnik se mijenja samo kad je **naglasak na njemu**: em-**PIE**-zo. U oblicima *empe-**ZA**-mos* i *empe-**ZÁIS*** naglasak je na nastavku, pa osnova ostaje kakva jest."
+    },
+    {
+      "tipo": "lista",
+      "titulo": "e → ie",
+      "items": [
+        {
+          "es": "empezar",
+          "hr": "početi"
+        },
+        {
+          "es": "querer",
+          "hr": "htjeti, voljeti"
+        },
+        {
+          "es": "preferir",
+          "hr": "više voljeti"
+        },
+        {
+          "es": "pensar",
+          "hr": "misliti"
+        },
+        {
+          "es": "entender",
+          "hr": "razumjeti"
+        },
+        {
+          "es": "cerrar",
+          "hr": "zatvoriti"
+        },
+        {
+          "es": "despertarse",
+          "hr": "probuditi se"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "o → ue",
+      "items": [
+        {
+          "es": "volver",
+          "hr": "vratiti se"
+        },
+        {
+          "es": "poder",
+          "hr": "moći"
+        },
+        {
+          "es": "dormir",
+          "hr": "spavati"
+        },
+        {
+          "es": "acostarse",
+          "hr": "leći, ići spavati"
+        },
+        {
+          "es": "encontrar",
+          "hr": "naći"
+        },
+        {
+          "es": "costar",
+          "hr": "stajati, koštati"
+        },
+        {
+          "es": "jugar",
+          "hr": "igrati (se)"
+        }
+      ]
+    },
+    {
+      "tipo": "lista",
+      "titulo": "e → i",
+      "items": [
+        {
+          "es": "pedir",
+          "hr": "zatražiti, naručiti"
+        },
+        {
+          "es": "repetir",
+          "hr": "ponoviti"
+        },
+        {
+          "es": "vestirse",
+          "hr": "obući se"
+        },
+        {
+          "es": "servir",
+          "hr": "služiti, poslužiti"
+        },
+        {
+          "es": "reírse",
+          "hr": "smijati se"
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⭐",
+      "titulo": "Dva posebna glagola",
+      "texto": "*Jugar* je jedini glagol s promjenom u → ue: j[ue]go, j[ue]gas, j[ue]ga, jugamos, jugáis, j[ue]gan. *Reírse* (e → i) u svim oblicima ima naglasni znak: me río, te ríes, se ríe, nos reímos, os reís, se ríen."
+    },
+    {
+      "tipo": "ejemplos",
+      "titulo": "U rečenici",
+      "items": [
+        {
+          "es": "Las clases empiezan a las nueve.",
+          "hr": "Nastava počinje u devet."
+        },
+        {
+          "es": "Vuelvo a casa a las tres.",
+          "hr": "Vraćam se kući u tri."
+        },
+        {
+          "es": "¿Puedes venir mañana?",
+          "hr": "Možeš li doći sutra?"
+        },
+        {
+          "es": "Mi hermano duerme mucho.",
+          "hr": "Moj brat puno spava."
+        },
+        {
+          "es": "Nosotros preferimos el tenis.",
+          "hr": "Mi više volimo tenis."
+        },
+        {
+          "es": "Me río mucho con Carlos.",
+          "hr": "Puno se smijem s Carlosom."
+        }
+      ]
+    },
+    {
+      "tipo": "aviso",
+      "icono": "⚠️",
+      "titulo": "Pazi!",
+      "texto": "Iz infinitiva se **ne vidi** mijenja li glagol osnovu: *comer* je pravilan (como), a *volver* nije (vuelvo). To se uči zajedno s glagolom. U udžbenicima i mnogim rječnicima promjena piše u zagradi: *volver (ue)*, *pedir (i)*."
+    }
+  ],
+  "ejercicios": [
+    {
+      "id": "f09-01",
+      "tipo": "opcion",
+      "tema": "f09.e-ie",
+      "enunciado": "Las clases ___ a las nueve.",
+      "opciones": [
+        "empezan",
+        "empiezan",
+        "empiezen"
+      ],
+      "correcta": 1,
+      "explicacion": "Empezar mijenja e → ie. Nastavak za treće lice množine (ellos/ellas) kod glagola na -ar je -an: empiezan."
+    },
+    {
+      "id": "f09-02",
+      "tipo": "hueco",
+      "tema": "f09.e-ie",
+      "enunciado": "Yo ___ (querer) un bocadillo.",
+      "respuestas": [
+        "quiero"
+      ],
+      "explicacion": "Querer mijenja e → ie: quiero, quieres, quiere… Nastavak za «yo» je -o."
+    },
+    {
+      "id": "f09-17",
+      "tipo": "emparejar",
+      "tema": "f09.infinitivo",
+      "enunciado": "Spoji oblik za «yo» s njegovim infinitivom.",
+      "pares": [
+        {
+          "a": "quiero",
+          "b": "querer"
+        },
+        {
+          "a": "puedo",
+          "b": "poder"
+        },
+        {
+          "a": "pido",
+          "b": "pedir"
+        },
+        {
+          "a": "juego",
+          "b": "jugar"
+        },
+        {
+          "a": "duermo",
+          "b": "dormir"
+        }
+      ],
+      "explicacion": "U obliku «yo» osnova se mijenja (quier-, pued-, pid-, jueg-, duerm-), a infinitiv je uvijek bez promjene: querer, poder, pedir, jugar, dormir. U rječniku ćeš glagol naći samo pod infinitivom."
+    },
+    {
+      "id": "f09-03",
+      "tipo": "hueco",
+      "tema": "f09.o-ue",
+      "enunciado": "¿Tú ___ (poder) venir mañana?",
+      "respuestas": [
+        "puedes"
+      ],
+      "explicacion": "Poder mijenja o → ue: puedo, puedes, puede… Nastavak za «tú» kod glagola na -er je -es."
+    },
+    {
+      "id": "f09-19",
+      "tipo": "vf",
+      "tema": "f09.bota",
+      "enunciado": "Glagol **poder** u obliku «vosotros» glasi *puedéis*.",
+      "correcta": false,
+      "explicacion": "Tvrdnja ne stoji. U «nosotros» i «vosotros» promjene nema: podemos, podéis. Promjena o → ue vrijedi samo unutar čizme: puedo, puedes, puede, pueden."
+    },
+    {
+      "id": "f09-04",
+      "tipo": "opcion",
+      "tema": "f09.bota",
+      "enunciado": "Nosotros ___ a casa a las tres.",
+      "opciones": [
+        "vuelvemos",
+        "volvemos",
+        "vuelvimos"
+      ],
+      "correcta": 1,
+      "explicacion": "Pravilo čizme: u «nosotros» promjene nema. Vuelvo, vuelves, vuelve – ali volvemos."
+    },
+    {
+      "id": "f09-06",
+      "tipo": "clasificar",
+      "tema": "f09.grupos",
+      "enunciado": "Razvrstaj glagole prema promjeni u prezentu.",
+      "columnas": [
+        "e → ie",
+        "o → ue",
+        "e → i",
+        "pravilan"
+      ],
+      "items": [
+        {
+          "t": "querer",
+          "c": 0
+        },
+        {
+          "t": "volver",
+          "c": 1
+        },
+        {
+          "t": "pedir",
+          "c": 2
+        },
+        {
+          "t": "vivir",
+          "c": 3
+        },
+        {
+          "t": "cerrar",
+          "c": 0
+        },
+        {
+          "t": "dormir",
+          "c": 1
+        },
+        {
+          "t": "repetir",
+          "c": 2
+        },
+        {
+          "t": "comer",
+          "c": 3
+        },
+        {
+          "t": "entender",
+          "c": 0
+        },
+        {
+          "t": "poder",
+          "c": 1
+        },
+        {
+          "t": "estudiar",
+          "c": 3
+        }
+      ],
+      "explicacion": "Vivir, comer i estudiar su pravilni: vivo, como, estudio. Ostali mijenjaju osnovu: quiero, cierro, entiendo · vuelvo, duermo, puedo · pido, repito."
+    },
+    {
+      "id": "f09-18",
+      "tipo": "ordenar",
+      "tema": "f09.e-ie",
+      "enunciado": "Složi rečenicu: «Ne razumijem profesorovo pitanje.»",
+      "respuestas": [
+        "No entiendo la pregunta del profesor."
+      ],
+      "explicacion": "Entender mijenja e → ie: (yo) entiendo. Niječnica «no» stoji odmah ispred glagola, a zamjenica «yo» se ispušta jer se lice vidi iz nastavka."
+    },
+    {
+      "id": "f09-05",
+      "tipo": "hueco",
+      "tema": "f09.o-ue",
+      "enunciado": "Mi hermana ___ (dormir) ocho horas.",
+      "respuestas": [
+        "duerme"
+      ],
+      "explicacion": "Dormir mijenja o → ue. «Mi hermana» je treće lice jednine (ella): duerme."
+    },
+    {
+      "id": "f09-22",
+      "tipo": "dictado",
+      "tema": "f09.o-ue",
+      "enunciado": "Poslušaj i zapiši rečenicu.",
+      "audio": "Vuelvo a casa a las dos.",
+      "explicacion": "Vuelvo: volver mijenja o → ue u obliku «yo». Pazi na pisanje: piše se slovo v, iako se izgovara isto kao b."
+    },
+    {
+      "id": "f09-09",
+      "tipo": "conjugar",
+      "tema": "f09.o-ue",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "volver",
+      "hr": "vratiti se",
+      "formas": [
+        "vuelvo",
+        "vuelves",
+        "vuelve",
+        "volvemos",
+        "volvéis",
+        "vuelven"
+      ],
+      "explicacion": "o → ue u svim oblicima osim nosotros i vosotros. Nastavci su pravilni za -er: -o, -es, -e, -emos, -éis, -en."
+    },
+    {
+      "id": "f09-23",
+      "tipo": "opcion",
+      "tema": "f09.o-ue",
+      "enunciado": "Poslušaj. Što rečenica znači?",
+      "audio": "¿Puedes repetir, por favor?",
+      "opciones": [
+        "Možeš li ponoviti, molim te?",
+        "Želiš li ponoviti, molim te?",
+        "Možemo li ponoviti, molim te?"
+      ],
+      "correcta": 0,
+      "explicacion": "Puedes = (ti) možeš, od glagola poder (o → ue). «Želiš» bi bilo quieres, a «možemo» podemos."
+    },
+    {
+      "id": "f09-07",
+      "tipo": "hueco",
+      "tema": "f09.jugar",
+      "enunciado": "Javi y Carlos ___ (jugar) al fútbol los sábados.",
+      "respuestas": [
+        "juegan"
+      ],
+      "explicacion": "Jugar je jedini glagol s promjenom u → ue: juego, juegas, juega, jugamos, jugáis, juegan."
+    },
+    {
+      "id": "f09-08",
+      "tipo": "hueco",
+      "tema": "f09.bota",
+      "enunciado": "Vosotros ___ (preferir) el tenis.",
+      "respuestas": [
+        "preferís"
+      ],
+      "explicacion": "Pravilo čizme: u «vosotros» promjene nema. Prefiero, prefieres, prefiere – ali preferís (piše se s naglasnim znakom na í)."
+    },
+    {
+      "id": "f09-10",
+      "tipo": "hueco",
+      "tema": "f09.e-i",
+      "enunciado": "Yo ___ (pedir) una pizza.",
+      "respuestas": [
+        "pido"
+      ],
+      "explicacion": "Pedir mijenja e → i: pido, pides, pide, pedimos, pedís, piden."
+    },
+    {
+      "id": "f09-11",
+      "tipo": "opcion",
+      "tema": "f09.bota",
+      "enunciado": "U kojem obliku glagola «pensar» NEMA promjene?",
+      "opciones": [
+        "pienso",
+        "piensan",
+        "pensamos"
+      ],
+      "correcta": 2,
+      "explicacion": "Pensamos je «nosotros» – izvan čizme, pa osnova ostaje pens-. Pienso i piensan imaju e → ie."
+    },
+    {
+      "id": "f09-12",
+      "tipo": "hueco",
+      "tema": "f09.o-ue",
+      "enunciado": "Yo me ___ (acostar) a las once.",
+      "respuestas": [
+        "acuesto"
+      ],
+      "explicacion": "Acostarse je povratni glagol s promjenom o → ue: me acuesto, te acuestas, se acuesta… «Me» već piše u rečenici."
+    },
+    {
+      "id": "f09-13",
+      "tipo": "hueco",
+      "tema": "f09.o-ue",
+      "enunciado": "¿Cuánto ___ (costar) la camiseta?",
+      "respuestas": [
+        "cuesta"
+      ],
+      "explicacion": "Costar mijenja o → ue. «La camiseta» je jednina, treće lice: cuesta. (Za množinu: ¿Cuánto cuestan los pantalones?)"
+    },
+    {
+      "id": "f09-14",
+      "tipo": "hueco",
+      "tema": "f09.bota",
+      "enunciado": "Ispravi krivi oblik. «Nosotros empiezamos a las ocho.» → Nosotros ___ a las ocho.",
+      "respuestas": [
+        "empezamos"
+      ],
+      "explicacion": "Ovo je najčešća greška: promjena e → ie ne ide u «nosotros». Empiezo, ali empezamos."
+    },
+    {
+      "id": "f09-15",
+      "tipo": "conjugar",
+      "tema": "f09.e-ie",
+      "enunciado": "Spregni glagol u prezentu.",
+      "verbo": "empezar",
+      "hr": "početi",
+      "formas": [
+        "empiezo",
+        "empiezas",
+        "empieza",
+        "empezamos",
+        "empezáis",
+        "empiezan"
+      ],
+      "explicacion": "e → ie u svim oblicima osim nosotros i vosotros. Nastavci su pravilni za -ar: -o, -as, -a, -amos, -áis, -an."
+    },
+    {
+      "id": "f09-16",
+      "tipo": "hueco",
+      "tema": "f09.e-i",
+      "enunciado": "Ella se ___ (reír) mucho.",
+      "respuestas": [
+        "ríe"
+      ],
+      "explicacion": "Reírse mijenja e → i i u svim oblicima ima naglasni znak: me río, te ríes, se ríe."
+    },
+    {
+      "id": "f09-20",
+      "tipo": "transformar",
+      "tema": "f09.bota",
+      "enunciado": "Prebaci rečenicu u «nosotros».",
+      "frase": "Quiero un helado de chocolate.",
+      "respuestas": [
+        "Queremos un helado de chocolate.",
+        "Nosotros queremos un helado de chocolate.",
+        "Nosotras queremos un helado de chocolate."
+      ],
+      "explicacion": "Quiero (yo) → queremos (nosotros). U «nosotros» se vraća osnova iz infinitiva: quer-emos, bez promjene e → ie."
+    },
+    {
+      "id": "f09-21",
+      "tipo": "error",
+      "tema": "f09.e-i",
+      "enunciado": "Jedna je riječ kriva. Dodirni je i napiši ispravno.",
+      "frase": "Mi madre siempre pede una pizza los viernes.",
+      "mal": "pede",
+      "respuestas": [
+        "pide"
+      ],
+      "explicacion": "Pedir mijenja e → i: pido, pides, pide. Oblik «pede» ne postoji – u trećem licu jednine promjena je obavezna."
+    }
+  ]
+}

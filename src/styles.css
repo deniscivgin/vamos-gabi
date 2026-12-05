@@ -340,3 +340,36 @@ input.es::placeholder { color: var(--ink2); font-weight: 500; opacity: 0.7; }
 .pal.ko { border-color: var(--ko); background: var(--ko-soft); color: var(--ko); }
 
 @media (prefers-reduced-motion: reduce) { * { transition: none !important; } }
+
+/* opća tablica u objašnjenju */
+.cuadro { width: 100%; border-collapse: collapse; font-size: 16px; }
+.cuadro th { text-align: left; font-size: 12px; text-transform: uppercase; letter-spacing: 0.6px; color: var(--ink2); font-weight: 600; padding: 0 8px 6px 0; }
+.cuadro td { padding: 8px 8px 8px 0; border-top: 1px solid var(--line); vertical-align: middle; line-height: 1.3; }
+.cuadro td:first-child { font-weight: 600; }
+.cuadro td.v { width: 44px; padding-right: 0; text-align: right; }
+
+/* prijevod rečenice uz zadatak */
+.pista { color: var(--ink2); font-size: 15px; margin: 10px 4px 0; }
+.pista::before { content: "Značenje: "; font-weight: 600; }
+
+/* popis lekcija: otvorena (nije preporučena) i oznaka razine iz dijagnostike */
+.fila.abierta .s { color: var(--ink2); font-weight: 700; font-size: 20px; }
+.niv { display: inline-block; margin-top: 5px; font-size: 12px; font-weight: 700; padding: 1px 9px; border-radius: 20px; }
+.niv.n0 { background: var(--brand-soft); color: var(--brand); }
+.niv.n1 { background: var(--casi-soft); color: var(--casi); }
+.niv.n2 { background: var(--ok-soft); color: var(--ok); }
+
+/* dijagnostika */
+.par-btn { display: grid; grid-template-columns: 1fr 1.4fr; gap: 10px; }
+.mapa-cuerpo { padding-bottom: 120px; }
+.sub-sec { color: var(--ink2); font-size: 14px; margin: -4px 4px 10px; }
+.mapa .fila .s { font-variant-numeric: tabular-nums; font-weight: 700; font-size: 14px; }
+.mapa.m0 .fila .s { color: var(--brand); }
+.mapa.m1 .fila .s { color: var(--casi); }
+.mapa.m2 .fila .s { color: var(--ok); }
+.nota.sec { margin-top: 14px; }
+.rev summary { font-weight: 700; cursor: pointer; min-height: 28px; }
+.rev-ej { border-top: 1px solid var(--line); margin-top: 12px; padding-top: 12px; }
+.rev-ej .q { font-weight: 600; }
+.rev-ej .sol { color: var(--ok); font-weight: 700; margin-top: 4px; }
+.rev-ej .ex { color: var(--ink2); font-size: 15px; margin-top: 4px; }

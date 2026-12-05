@@ -1,0 +1,307 @@
+{
+  "id": "diagnostico",
+  "titulo": "Dijagnostički test",
+  "ejercicios": [
+    {
+      "id": "dx-01",
+      "leccion": "f03",
+      "tipo": "opcion",
+      "tema": "dx.f03",
+      "enunciado": "Tengo ___ problema.",
+      "hr": "Imam problem.",
+      "opciones": ["una", "un", "uno"],
+      "correcta": 1,
+      "explicacion": "*Problema* završava na -a, ali je muškog roda: el problema, un problema. Oblik «uno» ne stoji ispred imenice."
+    },
+    {
+      "id": "dx-02",
+      "leccion": "f03",
+      "tipo": "hueco",
+      "tema": "dx.f03",
+      "enunciado": "Množina: el lápiz → los ___",
+      "hr": "olovka → olovke",
+      "respuestas": ["lápices"],
+      "explicacion": "Imenice na suglasnik dobivaju -es, a z ispred e prelazi u c: lápiz → lápices."
+    },
+    {
+      "id": "dx-03",
+      "leccion": "f04",
+      "tipo": "hueco",
+      "tema": "dx.f04",
+      "enunciado": "Mi hermana es ___ (alto).",
+      "hr": "Moja sestra je visoka.",
+      "respuestas": ["alta"],
+      "explicacion": "Pridjev se slaže s imenicom: *hermana* je ženskog roda u jednini, pa alto → alta."
+    },
+    {
+      "id": "dx-04",
+      "leccion": "f04",
+      "tipo": "opcion",
+      "tema": "dx.f04",
+      "enunciado": "Tengo dos camisetas ___.",
+      "hr": "Imam dvije plave majice.",
+      "opciones": ["azul", "azulas", "azules"],
+      "correcta": 2,
+      "explicacion": "Pridjev na suglasnik ima isti oblik za oba roda, a u množini dobiva -es: azul → azules. Oblik «azulas» ne postoji."
+    },
+    {
+      "id": "dx-05",
+      "leccion": "f05",
+      "tipo": "opcion",
+      "tema": "dx.f05",
+      "enunciado": "Kojom zamjenicom zamjenjuješ «Javi y yo»?",
+      "opciones": ["vosotros", "ellos", "nosotros"],
+      "correcta": 2,
+      "explicacion": "Javi i ja = mi: nosotros. Čim je u skupini «yo», zamjenica je nosotros."
+    },
+    {
+      "id": "dx-06",
+      "leccion": "f05",
+      "tipo": "opcion",
+      "tema": "dx.f05",
+      "enunciado": "Obraćaš se nepoznatoj starijoj gospođi, s poštovanjem. Koju zamjenicu koristiš?",
+      "opciones": ["usted", "tú", "ella"],
+      "correcta": 0,
+      "explicacion": "Usted je isto što i naše «Vi» iz poštovanja. Tú je «ti», a ella znači «ona»."
+    },
+    {
+      "id": "dx-07",
+      "leccion": "f06",
+      "tipo": "hueco",
+      "tema": "dx.f06",
+      "enunciado": "Yo ___ (hablar) español.",
+      "hr": "Govorim španjolski.",
+      "respuestas": ["hablo"],
+      "explicacion": "Glagoli na -ar u obliku «yo» imaju nastavak -o: hablar → hablo."
+    },
+    {
+      "id": "dx-08",
+      "leccion": "f06",
+      "tipo": "hueco",
+      "tema": "dx.f06",
+      "enunciado": "Mis padres ___ (trabajar) mucho.",
+      "hr": "Moji roditelji puno rade.",
+      "respuestas": ["trabajan"],
+      "explicacion": "«Mis padres» = oni (ellos). Nastavak za ellos kod glagola na -ar je -an: trabajan."
+    },
+    {
+      "id": "dx-09",
+      "leccion": "f06",
+      "tipo": "hueco",
+      "tema": "dx.f06",
+      "enunciado": "¿Vosotros ___ (estudiar) inglés?",
+      "hr": "Učite li vi engleski?",
+      "respuestas": ["estudiáis"],
+      "explicacion": "Nastavak za vosotros kod glagola na -ar je -áis, s naglasnim znakom: estudiáis."
+    },
+    {
+      "id": "dx-10",
+      "leccion": "f07",
+      "tipo": "hueco",
+      "tema": "dx.f07",
+      "enunciado": "Nosotros ___ (comer) a las dos.",
+      "hr": "Mi ručamo u dva.",
+      "respuestas": ["comemos"],
+      "explicacion": "Nastavak za nosotros kod glagola na -er je -emos: comemos."
+    },
+    {
+      "id": "dx-11",
+      "leccion": "f07",
+      "tipo": "hueco",
+      "tema": "dx.f07",
+      "enunciado": "Mi amiga ___ (vivir) en Madrid.",
+      "hr": "Moja prijateljica živi u Madridu.",
+      "respuestas": ["vive"],
+      "explicacion": "«Mi amiga» = ona (ella). Nastavak za treće lice jednine kod glagola na -ir je -e: vive."
+    },
+    {
+      "id": "dx-12",
+      "leccion": "f07",
+      "tipo": "opcion",
+      "tema": "dx.f07",
+      "enunciado": "Nosotros ___ en Zagreb.",
+      "hr": "Mi živimo u Zagrebu.",
+      "opciones": ["vivemos", "vivimos", "vivamos"],
+      "correcta": 1,
+      "explicacion": "Glagoli na -ir u obliku nosotros imaju -imos: vivimos. Nastavak -emos pripada glagolima na -er (comemos)."
+    },
+    {
+      "id": "dx-13",
+      "leccion": "f08",
+      "tipo": "opcion",
+      "tema": "dx.f08",
+      "enunciado": "Tko radi radnju u obliku «escuchamos»?",
+      "opciones": ["ellos", "vosotros", "nosotros"],
+      "correcta": 2,
+      "explicacion": "Nastavak -amos uvijek znači nosotros (mi): escuchamos = slušamo."
+    },
+    {
+      "id": "dx-14",
+      "leccion": "f08",
+      "tipo": "opcion",
+      "tema": "dx.f08",
+      "enunciado": "Koji je infinitiv oblika «escriben»?",
+      "opciones": ["escribir", "escriber", "escribar"],
+      "correcta": 0,
+      "explicacion": "Escriben = (oni) pišu, od glagola escribir. Nastavak -en imaju i glagoli na -er i oni na -ir, pa infinitiv treba znati uz glagol."
+    },
+    {
+      "id": "dx-15",
+      "leccion": "f09",
+      "tipo": "hueco",
+      "tema": "dx.f09",
+      "enunciado": "Yo ___ (volver) a casa a las tres.",
+      "hr": "Vraćam se kući u tri.",
+      "respuestas": ["vuelvo"],
+      "explicacion": "Volver mijenja o → ue: vuelvo, vuelves, vuelve… Samo nosotros i vosotros ostaju bez promjene (volvemos, volvéis)."
+    },
+    {
+      "id": "dx-16",
+      "leccion": "f09",
+      "tipo": "opcion",
+      "tema": "dx.f09",
+      "enunciado": "Nosotros ___ a las ocho.",
+      "hr": "Mi počinjemo u osam.",
+      "opciones": ["empiezamos", "empiezan", "empezamos"],
+      "correcta": 2,
+      "explicacion": "Empezar mijenja e → ie, ali ne u nosotros: empiezo, ali empezamos. «Empiezan» je oblik za ellos."
+    },
+    {
+      "id": "dx-17",
+      "leccion": "f09",
+      "tipo": "hueco",
+      "tema": "dx.f09",
+      "enunciado": "Mi hermano ___ (pedir) una pizza.",
+      "hr": "Moj brat naručuje pizzu.",
+      "respuestas": ["pide"],
+      "explicacion": "Pedir mijenja e → i: pido, pides, pide. «Mi hermano» je treće lice jednine: pide."
+    },
+    {
+      "id": "dx-18",
+      "leccion": "f10",
+      "tipo": "hueco",
+      "tema": "dx.f10",
+      "enunciado": "Yo ___ (hacer) los deberes por la tarde.",
+      "hr": "Pišem zadaću poslijepodne.",
+      "respuestas": ["hago"],
+      "explicacion": "Hacer je nepravilan u obliku «yo»: hago. Ostali oblici su pravilni: haces, hace, hacemos…"
+    },
+    {
+      "id": "dx-19",
+      "leccion": "f10",
+      "tipo": "hueco",
+      "tema": "dx.f10",
+      "enunciado": "Yo ___ (salir) de casa a las siete.",
+      "hr": "Izlazim iz kuće u sedam.",
+      "respuestas": ["salgo"],
+      "explicacion": "Salir je nepravilan u obliku «yo»: salgo. Ostali oblici su pravilni: sales, sale, salimos…"
+    },
+    {
+      "id": "dx-20",
+      "leccion": "f10",
+      "tipo": "opcion",
+      "tema": "dx.f10",
+      "enunciado": "Yo no ___ la respuesta.",
+      "hr": "Ne znam odgovor.",
+      "opciones": ["sabo", "sé", "sabe"],
+      "correcta": 1,
+      "explicacion": "Saber je nepravilan u obliku «yo»: sé (s naglasnim znakom). «Sabo» ne postoji, a «sabe» je oblik za él/ella."
+    },
+    {
+      "id": "dx-21",
+      "leccion": "f11",
+      "tipo": "hueco",
+      "tema": "dx.f11",
+      "enunciado": "Nosotros ___ (ir) al cine los sábados.",
+      "hr": "Subotom idemo u kino.",
+      "respuestas": ["vamos"],
+      "explicacion": "Ir je potpuno nepravilan: voy, vas, va, vamos, vais, van."
+    },
+    {
+      "id": "dx-22",
+      "leccion": "f11",
+      "tipo": "hueco",
+      "tema": "dx.f11",
+      "enunciado": "¿Cuántos años ___ (tener) tú?",
+      "hr": "Koliko imaš godina?",
+      "respuestas": ["tienes"],
+      "explicacion": "Tener: tengo, tienes, tiene, tenemos, tenéis, tienen. U španjolskom se godine «imaju»: Tengo quince años."
+    },
+    {
+      "id": "dx-23",
+      "leccion": "f12",
+      "tipo": "hueco",
+      "tema": "dx.f12",
+      "enunciado": "Yo ___ levanto a las siete.",
+      "hr": "Dižem se u sedam.",
+      "respuestas": ["me"],
+      "explicacion": "Levantarse je povratni glagol. Zamjenica se mijenja po licu: me levanto, te levantas, se levanta…"
+    },
+    {
+      "id": "dx-24",
+      "leccion": "f12",
+      "tipo": "opcion",
+      "tema": "dx.f12",
+      "enunciado": "Mi hermana ___ a las once.",
+      "hr": "Moja sestra ide spavati u jedanaest.",
+      "opciones": ["acuesta", "me acuesta", "se acuesta"],
+      "correcta": 2,
+      "explicacion": "Acostarse je povratni glagol: za treće lice zamjenica je «se» i stoji ispred glagola: se acuesta."
+    },
+    {
+      "id": "dx-25",
+      "leccion": "f13",
+      "tipo": "opcion",
+      "tema": "dx.f13",
+      "enunciado": "Mi madre ___ profesora.",
+      "hr": "Moja mama je profesorica.",
+      "opciones": ["está", "es", "hay"],
+      "correcta": 1,
+      "explicacion": "Zanimanje govori tko je netko, pa ide ser: es profesora. Estar se koristi za mjesto i prolazno stanje."
+    },
+    {
+      "id": "dx-26",
+      "leccion": "f13",
+      "tipo": "opcion",
+      "tema": "dx.f13",
+      "enunciado": "Madrid ___ en España.",
+      "hr": "Madrid je u Španjolskoj.",
+      "opciones": ["es", "hay", "está"],
+      "correcta": 2,
+      "explicacion": "Gdje se nešto nalazi kaže se glagolom estar: Madrid está en España."
+    },
+    {
+      "id": "dx-27",
+      "leccion": "f13",
+      "tipo": "opcion",
+      "tema": "dx.f13",
+      "enunciado": "En la mesa ___ un libro.",
+      "hr": "Na stolu je (ima) jedna knjiga.",
+      "opciones": ["hay", "es", "está"],
+      "correcta": 0,
+      "explicacion": "Kad kažemo da nešto postoji i spominjemo to prvi put (un libro), ide hay. Estar bi išao uz određenu stvar: El libro está en la mesa."
+    },
+    {
+      "id": "dx-28",
+      "leccion": "f14",
+      "tipo": "opcion",
+      "tema": "dx.f14",
+      "enunciado": "Me ___ los gatos.",
+      "hr": "Sviđaju mi se mačke.",
+      "opciones": ["gusta", "gusto", "gustan"],
+      "correcta": 2,
+      "explicacion": "Gustar se slaže s onim što se sviđa: los gatos je množina, pa gustan. Kao u hrvatskom: sviđaJU mi se mačke."
+    },
+    {
+      "id": "dx-29",
+      "leccion": "f14",
+      "tipo": "opcion",
+      "tema": "dx.f14",
+      "enunciado": "A Carlos ___ gusta el fútbol.",
+      "hr": "Carlosu se sviđa nogomet.",
+      "opciones": ["se", "le", "lo"],
+      "correcta": 1,
+      "explicacion": "Uz gustar idu zamjenice me, te, le, nos, os, les. Za «njemu» (a Carlos) zamjenica je le."
+    }
+  ]
+}

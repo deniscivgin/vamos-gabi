@@ -67,8 +67,8 @@
   /* ---------- napredak ---------- */
 
   const KEY = 'vamos-gabi';
-  const STORE_V = 2;
-  const nuevo = () => ({ v: STORE_V, ej: {}, lec: {}, err: {}, dias: [] });
+  const STORE_V = 3;
+  const nuevo = () => ({ v: STORE_V, ej: {}, lec: {}, err: {}, dias: [], dx: [] });
 
   // Prevodi stariji zapis u trenutni oblik. Ništa se ne briše; nepoznata polja ostaju.
   function migrar(s) {
@@ -80,8 +80,14 @@
       s.dias = [];
       s.v = 2;
     }
+    if (s.v === 2) {
+      // v2 → v3: dodani rezultati dijagnostičkog testa (dx)
+      s.dx = [];
+      s.v = 3;
+    }
     for (const k of ['ej', 'lec', 'err']) if (!s[k] || typeof s[k] !== 'object' || Array.isArray(s[k])) s[k] = {};
     if (!Array.isArray(s.dias)) s.dias = [];
+    if (!Array.isArray(s.dx)) s.dx = [];
     return s;
   }
 
@@ -123,11 +129,16 @@
       }
     }
     e.t = Date.now();
+    marcarDia();
+    guardar();
+  }
+  // Današnji dan ulazi u popis dana učenja (za niz).
+  function marcarDia() {
+    const d = hoy();
     if (estado.dias[estado.dias.length - 1] !== d) {
       estado.dias.push(d);
       if (estado.dias.length > 400) estado.dias.shift();
     }
-    guardar();
   }
 
   function racha() {
@@ -570,6 +581,23 @@
   const INDICE = {}; // id zadatka → { ej, lec }
   lecciones.forEach((l) => (l.ejercicios || []).forEach((e) => { INDICE[e.id] = { ej: e, lec: l }; }));
 
+  // Dijagnostički test. Rezultat po lekciji: [točnih, ukupno].
+  const DX = (DATA.diagnostico && DATA.diagnostico.ejercicios) || [];
+  const ultimoDx = () => estado.dx[estado.dx.length - 1] || null;
+  // 2 = zna, 1 = klimavo, 0 = ne zna; undefined = lekcija nije u testu ili test još nije riješen.
+  function nivel(id) {
+    const d = ultimoDx();
+    const r = d && d.r && d.r[id];
+    if (!r) return undefined;
+    return r[0] >= r[1] ? 2 : r[0] === 0 ? 0 : 1;
+  }
+  const NIVEL_TXT = ['nauči', 'ponovi', 'znaš'];
+  const sumaDx = (d) => Object.keys(d.r).reduce((a, k) => [a[0] + d.r[k][0], a[1] + d.r[k][1]], [0, 0]);
+  // Sljedeći korak: prva neriješena lekcija koju dijagnostika nije označila kao poznatu.
+  const siguiente = () => lecciones.find((l) => l.ejercicios && !estado.lec[l.id] && nivel(l.id) !== 2);
+  const solucion = (ej) => (ej.tipo === 'opcion' ? ej.opciones[ej.correcta] : ej.respuestas[0]);
+  const dia = (t) => { const d = new Date(t); return d.getDate() + '. ' + (d.getMonth() + 1) + '. ' + d.getFullYear() + '.'; };
+
   // Zadaci slušanja preskaču se na uređaju bez španjolskog glasa.
   const sirve = (ej) => !(ej.tipo === 'dictado' || ej.audio) || puedeSonar();
 
@@ -622,7 +650,9 @@
   }
 
   function vistaHoy() {
-    const sig = lecciones.find((l) => l.ejercicios && !estado.lec[l.id]);
+    const sig = siguiente();
+    const dx = ultimoDx();
+    const falta = DX.length && !dx; // dijagnostika još nije riješena
     const err = errores();
     const pend = err.hoy.filter((id) => sirve(INDICE[id].ej)).length;
     const n = racha();
@@ -636,9 +666,13 @@
       pasos.push(paso(sig ? '' : 'principal', icono('repetir'), 'Ponavljanje',
         pend === 1 ? '1 greška čeka' : pend + (pend < 5 ? ' greške čekaju' : ' grešaka čeka'),
         'Svaku treba riješiti točno dvaput, u dva različita dana.', '#/greske/v'));
+    const mapa = dx ? paso('', icono('grafico'), 'Dijagnostika', 'Tvoja mapa', 'Što znaš, a što treba ponoviti', '#/mapa') : null;
     if (sig)
-      pasos.unshift(paso('principal', h('b', null, sig.num), 'Novi korak', sig.titulo,
+      pasos.unshift(paso(falta ? '' : 'principal', h('b', null, sig.num), falta ? 'Ili odmah lekcija' : 'Novi korak', sig.titulo,
         sig.minutos ? 'Oko ' + sig.minutos + ' minuta' : null, '#/l/' + sig.id));
+    if (falta)
+      pasos.unshift(paso('principal', h('b', null, '?'), 'Prvi korak', 'Dijagnostički test',
+        DX.length + ' pitanja, oko 10 minuta. Pokaže odakle krenuti.', '#/dijagnostika'));
     if (!pasos.length)
       pasos.push(paso('', '✓', 'Za danas', 'Sve je riješeno', 'Ako želiš još, ponovi neku lekciju.', '#/lekcije'));
     mostrar(h('div', { class: 'con-tabs' },
@@ -647,19 +681,22 @@
         h('p', null, 'Španjolski uz Espacio Joven 360° · A2.1'),
         h('div', { class: 'barra' }),
         n ? h('p', { class: 'racha' }, 'Niz: ' + dana(n) + (n > 1 ? ' zaredom' : '')) : null),
-      h('section', { class: 'sec' }, h('h2', null, 'Danas'), pasos),
+      h('section', { class: 'sec' }, h('h2', null, 'Danas'), pasos, mapa),
       h('p', { class: 'pie' }, 'Verzija ' + BUILD),
       tabs('hoy')));
   }
 
   function vistaLecciones() {
+    const sig = siguiente();
     const filas = lecciones.map((l) => {
       const hecha = estado.lec[l.id];
       if (!l.ejercicios)
         return h('div', { class: 'fila pronto' }, h('span', { class: 'n' }, l.num), h('span', { class: 't' }, h('b', null, l.titulo)), h('span', { class: 's' }, 'uskoro'));
-      return h('button', { class: 'fila ' + (hecha ? 'hecha' : 'activa'), type: 'button', onclick: () => ir('#/l/' + l.id) },
+      const nv = hecha ? undefined : nivel(l.id);
+      return h('button', { class: 'fila ' + (hecha ? 'hecha' : l === sig ? 'activa' : 'abierta'), type: 'button', onclick: () => ir('#/l/' + l.id) },
         h('span', { class: 'n' }, hecha ? '✓' : l.num),
-        h('span', { class: 't' }, h('b', null, l.titulo), l.resumen ? h('small', null, l.resumen) : null),
+        h('span', { class: 't' }, h('b', null, l.titulo), l.resumen ? h('small', null, l.resumen) : null,
+          nv != null ? h('span', { class: 'niv n' + nv }, NIVEL_TXT[nv]) : null),
         h('span', { class: 's' }, hecha ? hecha.mejor + ' %' : '›'));
     });
     const unidades = DATA.plan.unidades.map((u) =>
@@ -763,6 +800,21 @@
         h('div', { class: 'card mod' },
           h('div', { class: 'fl' }, h('b', null, DATA.fundamentos.titulo), h('span', null, hechas + ' / ' + lecciones.length + ' lekcija')),
           h('div', { class: 'prog' }, h('i', { style: 'width:' + (hechas / lecciones.length) * 100 + '%' })))),
+      DX.length ? h('section', { class: 'sec' }, h('h2', null, 'Dijagnostika'), (() => {
+        const d = ultimoDx();
+        const prev = estado.dx[estado.dx.length - 2];
+        if (!d) return h('div', { class: 'card caja' },
+          h('p', null, 'Test od ' + DX.length + ' pitanja pokaže što već znaš i odakle krenuti.'),
+          h('button', { class: 'btn chico', type: 'button', onclick: () => ir('#/dijagnostika') }, 'Riješi test'));
+        const a = sumaDx(d);
+        const b = prev && sumaDx(prev);
+        return h('div', { class: 'card caja' },
+          h('p', null, 'Zadnji test (' + dia(d.t) + '): ', h('b', null, a[0] + ' od ' + a[1]), ' točno.'),
+          b ? h('p', { class: 'nota' }, 'Prije toga (' + dia(prev.t) + '): ' + b[0] + ' od ' + b[1] + '.') : null,
+          h('div', { class: 'dos-btn' },
+            h('button', { class: 'btn chico', type: 'button', onclick: () => ir('#/mapa') }, 'Pogledaj mapu'),
+            h('button', { class: 'btn chico sec2', type: 'button', onclick: () => ir('#/dijagnostika') }, 'Ponovi test')));
+      })()) : null,
       h('section', { class: 'sec' }, h('h2', null, 'Sigurnosna kopija'),
         h('div', { class: 'card caja' },
           h('p', null, 'Napredak je spremljen samo na ovom mobitelu. Kôd je njegova kopija: sačuvaj ga prije promjene mobitela ili brisanja podataka preglednika.'),
@@ -790,6 +842,12 @@
         h('div', { class: 'conj' }, orden.map((i) =>
           h('div', { class: /\[/.test(b.formas[i]) ? 'cambia' : '' }, h('small', null, PRON[i]), h('span', { html: fmt(b.formas[i]) })))));
     },
+    // Opća tablica. voz: indeks stupca čiji se tekst može poslušati.
+    cuadro: (b) => h('div', { class: 'card' }, b.titulo ? h('h3', null, b.titulo) : null,
+      h('table', { class: 'cuadro' },
+        b.cabecera ? h('thead', null, h('tr', null, b.cabecera.map((c) => h('th', { html: fmt(c) })), b.voz != null ? h('th') : null)) : null,
+        h('tbody', null, b.filas.map((f) => h('tr', null, f.map((c) => h('td', { html: fmt(c) })),
+          b.voz != null ? h('td', { class: 'v' }, botonVoz(plano(f[b.voz]))) : null))))),
     lista: (b) => h('div', { class: 'card' }, b.titulo ? h('h3', null, h('span', { class: 'tag', style: 'margin-left:0' }, b.titulo)) : null,
       h('div', { class: 'pares' }, b.items.map((it) =>
         h('div', { class: 'par' }, h('span', { class: 'tx' }, h('span', { class: 'es' }, it.es), h('span', { class: 'hr' }, it.hr)), botonVoz(it.es))))),
@@ -859,7 +917,8 @@
       w.el.addEventListener('click', limpiar);
       w.el.addEventListener('input', limpiar);
 
-      poner(cuerpo, h('p', { class: 'tipo' }, ej.audio && ej.tipo !== 'dictado' ? 'Slušanje' : NOMBRE_TIPO[ej.tipo]), w.el, w.usaTeclado ? barraTildes() : null, falta, fb);
+      poner(cuerpo, h('p', { class: 'tipo' }, ej.audio && ej.tipo !== 'dictado' ? 'Slušanje' : NOMBRE_TIPO[ej.tipo]), w.el,
+        ej.hr ? h('p', { class: 'pista' }, ej.hr) : null, w.usaTeclado ? barraTildes() : null, falta, fb);
       poner(cta, btn);
       window.scrollTo(0, 0);
     }
@@ -897,6 +956,126 @@
     });
   }
 
+  /* ---------- dijagnostika: uvod, test, mapa ---------- */
+
+  function vistaDx() {
+    if (!DX.length) return location.replace('#/');
+    const prev = ultimoDx();
+    mostrar(h('div', null,
+      h('div', { class: 'topbar' }, h('button', { class: 'icon', type: 'button', 'aria-label': 'Natrag', onclick: () => ir('#/') }, '‹')),
+      h('div', { class: 'cabecera' },
+        h('small', null, prev ? 'Ponovno' : 'Prvi korak'),
+        h('h1', null, 'Dijagnostički test'),
+        h('p', null, DX.length + ' pitanja · oko 10 minuta')),
+      h('div', { class: 'teoria' },
+        h('p', null, 'Ovo nije ocjena nego mapa: pokaže što već znaš, što je klimavo i odakle krenuti.'),
+        h('div', { class: 'card aviso' }, h('span', { class: 'ico' }, '🤷'),
+          h('div', null, h('b', { class: 'tit' }, 'Ne znaš? Reci «Ne znam»'), h('span', null, 'To je koristan odgovor, bolji od pogađanja: tako mapa ispadne točnija.'))),
+        h('div', { class: 'card aviso' }, h('span', { class: 'ico' }, '⏱️'),
+          h('div', null, h('b', { class: 'tit' }, 'Rezultat stiže na kraju'), h('span', null, 'Tijekom testa ne vidiš je li odgovor točan. Na kraju dobiješ mapu i objašnjenje svega što nije bilo točno.'))),
+        prev ? h('p', null, 'Zadnji put (' + dia(prev.t) + ') imala si ' + sumaDx(prev).join(' od ') + ' točnih. Novi rezultat zamijenit će mapu, a stari ostaje za usporedbu.') : null),
+      h('div', { class: 'cta' }, h('button', { class: 'btn', type: 'button', onclick: () => ir('#/dijagnostika/v') }, prev ? 'Ponovi test' : 'Kreni'))));
+  }
+
+  // Test bez povratne informacije po pitanju; ništa ne ide u "Moje greške".
+  function correrDx() {
+    if (!DX.length) return location.replace('#/');
+    const res = [];
+    let i = 0;
+    const barra = h('i');
+    const cnt = h('span', { class: 'cnt' });
+    const cuerpo = h('div', { class: 'ej' });
+    const cta = h('div', { class: 'cta' });
+    mostrar(h('div', null,
+      h('div', { class: 'topbar' },
+        h('button', { class: 'icon', type: 'button', 'aria-label': 'Zatvori', onclick: () => ir('#/dijagnostika') }, '✕'),
+        h('div', { class: 'prog' }, barra), cnt),
+      cuerpo, cta));
+
+    function paso() {
+      barra.style.width = (i / DX.length) * 100 + '%';
+      if (i >= DX.length) return fin();
+      cnt.textContent = i + 1 + ' / ' + DX.length;
+      const ej = DX[i];
+      const w = TIPOS[ej.tipo](ej);
+      const falta = h('p', { class: 'falta', role: 'status' });
+      const seguir = (ok) => { res.push({ id: ej.id, lec: ej.leccion, ok }); i++; paso(); };
+      const accion = () => {
+        const r = w.comprobar();
+        if (!r) { falta.textContent = (FALTA[ej.tipo] || 'Upiši odgovor.') + ' Ako ne znaš, dodirni «Ne znam».'; return; }
+        seguir(r.estado !== 'ko');
+      };
+      if (w.enter) w.enter(accion);
+      const limpiar = () => { falta.textContent = ''; };
+      w.el.addEventListener('click', limpiar);
+      w.el.addEventListener('input', limpiar);
+      poner(cuerpo, h('p', { class: 'tipo' }, NOMBRE_TIPO[ej.tipo]), w.el,
+        ej.hr ? h('p', { class: 'pista' }, ej.hr) : null, w.usaTeclado ? barraTildes() : null, falta);
+      poner(cta, h('div', { class: 'par-btn' },
+        h('button', { class: 'btn sec2', type: 'button', onclick: () => seguir(false) }, 'Ne znam'),
+        h('button', { class: 'btn', type: 'button', onclick: accion }, i + 1 < DX.length ? 'Dalje' : 'Završi')));
+      window.scrollTo(0, 0);
+    }
+
+    function fin() {
+      const r = {};
+      res.forEach((x) => {
+        const a = r[x.lec] || (r[x.lec] = [0, 0]);
+        a[1]++;
+        if (x.ok) a[0]++;
+      });
+      estado.dx.push({ t: Date.now(), r, ko: res.filter((x) => !x.ok).map((x) => x.id) });
+      if (estado.dx.length > 5) estado.dx.shift();
+      marcarDia();
+      guardar();
+      location.replace('#/mapa');
+    }
+
+    paso();
+  }
+
+  function vistaMapa() {
+    const d = ultimoDx();
+    if (!d) return location.replace('#/dijagnostika');
+    const prev = estado.dx[estado.dx.length - 2];
+    const tot = sumaDx(d);
+    const grupos = [[], [], []];
+    lecciones.forEach((l) => { const n = nivel(l.id); if (n != null) grupos[n].push(l); });
+    const fila = (l) => {
+      const hecha = estado.lec[l.id];
+      const r = d.r[l.id];
+      const kids = [h('span', { class: 'n' }, hecha ? '✓' : l.num), h('span', { class: 't' }, h('b', null, l.titulo)), h('span', { class: 's' }, r[0] + ' / ' + r[1])];
+      return l.ejercicios
+        ? h('button', { class: 'fila ' + (hecha ? 'hecha' : 'abierta'), type: 'button', onclick: () => ir('#/l/' + l.id) }, kids)
+        : h('div', { class: 'fila' }, kids);
+    };
+    const sec = (n, tit, sub) => grupos[n].length
+      ? h('section', { class: 'sec' }, h('h2', null, tit + ' ', h('span', null, '· ' + grupos[n].length)), h('p', { class: 'sub-sec' }, sub), h('div', { class: 'lista mapa m' + n }, grupos[n].map(fila)))
+      : null;
+    const malas = (d.ko || []).map((id) => DX.find((e) => e.id === id)).filter(Boolean);
+    const sig = siguiente();
+    mostrar(h('div', null,
+      h('div', { class: 'topbar' }, h('button', { class: 'icon', type: 'button', 'aria-label': 'Natrag', onclick: () => ir('#/') }, '‹')),
+      h('div', { class: 'cabecera' },
+        h('small', null, 'Dijagnostika · ' + dia(d.t)),
+        h('h1', null, 'Tvoja mapa'),
+        h('p', null, 'Točno ' + tot[0] + ' od ' + tot[1] + '.' + (prev ? ' Prošli put: ' + sumaDx(prev).join(' od ') + '.' : '') + ' Ovo nije ocjena, nego plan što učiti.')),
+      h('div', { class: 'mapa-cuerpo' },
+        sec(0, 'Kreni odavde', 'Ovo ti je novo. Ovdje ćeš najviše dobiti.'),
+        sec(1, 'Ponovi', 'Nešto znaš, ali još nije sigurno.'),
+        sec(2, 'Znaš', 'Ove lekcije možeš preskočiti. Otvori ih ako želiš provjeriti.'),
+        h('p', { class: 'nota sec' }, 'Izgovor, naglasak i lekcije 15–19 nisu dio testa: one idu redom.'),
+        malas.length ? h('section', { class: 'sec' }, h('details', { class: 'card rev' },
+          h('summary', null, 'Što nije bilo točno (' + malas.length + ')'),
+          malas.map((ej) => h('div', { class: 'rev-ej' },
+            h('p', { class: 'q', html: fmt(ej.enunciado) }),
+            h('p', { class: 'sol' }, 'Točno je: ' + solucion(ej)),
+            h('p', { class: 'ex', html: fmt(ej.explicacion) }))))) : null),
+      h('div', { class: 'cta' }, sig
+        ? h('button', { class: 'btn', type: 'button', onclick: () => ir('#/l/' + sig.id) }, 'Kreni: ' + sig.num + '. ' + sig.titulo)
+        : h('button', { class: 'btn', type: 'button', onclick: () => ir('#/lekcije') }, 'Na lekcije'))));
+  }
+
   function practicarErrores() {
     const lista = errores().hoy.map((id) => INDICE[id].ej).filter(sirve).slice(0, MAX_SESION);
     if (!lista.length) return location.replace('#/greske');
@@ -914,6 +1093,9 @@
     if (hsh === '#/greske') return vistaErrores();
     if (hsh === '#/greske/v') return practicarErrores();
     if (hsh === '#/napredak') return vistaProgreso();
+    if (hsh === '#/dijagnostika') return vistaDx();
+    if (hsh === '#/dijagnostika/v') return correrDx();
+    if (hsh === '#/mapa') return vistaMapa();
     return vistaHoy();
   }
   window.addEventListener('hashchange', ruta);
