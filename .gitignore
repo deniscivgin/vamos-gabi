@@ -1,0 +1,18 @@
+# Build se radi na GitHubu; lokalni dist/ ne ide u repozitorij.
+dist/
+node_modules/
+
+# Zaštita: fotografije udžbenika, prezentacije i radni dokumenti ne smiju u repozitorij.
+*.jpg
+*.jpeg
+*.heic
+*.png
+!src/apple-touch-icon.png
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+PROMPT*
+KNJIGA/
+.claude/

@@ -1,0 +1,14 @@
+{
+  "unidades": [
+    { "id": "u0", "num": "0", "titulo": "El día a día", "tema": "Prezent · opis osoba · rutina" },
+    { "id": "u1", "num": "1", "titulo": "¡Cuántas cosas!", "tema": "Predmeti · komparativi · lo, la, los, las" },
+    { "id": "u2", "num": "2", "titulo": "¿Qué tiempo va a hacer?", "tema": "Vrijeme · obveza · ir a + infinitiv" },
+    { "id": "r12", "num": "↺", "titulo": "Repaso 1 y 2", "tema": "Ponavljanje" },
+    { "id": "u3", "num": "3", "titulo": "Hoy he estudiado mucho", "tema": "Pretérito perfecto · mediji" },
+    { "id": "u4", "num": "4", "titulo": "Lo pasé muy bien", "tema": "Pretérito indefinido · putovanja" },
+    { "id": "r34", "num": "↺", "titulo": "Repaso 3 y 4", "tema": "Ponavljanje" },
+    { "id": "u5", "num": "5", "titulo": "¿Dígame?", "tema": "Estar + gerundio · ser/estar · imperativ" },
+    { "id": "u6", "num": "6", "titulo": "Eran otros tiempos", "tema": "Pretérito imperfecto · mišljenje" },
+    { "id": "r56", "num": "↺", "titulo": "Repaso 5 y 6", "tema": "Ponavljanje" }
+  ]
+}
